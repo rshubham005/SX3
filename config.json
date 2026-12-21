@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-21",
+  "phase": "prelaunch",
+  "contractAddress": null,
+  "whitepaper": "SX3Protocol-whitepaper.pdf",
+  "links": {
+    "pumpfun":      { "status": "pending", "url": null },
+    "raydium":      { "status": "pending", "url": null },
+    "grovex":       { "status": "pending", "url": null, "note": "Stated in whitepaper: trading from launch, Jan 1, 2027" },
+    "ourbit":       { "status": "pending", "url": null, "note": "Stated in whitepaper: listing agreed for Jan 4, 2027" },
+    "dexscreener":  { "status": "pending", "url": null },
+    "dextools":     { "status": "pending", "url": null },
+    "coinmarketcap":{ "status": "pending", "url": null },
+    "coingecko":    { "status": "pending", "url": null },
+    "streamflow":   { "status": "pending", "url": null },
+    "lpLockProof":  { "status": "pending", "url": null },
+    "multisigProof":{ "status": "pending", "url": null }
+  },
+  "updates": []
+}
