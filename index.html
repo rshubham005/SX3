@@ -104,6 +104,17 @@ footer{border-top:1px solid #ffffff10;background:#04030700}
 .rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:860px){section{padding:90px 0}.hero{min-height:0}}
+/* small phones: keep long figures inside their cards */
+@media(max-width:480px){
+html body .ov .card{padding:16px}
+html body .ov strong{font-size:clamp(16px,4.6vw,22px);letter-spacing:-.03em}
+html body .facts b{font-size:17px;overflow-wrap:anywhere}
+html body .rgrid .card b{font-size:clamp(22px,6.4vw,30px)}
+html body .mk a{padding:16px}
+html body .mk a b{font-size:clamp(13.5px,4vw,17px);overflow-wrap:anywhere}
+html body #liquidity .card{padding:18px}
+html body #liquidity .card h3{font-size:clamp(16px,4.8vw,21px)}
+}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -181,7 +192,8 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 .ov .card{padding:20px}
 .ov small{display:block;color:var(--mute);font-size:13.5px}
 .ov strong{font:700 clamp(20px,2.2vw,26px) Sora;display:block;margin-top:6px}
-@media(max-width:860px){.ov{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ov5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:860px){.ov{grid-template-columns:repeat(2,minmax(0,1fr))}.ov5 .card:last-child,#ovGrid .card:nth-child(3),#ovGrid .card:nth-child(8){grid-column:1/-1}}
 </style>
 <section id="overview">
   <div class="wrap">
@@ -215,7 +227,8 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 .node b{font:700 18px Sora,Inter,sans-serif;display:block}.node span{color:var(--mute);font-size:14.5px}
 .node.top{background:linear-gradient(135deg,#2a1559,#0f3b27);border:0}
 .row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
-.arrow{color:var(--gr);font-size:22px;line-height:1}
+.arrow{display:flex;flex-direction:column;align-items:center;gap:6px;color:#7ff0b8;font:500 12px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.arrow::before{content:"";width:1px;height:22px;background:linear-gradient(#ffffff00,#7ff0b8)}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tag{display:block;margin-top:8px;font:700 13px Inter;color:var(--gr)}
 @media(max-width:700px){.row3,.split{grid-template-columns:minmax(0,1fr)}}
@@ -232,7 +245,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <div class="node"><b>Trading activity</b><span>Raydium + pump.fun creator rewards → Fees wallet</span></div>
         <div class="node" style="grid-column:span 2"><b>Locked allocation</b><span>500M SX3 · bought at launch with external investor funds · locked 5 years on Streamflow → native SX3 staking rewards</span><div class="tag">Separate from the fee split</div></div>
       </div>
-      <div class="arrow">↓ fee split ↓</div>
+      <div class="arrow">Fee split ↓</div>
       <div class="split">
         <div class="node"><span class="pill g">50% of fees</span><b style="margin-top:8px">USDT staking rewards</b><span>Converted to USDT, paid via Streamflow</span></div>
         <div class="node"><span class="pill">50% of fees</span><b style="margin-top:8px">Perpetual equity pool</b><span>Adds margin or size to the 3x SOL position</span></div>
@@ -336,6 +349,10 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 <style>
 .bar5{display:flex;height:64px;border-radius:16px;overflow:hidden;margin:26px 0 10px;font:700 15px Sora,Inter,sans-serif}
 .bar5 div{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 8px}
+.bar5{gap:4px;border-radius:999px;padding:4px;background:#ffffff08;border:1px solid #ffffff14;font-weight:600;letter-spacing:-.01em}
+.bar5 div{border-radius:999px;box-shadow:inset 0 1px 0 #ffffff30}
+.bar5 div:first-child{background:linear-gradient(100deg,#8a4dff,#5d2fd6)!important;color:#fff}
+.bar5 div:last-child{background:linear-gradient(100deg,#16a764,#2ee88a)!important;color:#04160c}
 .sched{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
 .sched div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
 .sched b{font:700 20px Sora,Inter,sans-serif;display:block}.sched span{font-size:13px;color:var(--mute)}
@@ -388,7 +405,8 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
       <div class="facts">
         <div><small>Allocation</small><b>500,000,000 SX3</b></div><div><small>Share of supply</small><b>50%</b></div>
         <div><small>Lock duration</small><b>5 years</b></div><div><small>Platform</small><b>Streamflow</b></div>
-        <div><small>Staking period</small><b>1–52 weeks</b></div><div><small>APR</small><b>Published at launch</b></div>
+        <div><small>Staking period</small><b>1–52 weeks</b></div><div><small>APR</small><b>Higher for longer locks</b></div>
+        <div><small>Reward asset</small><b>SX3</b></div><div><small>Funded by</small><b>External investor funds</b></div>
       </div>
       <div data-wallet="staking"></div>
       <div class="row" style="display:flex;gap:10px;margin-top:14px"><a class="btn p" data-link="streamflow">Stake SX3</a></div>
@@ -482,11 +500,12 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     <div class="kicker">Supply and circulating dynamics</div>
     <h2>How locks shape <em>circulating supply.</em></h2>
     <p class="lead">A significant portion of supply is allocated to native staking rewards and locked for five years through Streamflow, and the Raydium LP allocation is intended to be permanently locked. These arrangements affect the amount available for circulation. Native staking rewards are released over time and can re-enter circulation, so the locked allocation is not permanently removed.</p>
-    <div class="grid ov" style="margin-top:26px">
+    <div class="grid ov ov5" style="margin-top:26px">
       <div class="card"><small>Total supply</small><strong>1B SX3</strong></div>
       <div class="card"><small>Native staking</small><strong>500M · 5-yr lock</strong></div>
       <div class="card"><small>Raydium LP</small><strong>10% · locked</strong></div>
       <div class="card"><small>Team</small><strong>&lt; 10%</strong></div>
+      <div class="card"><small>Remaining supply</small><strong>pump.fun mechanics</strong></div>
     </div>
   </div>
 </section>
@@ -527,6 +546,13 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 .ev{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;border-top:4px solid var(--vi)}
 .ev small{color:var(--gr);font-weight:700}.ev h3{margin:8px 0 6px;font-size:19px}.ev p{color:var(--mute);font-size:14.5px;margin:0 0 10px}
 @media(max-width:900px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tl{grid-template-columns:minmax(0,1fr)}}
+.ev{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start}
+.ev::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#8a4dff,#2ee88a)}
+.ev small{display:flex;align-items:center;gap:8px}
+.ev small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px #2ee88a22}
+.ev p{flex:1}
+.evx{margin:0 0 14px;font-size:13.5px;color:var(--mute);text-decoration:none;border-bottom:1px solid #ffffff22}
+.evx:hover{color:var(--ink);border-color:var(--gr)}
 </style>
 <section id="roadmap">
   <div class="wrap">
@@ -649,7 +675,7 @@ footer a{display:block;text-decoration:none;padding:4px 0}footer a:hover{color:v
 <script>
 {
 /* ---- Launch-day defaults. Production: edit config.json only; it overrides these. ---- */
-const DEFAULTS={phase:"prelaunch",contractAddress:null,whitepaper:"SX3Protocol-whitepaper.pdf",updatedAt:"2026-12-21",links:{},updates:[]};
+const DEFAULTS={phase:"prelaunch",contractAddress:null,whitepaper:"SX3Protocol-whitepaper.pdf",updatedAt:"2026-12-23",links:{},updates:[]};
 const WALLETS=[
  {k:"perp",n:"Perpetual Equity",a:"ErhCV7Z1d1RVb4JdWMh3PCFmms1eju1yNi83UW2FHGvK",d:"Holds the publicly trackable 3x SOL perpetual equity pool."},
  {k:"fees",n:"Fees",a:"Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua",d:"Trading fee collection, Raydium LP funding and pump.fun creator reward deposits."},
@@ -701,7 +727,7 @@ function render(c){
   $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("")||"<span>Added after launch</span>";
   if(isLive(L.multisigProof))$("#msProof").innerHTML=`<a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">view configuration ↗</a>`;
   const st=(k,d)=>isLive(L[k])?`<span class="pill g">Live</span>`:`<span class="pill w">${d}</span>`;
-  $("#tl").innerHTML=[["January 1, 2027","Fair launch","SX3 fair launch on pump.fun on Solana.","pumpfun","Launch date"],["January 1, 2027","GroveX","Trading on GroveX is stated to begin upon launch.","grovex","Planned"],["January 4, 2027","OurBit","Listing agreement with OurBit stated in the whitepaper.","ourbit","Agreed"],["By end of Year 1","Additional CEXs","Additional centralized exchange listings are targeted.","",""]].map(([d,h,p,k,s])=>`<div class="ev"><small>${d}</small><h3>${h}</h3><p>${p}</p>${k?st(k,s):`<span class="pill">Targeted</span>`}</div>`).join("");
+  $("#tl").innerHTML=[["January 1, 2027","Fair launch","SX3 fair launch on pump.fun on Solana.","pumpfun","Launch date"],["January 1, 2027","GroveX","Trading on GroveX is stated to begin upon launch.","grovex","Planned","https://x.com/GroveXchange"],["January 4, 2027","OurBit","Listing agreement with OurBit stated in the whitepaper.","ourbit","Agreed","https://x.com/ourbit"],["By end of Year 1","Additional CEXs","Additional centralized exchange listings are targeted.","",""]].map(([d,h,p,k,s,x])=>`<div class="ev"><small>${d}</small><h3>${h}</h3><p>${p}</p>${x?`<a class="evx" href="${x}" target="_blank" rel="noopener">Official ${h} X account ↗</a>`:""}${k?st(k,s):`<span class="pill">Targeted</span>`}</div>`).join("");
   const ups=Array.isArray(c.updates)?c.updates:[];
   $("#archive").innerHTML=ups.length?ups.map(u=>`<div class="card"><b>${esc(u.date)}</b> — ${esc(u.summary)} ${okUrl(u.url)?`<a href="${esc(u.url)}" target="_blank" rel="noopener">View on X ↗</a>`:""}</div>`).join(""):`<div class="card note">The first weekly update will be posted on the official X account after launch. Each Friday's update will be linked here. <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" style="color:var(--gr)">Follow @SX3Protocol ↗</a></div>`;
   $("#upd").textContent=c.updatedAt||"";
