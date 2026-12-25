@@ -293,7 +293,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <div><small>Max drawdown threshold</small><b>50% of equity</b></div><div><small>Max size vs emergency reserve</small><b>50%</b></div>
       </div>
       <div data-wallet="perp"></div>
-      <p class="note" style="margin-top:12px">Live equity, position and PnL figures are not shown until a verified data source is connected. Use Solscan to view the wallet directly.</p>
+      <p class="note" style="margin-top:12px">Live equity, position and PnL figures are not shown until a verified data source is connected. Use the Hyperliquid explorer to view the wallet directly.</p>
     </div>
     <img class="shot" src="img/chase-approve.webp" alt="CHASE: No black boxes. Verify on-chain." loading="lazy">
   </div>
@@ -445,7 +445,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <div class="kicker">On-chain transparency dashboard</div>
         <h2>Don't just read it. <em>Verify it.</em></h2>
         <p class="lead">SX3 publishes its key wallet addresses so anyone can independently track the project's funds and allocations.</p>
-        <p class="note">Addresses below are published wallets. Balances are not displayed here until a verified live source is connected; open each wallet on Solscan to view it. The whitepaper requires multisig on all wallets; configuration proof will be linked when published.</p>
+        <p class="note">Addresses below are published wallets. Balances are not displayed here until a verified live source is connected; open each wallet on Solscan (Perpetual Equity on the Hyperliquid explorer) to view it. The whitepaper requires multisig on all wallets; configuration proof will be linked when published.</p>
       </div>
       <img class="shot" src="img/chase-wallets.webp" alt="CHASE checking SX3 Protocol on a phone" loading="lazy" style="max-width:380px;margin:0 auto">
     </div>
@@ -677,7 +677,7 @@ footer a{display:block;text-decoration:none;padding:4px 0}footer a:hover{color:v
 /* ---- Launch-day defaults. Production: edit config.json only; it overrides these. ---- */
 const DEFAULTS={phase:"prelaunch",contractAddress:null,whitepaper:"SX3Protocol-whitepaper.pdf?v=5",updatedAt:"2026-12-23",links:{},updates:[]};
 const WALLETS=[
- {k:"perp",n:"Perpetual Equity",a:"ErhCV7Z1d1RVb4JdWMh3PCFmms1eju1yNi83UW2FHGvK",d:"Holds the publicly trackable 3x SOL perpetual equity pool."},
+ {k:"perp",n:"Perpetual Equity",a:"0xfacb5c995f22756519cc20b4c626f0b8493643e6",u:"https://0xarchive.io/tools/hyperliquid-explorer?address=0xfacb5c995f22756519cc20b4c626f0b8493643e6",x:"Hyperliquid",d:"Holds the publicly trackable 3x SOL perpetual equity pool."},
  {k:"fees",n:"Fees",a:"Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua",d:"Trading fee collection, Raydium LP funding and pump.fun creator reward deposits."},
  {k:"staking",n:"Native Staking",a:"8L4RnpBLdgdj1wjp4vCWsRCrc5rCZ5j9pVbRTKxNZMYX",d:"Associated with the native SX3 staking allocation."},
  {k:"emergency",n:"Emergency Reserve",a:"EzbhoMCTV7PySK9WC4jtPnVdthdUPksgXNEHFsGtbEfW",d:"Dedicated $100,000 emergency restart reserve."},
@@ -702,7 +702,7 @@ $("#faqList").innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a
 $("#risks").innerHTML=["The 3x SOL perpetual position is exposed to SOL volatility, funding rates, volatility decay and liquidation risk.","Active management is required. The 50% maximum drawdown rule does not eliminate risk.","USDT rewards depend on trading volume and collected fees. They are not guaranteed.","Native SX3 staking rewards are released from a locked allocation over time and can re-enter circulation, potentially creating dilution or sell pressure.","Locking a large portion of supply can reduce available market liquidity and increase volatility.","Smart-contract, Streamflow, Raydium and operational risks apply.","The emergency reserve does not guarantee recovery or protect token value.","pump.fun launch dynamics, post-migration liquidity and CEX listing outcomes depend on market conditions and execution.","X-based voting can involve low participation or non-holder participation.","Market conditions and regulatory developments can affect the project.","Past or projected equity-pool performance does not guarantee future results."].map(t=>`<li>${t}</li>`).join("");
 
 /* wallets */
-const wHTML=w=>`<div class="addr mono" title="${w.a}">${w.a}</div><div class="row"><button class="btn" data-copy="${w.a}">Copy address</button><a class="btn" href="https://solscan.io/account/${w.a}" target="_blank" rel="noopener">View on Solscan ↗</a></div>`;
+const wHTML=w=>`<div class="addr mono" title="${w.a}">${w.a}</div><div class="row"><button class="btn" data-copy="${w.a}">Copy address</button><a class="btn" href="${w.u||"https://solscan.io/account/"+w.a}" target="_blank" rel="noopener">View on ${w.x||"Solscan"} ↗</a></div>`;
 $("#wgrid").innerHTML=WALLETS.map((w,i)=>`<div class="wcard"><span class="pill ${i%2?"":"g"}" style="align-self:flex-start">Wallet ${i+1}</span><h3>${w.n}</h3><p>${w.d}</p>${wHTML(w)}</div>`).join("");
 $$("[data-wallet]").forEach(el=>{const w=WALLETS.find(x=>x.k===el.dataset.wallet);el.innerHTML=`<div class="wallet"><b>${w.n} wallet</b>${wHTML(w)}</div>`});
 
