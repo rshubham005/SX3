@@ -12,36 +12,38 @@
 <meta property="og:title" content="SX3 Protocol | Stake it. Track it. SX3.">
 <meta property="og:description" content="First Transparent Leveraged Equity Token (TLE) on Solana.">
 <meta property="og:url" content="https://sx3protocol.com/">
-<meta property="og:image" content="https://sx3protocol.com/img/og.jpg">
+<meta property="og:image" content="https://sx3protocol.com/img/clean/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="CHASE, the SX3 mascot, next to the SX3 Protocol logo">
+<meta property="og:image:alt" content="SX3 Protocol logo, the slogan Stake it. Track it. SX3. and CHASE, the SX3 mascot">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@SX3Protocol">
 <meta name="twitter:title" content="SX3 Protocol | Stake it. Track it. SX3.">
 <meta name="twitter:description" content="First Transparent Leveraged Equity Token (TLE) on Solana.">
-<meta name="twitter:image" content="https://sx3protocol.com/img/og.jpg">
+<meta name="twitter:image" content="https://sx3protocol.com/img/clean/og.jpg">
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/geist-latin.woff2" crossorigin>
 <link rel="preload" as="image" href="img/chase-poster.jpg" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SX3 Protocol","url":"https://sx3protocol.com/","logo":"https://sx3protocol.com/img/logo.webp","slogan":"Stake it. Track it. SX3.","sameAs":["https://x.com/SX3Protocol","https://t.me/SX3Protocol"]}</script>
 <style>
 /* =========================================================
    SX3 Protocol: single stylesheet
-   1 tokens  2 base  3 layout  4 components  5 sections  6 responsive
+   0 fonts  1 tokens  2 base  3 layout  4 components  5 sections  6 responsive
    ========================================================= */
+
+/* 0. fonts (self-hosted, latin subset) */
+@font-face{font-family:"Geist";src:url(fonts/geist-latin.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-latin.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
 
 /* 1. tokens */
 :root{
   color-scheme:dark;
-  --ink:#07060b;--ink2:#0d0b14;--vio-d:#110a20;--grn-d:#05110c;
-  --paper:#f3f1f7;--paper2:#e9e5f1;--p-ink:#15111e;--p-mute:#5e5672;--p-line:#15111e1a;
-  --fg:#f4f1fa;--fg2:#bcb4ce;--fg3:#8a829f;
+  --ink:#07060b;--ink2:#110e1a;--vio-d:#110a20;--grn-d:#05110c;
+  --paper:#f3f1f7;--p-ink:#15111e;--p-mute:#5a5270;--p-line:#15111e1a;
+  --fg:#f4f1fa;--fg2:#bcb4ce;--fg3:#8f87a4;
   --line:#ffffff17;--line2:#ffffff0c;
-  --vio:#9d6cff;--vio2:#6d3ad6;--grn:#38e391;--grn2:#17b866;--gold:#e6b65c;--slate:#5b5676;
+  --vio:#9d6cff;--vio2:#6d3ad6;--grn:#38e391;--gold:#e6b65c;--slate:#5b5676;
   --f:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --m:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --s1:.25rem;--s2:.5rem;--s3:.75rem;--s4:1rem;--s5:1.5rem;--s6:2rem;--s7:3rem;--s8:4rem;--s9:6rem;
@@ -56,10 +58,10 @@
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{font-size:100%;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 1rem);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ink);color:var(--fg);font:400 1.0625rem/1.65 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3,h4{margin:0;font-family:var(--f);font-weight:600;color:inherit;text-wrap:balance}
-h2{font-size:clamp(2.25rem,1.55rem + 2.5vw,3.75rem);line-height:1.04;letter-spacing:-.038em}
-h3{font-size:1.375rem;line-height:1.2;letter-spacing:-.02em}
+h2{font-size:clamp(2.125rem,1.5rem + 2.3vw,3.5rem);font-weight:500;line-height:1.05;letter-spacing:-.035em}
+h3{font-size:1.375rem;font-weight:550;line-height:1.2;letter-spacing:-.02em}
 p{margin:0 0 1em;color:var(--fg2);text-wrap:pretty}
 p:last-child{margin-bottom:0}
 a{color:inherit}
@@ -79,23 +81,23 @@ section{position:relative;padding-block:var(--sec)}
 .cont>.wrap{border-top:1px solid var(--line);padding-top:var(--sec)}
 .t-ink{background:var(--ink)}
 .t-raised{background:var(--ink2)}
-.t-vio{background:radial-gradient(70% 60% at 85% 0%,#5b2bd328,transparent 70%),var(--vio-d)}
-.t-grn{background:radial-gradient(60% 60% at 10% 100%,#0e6a3e33,transparent 70%),var(--grn-d)}
+.t-vio{background:radial-gradient(70% 60% at 85% 0%,#5b2bd31f,transparent 70%),var(--vio-d)}
+.t-grn{background:radial-gradient(60% 60% at 10% 100%,#0e6a3e2b,transparent 70%),var(--grn-d)}
 .t-paper{background:var(--paper);color:var(--p-ink);color-scheme:light}
 .t-paper p{color:var(--p-mute)}
-.t-paper .cont>.wrap,.t-paper.cont>.wrap{border-color:var(--p-line)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,1rem + 5vw,6rem);align-items:center}
 .split.w6-5{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
-.split.w5-7{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+.split.w5-7{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 .split.top{align-items:start}
 .sh{max-width:44rem;margin-bottom:clamp(2.5rem,1.8rem + 2vw,4rem)}
-.sh h2+p,.sh h2+.lead{margin-top:var(--s5)}
+.sh h2+p{margin-top:var(--s5)}
 .lead{font-size:clamp(1.0625rem,1rem + .3vw,1.25rem);line-height:1.6;color:var(--fg2);max-width:40rem}
 .t-paper .lead{color:var(--p-mute)}
-.body-copy{max-width:36rem}
-.body-copy h2{margin-bottom:var(--s5)}
+.body-copy{max-width:38rem}
+.body-copy>h2{margin-bottom:var(--s5)}
 .note{font-size:.875rem;line-height:1.55;color:var(--fg3)}
 .t-paper .note{color:var(--p-mute)}
+.mt5{margin-top:var(--s5)}.mt6{margin-top:var(--s6)}.mt7{margin-top:var(--s7)}
 
 /* 4. components */
 /* buttons */
@@ -105,37 +107,36 @@ section{position:relative;padding-block:var(--sec)}
 .btn .ic{display:grid;place-items:center;width:1.75rem;height:1.75rem;margin-right:-.75rem;border-radius:50%;background:#ffffff14;transition:transform .5s var(--ease)}
 .btn .ic svg{width:.8rem;height:.8rem}
 .btn:hover .ic{transform:translate(2px,-1px) scale(1.05)}
-.btn.pri{--b-bg:var(--vio2);--b-bd:transparent;background:linear-gradient(180deg,#8150f0,var(--vio2));box-shadow:inset 0 1px 0 #ffffff38,0 12px 32px -14px #8a4dffaa}
-.btn.pri:hover{background:linear-gradient(180deg,#8d5ff7,#7743e3)}
+.btn.pri{--b-bd:transparent;background:linear-gradient(180deg,#7d4cee,var(--vio2));box-shadow:inset 0 1px 0 #ffffff33,0 12px 30px -16px #8a4dff99}
+.btn.pri:hover{background:linear-gradient(180deg,#8858f2,#7041de)}
 .btn.pri .ic{background:var(--grn);color:#04160c}
 .btn.sm{min-height:2.375rem;padding:0 .95rem;font-size:.8125rem}
 .btn.block{width:100%}
-.btn[aria-disabled=true]{opacity:.5;cursor:not-allowed;box-shadow:none}
+/* disabled: solid and readable, never faded */
+.btn[aria-disabled=true]{--b-bg:#ffffff08;--b-bd:#ffffff1c;color:#b3aac8;cursor:not-allowed;box-shadow:none}
+.btn.pri[aria-disabled=true]{background:#221a35;color:#d6cdea}
 .btn[aria-disabled=true]:active{transform:none}
 .t-paper .btn{--b-bg:#15111e08;--b-bd:#15111e26;color:var(--p-ink)}
 .t-paper .btn:hover{--b-bg:#15111e12;--b-bd:#15111e55}
-/* chips */
-.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:#ffffff08;font:500 .75rem/1.2 var(--m);color:var(--fg2);letter-spacing:.01em;white-space:nowrap}
+/* chips (sans, small) */
+.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:#ffffff08;font:500 .8125rem/1.25 var(--f);color:var(--fg2);white-space:nowrap}
 .chip.g{color:var(--grn);border-color:#38e39140;background:#38e39112}
 .chip.v{color:#cdb6ff;border-color:#9d6cff44;background:#9d6cff14}
 .chip.w{color:var(--gold);border-color:#e6b65c44;background:#e6b65c12}
-.chip .dot{width:.4rem;height:.4rem;border-radius:50%;background:currentColor}
-.t-paper .chip{border-color:var(--p-line);background:#fff;color:var(--p-mute)}
-/* bezel frame (outer shell + inner core) */
+.chip .dot{width:.4rem;height:.4rem;flex:none;border-radius:50%;background:currentColor}
+/* bezel frame (outer shell + inner core): hero video and staking card only */
 .bezel{padding:.4rem;border-radius:var(--r-xl);background:#ffffff08;border:1px solid var(--line)}
 .bezel>.core{border-radius:calc(var(--r-xl) - .4rem);overflow:hidden;background:var(--ink2);box-shadow:inset 0 1px 1px #ffffff1c}
-.art{margin:0}
-.art img{width:100%;border-radius:calc(var(--r-xl) - .4rem)}
+/* art: dark CHASE renders, space reserved before load */
+.art{margin:0;width:100%}
+.art img{width:100%;border-radius:var(--r-lg)}
 .art.narrow{max-width:30rem;margin-inline:auto}
-/* ledger: numbers separated by hairlines, no boxes */
-.ledger{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));border-top:1px solid var(--line)}
+/* ledger: used once (overview) */
+.ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .ledger>div{padding:var(--s5) var(--s5) var(--s5) 0;border-bottom:1px solid var(--line)}
 .ledger>div+div{padding-left:var(--s5);border-left:1px solid var(--line)}
 .ledger small{display:block;font:500 .75rem/1.3 var(--m);color:var(--fg3);letter-spacing:.02em;margin-bottom:.55rem}
-.ledger b{display:block;font-weight:600;font-size:clamp(1.25rem,1.05rem + .7vw,1.75rem);line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.ledger span{display:block;margin-top:.4rem;font-size:.9375rem;color:var(--fg2);line-height:1.5}
-.ledger.c4>div:nth-child(4n+1),.ledger.c3>div:nth-child(3n+1),.ledger.c2>div:nth-child(2n+1),.ledger.c5>div:nth-child(5n+1){padding-left:0;border-left:0}
-.ledger.c3{--cols:3}.ledger.c2{--cols:2}.ledger.c5{--cols:5}
+.ledger b{display:block;font-weight:550;font-size:clamp(1.25rem,1.05rem + .7vw,1.75rem);line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 /* wallet chip (inline) */
 .wchip{margin-top:var(--s6);padding:var(--s4) var(--s4) var(--s4) var(--s5);border-radius:var(--r-md);border:1px solid var(--line);background:#00000040;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem 1rem;align-items:center}
 .wchip .wn{font-size:.8125rem;font-weight:500;color:var(--fg3)}
@@ -177,17 +178,17 @@ section{position:relative;padding-block:var(--sec)}
 .mm-t svg{width:.7rem;height:.7rem;transition:transform .35s var(--ease)}
 .mm-t[aria-expanded=true] svg{transform:rotate(180deg)}
 .hdr-cta{flex:none}
-.mega{position:absolute;left:0;right:0;top:100%;background:#0b0912;box-shadow:0 40px 80px -30px #000;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-.5rem);transition:opacity .3s var(--ease),transform .45s var(--ease),visibility 0s linear .3s}
+.mega{position:absolute;left:0;right:0;top:100%;background:#0b0912;box-shadow:0 40px 80px -30px #000;border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-.5rem);transition:opacity .3s var(--ease),transform .45s var(--ease),visibility 0s linear .3s}
 .mega.open{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--ease),transform .45s var(--ease)}
 .mega-in{display:grid;grid-template-columns:minmax(0,1fr) 22rem;gap:var(--s7);padding-block:var(--s7)}
 .mega-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem 2rem;align-content:start}
-.mega-links h4{grid-column:1/-1;font:500 .75rem/1 var(--m);color:var(--fg3);letter-spacing:.04em;margin-bottom:var(--s3)}
+.mega-links h4{grid-column:1/-1;font:500 .875rem/1 var(--f);color:var(--fg3);margin-bottom:var(--s3)}
 .mega-links a{display:block;padding:.8rem 1rem;margin-left:-1rem;border-radius:var(--r-md);text-decoration:none;transition:background .25s}
 .mega-links a:hover,.mega-links a:focus-visible{background:#ffffff0a}
 .mega-links b{display:block;font-weight:500;font-size:1rem;color:var(--fg)}
 .mega-links span{display:block;font-size:.875rem;color:var(--fg3);margin-top:.1rem}
-.mega-feat{display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s3);min-height:15rem;padding:var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:radial-gradient(90% 80% at 80% 10%,#6d3ad655,transparent 70%),#100c1a;text-decoration:none;position:relative;overflow:hidden}
-.mega-feat img{position:absolute;right:1.25rem;top:1.25rem;width:8.5rem;height:8.5rem;object-fit:cover;border-radius:1rem;border:1px solid var(--line)}
+.mega-feat{display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s3);min-height:15rem;padding:var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:radial-gradient(90% 80% at 80% 10%,#6d3ad640,transparent 70%),#100c1a;text-decoration:none;position:relative;overflow:hidden}
+.mega-feat img{position:absolute;right:1.25rem;top:1.25rem;width:8.5rem;height:8.5rem;object-fit:cover;border-radius:1rem;background:#0b0912}
 .mega-feat b{font-size:1.125rem;font-weight:600;position:relative}
 .mega-feat span{font-size:.875rem;color:var(--fg2);position:relative;max-width:14rem}
 .burger{display:none;margin-left:auto;width:2.75rem;height:2.75rem;border-radius:999px;border:1px solid var(--line);background:#ffffff08;cursor:pointer;position:relative}
@@ -214,17 +215,20 @@ section{position:relative;padding-block:var(--sec)}
 body.lock{overflow:hidden}
 
 /* hero */
-.hero{padding-block:clamp(3rem,2rem + 4vw,6rem) clamp(4rem,3rem + 4vw,7rem);background:radial-gradient(55% 65% at 80% 35%,#4a22a044,transparent 70%),radial-gradient(35% 45% at 100% 85%,#0e6a3e33,transparent 70%),var(--ink);overflow:hidden}
+.hero{padding-block:clamp(3rem,2rem + 4vw,6rem) clamp(4rem,3rem + 4vw,7rem);background:radial-gradient(55% 65% at 80% 35%,#4a22a03a,transparent 70%),radial-gradient(35% 45% at 100% 85%,#0e6a3e2b,transparent 70%),var(--ink);overflow:hidden}
 .hero-g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2.5rem,1rem + 4vw,5rem);align-items:center}
-.hero h1{font-size:clamp(3.25rem,1.9rem + 5.6vw,7.25rem);font-weight:650;line-height:.92;letter-spacing:-.055em;margin-bottom:var(--s6)}
+.hero h1{font-size:clamp(3.25rem,1.9rem + 5.6vw,7.25rem);font-weight:600;line-height:.92;letter-spacing:-.055em;margin-bottom:var(--s6)}
 .hero h1 span{background:linear-gradient(100deg,#b892ff 10%,#4ff0a3 90%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
 .hero .sub{font-size:clamp(1.25rem,1.1rem + .6vw,1.625rem);line-height:1.3;font-weight:500;letter-spacing:-.02em;color:var(--fg);margin-bottom:var(--s4);max-width:30ch}
 .hero .lead{margin-bottom:var(--s6)}
 .cta{display:flex;flex-wrap:wrap;gap:var(--s3)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:var(--s6)}
-.ca{margin-top:var(--s6);max-width:40rem;padding:var(--s4) var(--s5);border-radius:var(--r-md);border:1px dashed #ffffff2e;background:#ffffff05;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem;align-items:center}
-.ca-h{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
-.ca-h b{font:500 .75rem/1 var(--m);color:var(--fg3);letter-spacing:.03em}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem;margin-top:var(--s6);font-size:.875rem;color:var(--fg3)}
+.hero-meta span{display:inline-flex;align-items:center;gap:.45rem}
+.hero-meta .sol::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--grn)}
+.ca{margin-top:var(--s6);max-width:40rem;padding:var(--s4) var(--s5);border-radius:var(--r-md);border:1px dashed #ffffff2e;background:#ffffff05;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;align-items:center}
+.ca-h{display:flex;align-items:center;gap:.5rem .75rem;flex-wrap:wrap}
+.ca-h b{font-weight:500;font-size:.875rem;color:var(--fg)}
+.ca-h .chip{white-space:normal}
 .ca .ca-v{grid-column:1;font-size:.875rem;color:var(--fg2);line-height:1.5}
 .ca .ca-v.mono{color:var(--fg);font-size:.875rem;overflow-wrap:anywhere}
 .ca .ib{grid-column:2;grid-row:1/span 2}
@@ -233,84 +237,73 @@ body.lock{overflow:hidden}
 .soc a:hover{background:#ffffff16;border-color:#ffffff40}
 .soc svg{width:1.1rem;height:1.1rem;fill:var(--fg)}
 .soc span{font-size:.875rem;color:var(--fg3);margin-left:.4rem}
-.vid{position:relative;width:100%;max-width:27rem;margin-inline:auto}
-.vid::before{content:"";position:absolute;inset:-12% -16%;z-index:0;background:conic-gradient(from 200deg,#8a4dff55,#2ee88a40,#8a4dff10,#8a4dff55);filter:blur(60px);border-radius:50%;animation:spin 18s linear infinite}
+/* video box keeps its 2:3 frame at every width and never upscales far past the 480x720 source */
+.vid{position:relative;width:100%;max-width:min(27rem,640px);margin-inline:auto}
+.vid::before{content:"";position:absolute;inset:-12% -16%;z-index:0;background:conic-gradient(from 200deg,#8a4dff44,#2ee88a33,#8a4dff10,#8a4dff44);filter:blur(60px);border-radius:50%;animation:spin 18s linear infinite}
 .vid .bezel{position:relative;z-index:1;background:#ffffff0a}
-.vid video{width:100%;aspect-ratio:2/3;object-fit:cover;background:#0b0912 url(img/chase-poster.jpg) center/cover}
+.vid video{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:#0b0912 url(img/chase-poster.jpg) center/cover}
 @keyframes spin{to{transform:rotate(360deg)}}
-/* marquee */
-.marq{overflow:hidden;contain:paint;border-block:1px solid var(--line2);background:#0a0910;padding:1.1rem 0}
-.marq div{display:flex;gap:3rem;width:max-content;animation:mq 46s linear infinite;font:500 .8125rem/1 var(--m);letter-spacing:.06em;text-transform:uppercase;color:var(--fg3);white-space:nowrap}
-.marq span{display:inline-flex;align-items:center;gap:3rem}
-.marq span::after{content:"";width:.35rem;height:.35rem;border-radius:50%;background:var(--vio)}
-@keyframes mq{to{transform:translateX(-50%)}}
 
-/* overview + what */
-.callout{margin-top:var(--s6);padding:var(--s5);border-left:2px solid var(--gold);background:linear-gradient(90deg,#e6b65c12,transparent);border-radius:0 var(--r-md) var(--r-md) 0;color:#e9dfc8;font-size:.9688rem;line-height:1.6}
+/* overview */
+.ov-big{font-size:clamp(1.25rem,1.05rem + .7vw,1.625rem);line-height:1.45;letter-spacing:-.015em;color:var(--fg);margin-bottom:var(--s5)}
+.callout{margin-top:var(--s6);padding:var(--s5);border-left:2px solid var(--gold);background:linear-gradient(90deg,#e6b65c10,transparent);border-radius:0 var(--r-md) var(--r-md) 0;color:#e9dfc8;font-size:.9688rem;line-height:1.6}
 .callout b{color:var(--gold);font-weight:600}
-
-/* ecosystem diagram */
-.eco{display:grid;gap:var(--s4)}
-.node{position:relative;padding:var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:#ffffff06}
-.node b{display:block;font-weight:600;font-size:1.0625rem;letter-spacing:-.015em;margin-bottom:.3rem}
-.node span{display:block;font-size:.9375rem;line-height:1.5;color:var(--fg2)}
-.node .chip{margin-bottom:var(--s3)}
-.node.top{background:linear-gradient(115deg,#3a1c7a,#123d29);border-color:#ffffff22;text-align:center}
-.node.top span{color:#e6def5}
-.node.g{background:linear-gradient(160deg,#0f3a2755,#ffffff04 70%)}
-.node.v{background:linear-gradient(160deg,#3a1c7a55,#ffffff04 70%)}
-.node.dash{border-style:dashed;background:none}
-.node .tag{display:inline-block;margin-top:var(--s3);font:500 .75rem/1.3 var(--m);color:var(--grn)}
-.eco-cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:var(--s4)}
-.eco-col{display:grid;gap:var(--s3);align-content:start}
-.eco-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
-.eco-lab{display:flex;align-items:center;gap:.75rem;font:500 .75rem/1 var(--m);color:var(--grn);letter-spacing:.04em}
-.eco-lab::before,.eco-lab::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#38e39166)}
-.eco-lab::after{background:linear-gradient(90deg,#38e39166,transparent)}
-.eco-col.sep .node{height:100%}
+.ov-grid{margin-top:clamp(3rem,2rem + 3vw,5rem)}
 
 /* mechanism timeline (the one numbered process) */
 .steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s5);list-style:none;margin:0;padding:0;counter-reset:st}
 .steps li{position:relative;padding-top:3.5rem;counter-increment:st}
-.steps li::before{content:counter(st);position:absolute;top:0;left:0;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;border:1px solid #9d6cff66;background:#1a1030;font:500 .875rem/1 var(--m);color:#d7c5ff;z-index:1}
+.steps li::before{content:counter(st);position:absolute;top:0;left:0;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;border:1px solid #9d6cff66;background:#1a1030;font:500 .875rem/1 var(--f);color:#d7c5ff;z-index:1}
 .steps li::after{content:"";position:absolute;top:1.125rem;left:2.25rem;right:calc(var(--s5)*-1);height:1px;background:linear-gradient(90deg,#9d6cff66,#38e39133)}
 .steps li:last-child::after{display:none}
 .steps li:last-child::before{border-color:#38e39188;background:#0d2a1c;color:var(--grn)}
 .steps h3{font-size:1.125rem;margin-bottom:.5rem}
 .steps p{font-size:.9375rem;line-height:1.55;margin:0}
 
-/* risk rules */
-.rules{margin-top:var(--s8)}
-.rules .ledger b{font-size:clamp(1.75rem,1.4rem + 1.2vw,2.5rem);background:linear-gradient(100deg,#c7a6ff,#7ff0b8);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;max-width:100%}
+/* equity: typographic equation + risk rules list */
+.eq{display:flex;align-items:flex-end;flex-wrap:wrap;gap:var(--s4) clamp(1.25rem,.5rem + 2.5vw,3rem);margin-top:clamp(3rem,2rem + 3vw,5rem);padding-top:var(--s6);border-top:1px solid var(--line)}
+.eq div b{display:block;font-weight:500;font-size:clamp(2.5rem,1.6rem + 3.6vw,5rem);line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.eq div span{display:block;margin-top:.6rem;font-size:.9375rem;color:var(--fg3)}
+.eq i{font-style:normal;font-weight:300;font-size:clamp(1.75rem,1.2rem + 2vw,3rem);line-height:1;color:var(--fg3);padding-bottom:2.1rem}
+.eq-r{display:flex;align-items:flex-end;gap:inherit}
+.eq .hl b{background:linear-gradient(100deg,#c7a6ff,#7ff0b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.risk{margin-top:clamp(3.5rem,2.5rem + 3vw,6rem);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,1rem + 4vw,6rem);align-items:start}
+.risk h3{font-size:clamp(1.5rem,1.3rem + .6vw,2rem);font-weight:500;letter-spacing:-.03em;margin-bottom:var(--s4)}
+.rl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rl li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:var(--s5);align-items:baseline;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.rl b{font-weight:550;font-size:1.25rem;letter-spacing:-.02em;color:var(--fg)}
+.rl span{color:var(--fg2);font-size:1rem;line-height:1.5}
+.rl a{color:var(--grn)}
+
+/* reserve: one big figure */
+.bigfig{display:block;font-weight:500;font-size:clamp(3.5rem,2.2rem + 5vw,7rem);line-height:.95;letter-spacing:-.055em;margin-bottom:var(--s5);font-variant-numeric:tabular-nums}
+.bigfig+h2{font-size:clamp(1.5rem,1.25rem + .9vw,2.25rem);letter-spacing:-.03em;margin-bottom:var(--s5)}
 
 /* rewards */
 .streams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}
 .stream{padding:clamp(1.75rem,1.2rem + 1.5vw,2.75rem);border-radius:var(--r-xl);border:1px solid var(--line);display:flex;flex-direction:column;gap:var(--s4)}
-.stream.u{background:radial-gradient(90% 90% at 0% 0%,#0f4a3055,transparent 70%),#0a0f0d}
-.stream.n{background:radial-gradient(90% 90% at 0% 0%,#4a239055,transparent 70%),#0e0b16}
-.stream h3{font-size:clamp(1.5rem,1.3rem + .6vw,2rem);letter-spacing:-.03em}
-.stream .chip{align-self:flex-start}
+.stream.u{background:linear-gradient(180deg,#0e1a1460,#ffffff03)}
+.stream.n{background:linear-gradient(180deg,#1b123060,#ffffff03)}
+.stream h3{font-size:clamp(1.5rem,1.3rem + .6vw,2rem);font-weight:500;letter-spacing:-.03em}
+.stream.u h3 em{color:var(--grn)}.stream.n h3 em{color:#c7a6ff}
+.stream h3 em{font-style:normal}
 .stream dl{margin:auto 0 0;padding-top:var(--s4);display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem 1.5rem;border-top:1px solid var(--line)}
-.stream dt{font:500 .75rem/1.6 var(--m);color:var(--fg3)}
+.stream dt{font-size:.875rem;color:var(--fg3)}
 .stream dd{margin:0;font-size:.9375rem;color:var(--fg)}
-/* fee split bar + calendar */
-.fbar{display:grid;grid-template-columns:1fr 1fr;gap:.3rem;margin:var(--s6) 0 var(--s3);padding:.3rem;border-radius:999px;border:1px solid var(--line);background:#ffffff06}
+.fees{margin-top:clamp(3.5rem,2.5rem + 3vw,6rem)}
+.fees h3{font-size:clamp(1.5rem,1.3rem + .6vw,2rem);font-weight:500;letter-spacing:-.03em;margin-bottom:var(--s4)}
+.fbar{display:grid;grid-template-columns:1fr 1fr;gap:.3rem;margin:var(--s5) 0 0;padding:.3rem;border-radius:999px;border:1px solid var(--line);background:#ffffff06}
 .fbar div{padding:.85rem 1rem;border-radius:999px;font-weight:500;font-size:.9375rem;text-align:center;line-height:1.3}
 .fbar div:first-child{background:linear-gradient(100deg,#7a45ea,#5d2fd6);color:#fff}
 .fbar div:last-child{background:linear-gradient(100deg,#16a764,#38e391);color:#04160c}
-.cal{margin-top:var(--s6)}
-.cal h3{font-size:1rem;font-weight:500;color:var(--fg);margin-bottom:var(--s4)}
+.cal h4{font-size:1rem;font-weight:500;color:var(--fg);margin-bottom:var(--s4)}
 .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.3rem}
-.months span{display:grid;place-items:center;aspect-ratio:1/1.15;border-radius:.5rem;border:1px solid var(--line2);font:500 .75rem/1 var(--m);color:var(--fg3)}
+.months span{display:grid;place-items:center;aspect-ratio:1/1.15;border-radius:.5rem;border:1px solid var(--line2);font:500 .75rem/1 var(--f);color:var(--fg3)}
 .months span.on{background:#38e39118;border-color:#38e39166;color:var(--grn)}
 .cal p{margin-top:var(--s3)}
-.side-stack{display:grid;gap:var(--s4)}
-.side-stack .wchip{margin-top:0}
-.sfbox{padding:var(--s5);border-radius:var(--r-md);border:1px solid var(--line);background:#ffffff05;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s4)}
-.sfbox .sf-h{display:flex;align-items:center;gap:.75rem}
-.sfbox img{width:2.25rem;height:2.25rem;border-radius:.6rem}
-.sfbox b{display:block;font-weight:500}
-.sfbox small{display:block;font-size:.8125rem;color:var(--fg3)}
+.wlink{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-top:var(--s4);font-size:.9375rem;font-weight:500;color:var(--fg);text-decoration:none;border-bottom:1px solid #ffffff38;padding-bottom:.15rem;transition:border-color .3s,color .3s}
+.wlink:hover{border-color:var(--grn);color:var(--grn)}
+.wlink code{font-size:.8125rem;color:var(--fg3)}
 /* profit flow (no digits) */
 .flow{list-style:none;margin:0;padding:0;position:relative}
 .flow::before{content:"";position:absolute;left:.6875rem;top:1rem;bottom:1rem;width:1px;background:linear-gradient(#9d6cff88,#38e39188)}
@@ -320,27 +313,25 @@ body.lock{overflow:hidden}
 .flow li:last-child::before{border-color:var(--grn);background:var(--grn);box-shadow:0 0 0 5px #38e39122}
 
 /* staking (Stake & Earn) */
-.stake{background:radial-gradient(60% 70% at 100% 0%,#5b2bd340,transparent 70%),radial-gradient(50% 60% at 0% 100%,#0e6a3e40,transparent 70%),#0a0713;overflow:hidden}
-.stake-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,1rem + 4vw,5.5rem);align-items:center}
-.stake-art{margin-top:var(--s7);max-width:28rem}
-.stake-art img{width:100%;border-radius:var(--r-lg);border:1px solid var(--line)}
+.stake{background:radial-gradient(60% 70% at 100% 0%,#5b2bd333,transparent 70%),radial-gradient(50% 60% at 0% 100%,#0e6a3e33,transparent 70%),#0a0713;overflow:hidden}
+.stake-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,1rem + 4vw,5.5rem);align-items:start}
+.stake-art{margin-top:var(--s7);max-width:26rem}
 .sc{border-radius:calc(var(--r-xl) - .4rem);background:linear-gradient(180deg,#151022,#0d0a16);box-shadow:inset 0 1px 1px #ffffff1f;padding:clamp(1.5rem,1rem + 1.6vw,2.5rem);display:grid;gap:var(--s6)}
-.sc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--s4);flex-wrap:wrap}
-.sc-head small{display:block;font:500 .75rem/1.3 var(--m);color:var(--fg3);margin-bottom:.35rem}
-.sc-head strong{display:block;font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
+.sc-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s4);flex-wrap:wrap}
+.sc-head strong{display:block;font-size:1.25rem;font-weight:550;letter-spacing:-.02em}
 .sc-big{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
-.sc-big b{font-size:clamp(2.25rem,1.6rem + 2.4vw,3.5rem);font-weight:600;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
-.sc-big span{font:500 1rem/1 var(--m);color:var(--fg2)}
+.sc-big b{font-size:clamp(2.25rem,1.6rem + 2.4vw,3.5rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.sc-big span{font:500 1rem/1 var(--f);color:var(--fg2)}
 .sc-sub{margin-top:.6rem;font-size:.9375rem;color:var(--fg2)}
 .sbar{position:relative;margin-top:var(--s5);height:2.75rem;border-radius:.875rem;background:#ffffff08;border:1px solid var(--line);overflow:hidden;display:flex}
-.sbar .fill{width:50%;display:flex;align-items:center;gap:.5rem;padding-left:.9rem;color:#fff;font:500 .75rem/1 var(--m);background:repeating-linear-gradient(135deg,#ffffff14 0 6px,transparent 6px 12px),linear-gradient(90deg,#6d3ad6,#9d6cff)}
-.sbar .fill svg{width:.95rem;height:.95rem}
-.sbar .rest{flex:1;display:flex;align-items:center;justify-content:flex-end;padding-right:.9rem;font:500 .75rem/1 var(--m);color:var(--fg3)}
-.lockline{display:flex;justify-content:space-between;margin-top:.6rem;font:500 .6875rem/1 var(--m);color:var(--fg3)}
+.sbar .fill{width:50%;display:flex;align-items:center;gap:.5rem;padding-left:.9rem;color:#fff;font:500 .8125rem/1 var(--f);background:repeating-linear-gradient(135deg,#ffffff14 0 6px,transparent 6px 12px),linear-gradient(90deg,#6d3ad6,#9d6cff)}
+.sbar .fill svg{width:.95rem;height:.95rem;flex:none}
+.sbar .rest{flex:1;display:flex;align-items:center;justify-content:flex-end;padding-right:.9rem;font:500 .8125rem/1 var(--f);color:var(--fg3)}
+.lockline{display:flex;justify-content:space-between;gap:1rem;margin-top:.6rem;font-size:.8125rem;color:var(--fg3)}
 .lockp{padding:var(--s5);border-radius:var(--r-lg);background:#00000038;border:1px solid var(--line2)}
 .lockp-h{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:var(--s4)}
 .lockp-h span{font-size:.9375rem;color:var(--fg2)}
-.lockp-h output{font:500 1.125rem/1 var(--m);color:var(--fg)}
+.lockp-h output{font:500 1.125rem/1 var(--m);color:var(--fg);white-space:nowrap}
 .ramp{position:relative;height:3.5rem}
 .ramp svg{width:100%;height:100%}
 .ramp input{position:absolute;inset:auto 0 -.6rem 0;width:100%;margin:0;appearance:none;-webkit-appearance:none;background:none;height:1.5rem;cursor:pointer}
@@ -348,20 +339,39 @@ body.lock{overflow:hidden}
 .ramp input::-webkit-slider-thumb{-webkit-appearance:none;width:1.25rem;height:1.25rem;margin-top:-.6rem;border-radius:50%;background:#fff;border:4px solid var(--vio2);box-shadow:0 0 0 6px #9d6cff33}
 .ramp input::-moz-range-thumb{width:.75rem;height:.75rem;border-radius:50%;background:#fff;border:4px solid var(--vio2);box-shadow:0 0 0 6px #9d6cff33}
 .ramp input::-moz-range-track{background:transparent}
-.ramp-ends{display:flex;justify-content:space-between;gap:1rem;margin-top:var(--s4);font:500 .75rem/1.3 var(--m);color:var(--fg3)}
+.ramp-ends{display:flex;justify-content:space-between;gap:1rem;margin-top:var(--s4);font-size:.8125rem;line-height:1.3;color:var(--fg3)}
 .ramp-ends em{font-style:normal;color:var(--grn)}
 .lockp .note{margin-top:var(--s3);margin-bottom:0}
-.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border-top:1px solid var(--line)}
-.terms div{padding:.9rem 0;border-bottom:1px solid var(--line)}
-.terms div:nth-child(odd){padding-right:1rem}
-.terms div:nth-child(even){padding-left:1rem;border-left:1px solid var(--line)}
-.terms dt{font:500 .75rem/1.3 var(--m);color:var(--fg3);margin-bottom:.3rem}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.terms div{padding:.9rem 1rem}
+.terms div:first-child{padding-left:0}
+.terms div+div{border-left:1px solid var(--line)}
+.terms dt{font-size:.8125rem;color:var(--fg3);margin-bottom:.3rem}
 .terms dd{margin:0;font-weight:500;font-size:1rem}
 .sc .wchip{margin-top:0}
-.status{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .8rem;border-radius:999px;font:500 .75rem/1 var(--m);color:var(--gold);background:#e6b65c14;border:1px solid #e6b65c40}
+.status{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .8rem;border-radius:999px;font:500 .8125rem/1 var(--f);color:var(--gold);background:#e6b65c14;border:1px solid #e6b65c40}
 .status i{width:.45rem;height:.45rem;border-radius:50%;background:currentColor;animation:pulse 2.4s var(--ease) infinite}
 .status.live{color:var(--grn);background:#38e39114;border-color:#38e39155}
 @keyframes pulse{50%{opacity:.35}}
+
+/* tokenomics (+ liquidity, circulation) */
+.tk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,1rem + 4vw,6rem);align-items:center}
+.donut{position:relative;max-width:30rem;width:100%;margin-inline:auto}
+.donut svg{width:100%;height:auto;overflow:visible}
+.donut .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none}
+.donut .mid b{display:block;font-size:clamp(2.5rem,2rem + 1.6vw,3.5rem);font-weight:500;letter-spacing:-.05em;line-height:1}
+.donut .mid span{display:block;margin-top:.4rem;font-size:.8125rem;color:var(--fg3)}
+.donut text{font-family:var(--f);font-weight:600;font-size:8.5px}
+.legend{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.legend li{display:grid;grid-template-columns:.75rem minmax(0,1fr) 6.5rem;gap:var(--s4);align-items:start;padding:var(--s5) 0;border-bottom:1px solid var(--line)}
+.legend i{width:.75rem;height:.75rem;border-radius:3px;margin-top:.45rem}
+.legend b{display:block;font-weight:550;font-size:1.0625rem;letter-spacing:-.015em}
+.legend p{margin:.25rem 0 0;font-size:.9375rem;line-height:1.5}
+.legend strong{text-align:right;font-weight:550;font-size:1.25rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.4}
+.legend strong small{display:block;font-weight:400;font-size:.8125rem;color:var(--fg3);letter-spacing:0}
+.tk-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2rem,1rem + 4vw,6rem);margin-top:clamp(3.5rem,2.5rem + 3vw,6rem);padding-top:clamp(2.5rem,2rem + 2vw,4rem);border-top:1px solid var(--line)}
+.tk-more h3{font-size:clamp(1.375rem,1.2rem + .5vw,1.75rem);font-weight:500;letter-spacing:-.03em;margin-bottom:var(--s4)}
+.tk-more .cta{margin-top:var(--s5)}
 
 /* wallets (paper section) */
 .wl{border-top:1px solid var(--p-line);margin-top:var(--s7)}
@@ -370,38 +380,16 @@ body.lock{overflow:hidden}
 .wr p{font-size:.9375rem;margin:0;line-height:1.5}
 .wr code{display:block;padding:.75rem .9rem;border-radius:.625rem;background:#fff;border:1px solid var(--p-line);color:var(--p-ink);font-size:.8438rem;line-height:1.45;overflow-wrap:anywhere}
 .wr .acts{display:flex;gap:.4rem}
-.wallet-head{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:var(--s7);align-items:end}
-.wallet-head img{border-radius:var(--r-lg)}
-
-/* tokenomics */
-.tk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,1rem + 4vw,6rem);align-items:center}
-.donut{position:relative;max-width:26rem;width:100%;margin-inline:auto}
-.donut svg{width:100%;height:auto;overflow:visible}
-.donut .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none}
-.donut .mid b{display:block;font-size:clamp(2.5rem,2rem + 1.6vw,3.5rem);font-weight:600;letter-spacing:-.05em;line-height:1}
-.donut .mid span{display:block;margin-top:.4rem;font:500 .75rem/1 var(--m);color:var(--fg3)}
-.donut text{font-family:var(--m);font-weight:500;font-size:9px}
-.legend{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.legend li{display:grid;grid-template-columns:.75rem minmax(0,1fr) 7.5rem;gap:var(--s4);align-items:start;padding:var(--s5) 0;border-bottom:1px solid var(--line)}
-.legend i{width:.75rem;height:.75rem;border-radius:3px;margin-top:.45rem}
-.legend b{display:block;font-weight:600;font-size:1.0625rem;letter-spacing:-.015em}
-.legend p{margin:.25rem 0 0;font-size:.9375rem;line-height:1.5}
-.legend strong{text-align:right;font-weight:600;font-size:1.25rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.4}
-.legend strong small{display:block;font:500 .75rem/1.3 var(--m);color:var(--fg3);letter-spacing:0}
-
-/* liquidity */
-.lstat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
-.lstat div{padding:var(--s6) var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:#ffffff05}
-.lstat .chip{margin-bottom:var(--s5)}
-.lstat b{display:block;font-size:clamp(1.5rem,1.25rem + .9vw,2.125rem);font-weight:600;letter-spacing:-.04em;line-height:1.1;margin-bottom:.5rem}
-.lstat span{display:block;font-size:.9375rem;color:var(--fg2);line-height:1.5}
+.wallet-head{display:grid;grid-template-columns:minmax(0,1fr) 16rem;gap:var(--s7);align-items:end}
+.wallet-head .art img{border-radius:var(--r-lg)}
 
 /* governance + updates */
-.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s7);border-top:1px solid var(--line)}
-.checks li{display:flex;gap:.85rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid var(--line);color:var(--fg);font-size:1rem}
+.checks{list-style:none;margin:var(--s5) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s6);border-top:1px solid var(--line)}
+.checks li{display:flex;gap:.85rem;align-items:flex-start;padding:.9rem 0;border-bottom:1px solid var(--line);color:var(--fg);font-size:.9688rem}
 .checks svg{flex:none;width:1.1rem;height:1.1rem;margin-top:.2rem;color:var(--grn)}
-.archive{margin-top:var(--s7)}
-.archive h3{font-size:1.125rem;margin-bottom:var(--s4)}
+.upd h3{font-size:clamp(1.375rem,1.2rem + .5vw,1.75rem);font-weight:500;letter-spacing:-.03em;margin-bottom:var(--s3)}
+.archive{margin-top:var(--s6)}
+.archive h4{font-size:1rem;font-weight:500;margin-bottom:var(--s3)}
 .arow{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;padding:var(--s4) var(--s5);border-radius:var(--r-md);border:1px solid var(--line);background:#ffffff05;font-size:.9375rem;color:var(--fg2);margin-bottom:.5rem}
 .arow a{color:var(--grn);text-decoration:none;font-weight:500}
 .arow a:hover{text-decoration:underline}
@@ -413,7 +401,7 @@ body.lock{overflow:hidden}
 .tl li::after{content:"";position:absolute;top:.825rem;left:.875rem;right:calc(var(--s5)*-1);height:1px;background:linear-gradient(90deg,#38e39188,#9d6cff55)}
 .tl li:last-child::after{background:repeating-linear-gradient(90deg,#9d6cff55 0 6px,transparent 6px 12px);right:0}
 .tl li:last-child::before{border-color:var(--vio);box-shadow:0 0 0 6px #9d6cff18}
-.tl time{font:500 .8125rem/1.3 var(--m);color:var(--grn);margin-bottom:.6rem}
+.tl time{font-size:.875rem;font-weight:500;color:var(--grn);margin-bottom:.6rem}
 .tl li:last-child time{color:#cdb6ff}
 .tl h3{font-size:1.25rem;margin-bottom:.4rem}
 .tl p{font-size:.9375rem;line-height:1.55;margin-bottom:var(--s4)}
@@ -423,19 +411,18 @@ body.lock{overflow:hidden}
 
 /* markets */
 .cabar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s4);align-items:center;padding:var(--s4) var(--s4) var(--s4) var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:#00000033;margin-bottom:var(--s7)}
-.cabar b{font:500 .75rem/1 var(--m);color:var(--fg3);letter-spacing:.03em;white-space:nowrap}
+.cabar b{font-weight:500;font-size:.875rem;color:var(--fg);white-space:nowrap}
 .cabar .ca-v{font-size:.9375rem;color:var(--fg2)}
 .cabar .ca-v.mono{color:var(--fg);overflow-wrap:anywhere;font-size:.875rem}
 .mkt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}
 .mgrp{padding:var(--s5);border-radius:var(--r-xl);border:1px solid var(--line);background:#ffffff05}
 .mgrp>h3{font-size:1.25rem;margin:0 0 .25rem}
 .mgrp>p{font-size:.875rem;margin-bottom:var(--s4)}
-.msub{font:500 .75rem/1 var(--m);color:var(--fg3);letter-spacing:.04em;margin:var(--s5) 0 var(--s2)}
+.msub{font-size:.8125rem;font-weight:600;color:var(--fg3);margin:var(--s5) 0 var(--s2)}
 .mrow{display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;gap:var(--s4);align-items:center;padding:.8rem .75rem;margin-inline:-.75rem;border-radius:var(--r-md);text-decoration:none;transition:background .3s var(--ease)}
 .mrow+.mrow{border-top:1px solid var(--line2)}
 a.mrow[href]:hover{background:#ffffff0b}
-.mrow img,.mrow .mono-ic{width:2.5rem;height:2.5rem;border-radius:.7rem;background:#ffffff0d}
-.mrow .mono-ic{display:grid;place-items:center;font:600 .875rem/1 var(--f)}
+.mrow img{width:2.5rem;height:2.5rem;border-radius:.7rem;background:#ffffff0d}
 .mrow[aria-disabled=true] img{filter:grayscale(.35);opacity:.8}
 .mrow b{display:block;font-weight:500;font-size:1rem}
 .mrow small{display:block;font-size:.8125rem;color:var(--fg3)}
@@ -443,65 +430,58 @@ a.mrow[href]:hover{background:#ffffff0b}
 .mrow .go svg{width:.75rem;height:.75rem}
 .mkt-note{margin-top:var(--s5)}
 
-/* whitepaper band */
-.wp-band{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:var(--s7);align-items:center;padding:clamp(2rem,1.2rem + 3vw,4.5rem);border-radius:var(--r-xl);background:radial-gradient(70% 90% at 100% 50%,#6d3ad640,transparent 70%),linear-gradient(135deg,#140d24,#0b0912);border:1px solid var(--line);overflow:hidden}
-.wp-band h2{margin-bottom:var(--s5)}
-.wp-band p{max-width:34rem;margin-bottom:var(--s6)}
-.wp-band img{max-width:20rem;margin-inline:auto;width:100%;border-radius:var(--r-lg)}
-
-/* channels banner (new CHASE art above the FAQ) */
-.chan{position:relative;border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--line);background:#0b0912;min-height:clamp(26rem,20rem + 14vw,36rem);display:flex;align-items:center}
-.chan>img{position:absolute;top:0;right:0;bottom:0;width:62%;height:100%;object-fit:cover;object-position:50% 55%}
-.chan::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b0912 0%,#0b0912 38%,#0b091200 56%),linear-gradient(0deg,#0b0912 0%,#0b091200 18%)}
-.chan-in{position:relative;z-index:2;padding:clamp(2rem,1.2rem + 3vw,4.5rem);max-width:34rem}
+/* whitepaper + official channels (CHASE art above the FAQ) */
+.chan{position:relative;border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--line);background:#0b0912;min-height:clamp(28rem,20rem + 14vw,38rem);display:flex;align-items:center}
+.chan>img{position:absolute;top:0;right:0;bottom:0;width:60%;height:100%;object-fit:cover;object-position:50% 55%}
+.chan::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b0912 0%,#0b0912 40%,#0b091200 58%),linear-gradient(0deg,#0b0912 0%,#0b091200 18%)}
+.chan-in{position:relative;z-index:2;padding:clamp(2rem,1.2rem + 3vw,4.5rem);width:100%;max-width:38rem}
 .chan-in h2{margin-bottom:var(--s4)}
-.chan-in .lead{margin-bottom:var(--s6)}
-.clinks{display:grid;gap:0;border-top:1px solid var(--line)}
-.clinks a,.clinks div{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .4s var(--ease),color .3s}
-.clinks small{font:500 .75rem/1 var(--m);color:var(--fg3);width:5.5rem;flex:none}
+.chan-in .lead{margin-bottom:var(--s5)}
+.clinks{display:grid;gap:0;margin-top:var(--s6);border-top:1px solid var(--line)}
+.clinks a,.clinks div{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.clinks small{font-size:.875rem;color:var(--fg3);width:6rem;flex:none}
 .clinks b{flex:1;font-weight:500;font-size:1.0625rem}
 .clinks svg{width:.85rem;height:.85rem;color:var(--fg3);transition:transform .4s var(--ease),color .3s}
 .clinks a:hover svg{transform:translate(2px,-2px);color:var(--grn)}
 
-/* faq */
-.faq-g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2.5rem,1rem + 4vw,6rem);align-items:start}
+/* faq (paper) */
+.faq-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2.5rem,1rem + 4vw,6rem);align-items:start}
 .faq-side{position:sticky;top:calc(var(--hdr) + 2rem)}
 .faq-side h2{margin-bottom:var(--s5)}
 .faq-side p{margin-bottom:var(--s5)}
-.faq{border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
+.faq{border-top:1px solid var(--p-line)}
+.faq details{border-bottom:1px solid var(--p-line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s5);padding:1.35rem 0;font-weight:500;font-size:clamp(1.0625rem,1rem + .25vw,1.1875rem);letter-spacing:-.015em;line-height:1.35}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary i{position:relative;flex:none;width:2rem;height:2rem;border-radius:50%;border:1px solid var(--line);transition:background .3s,border-color .3s,transform .45s var(--ease)}
-.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:.7rem;height:1.5px;margin:-.75px 0 0 -.35rem;background:var(--fg);border-radius:2px;transition:transform .45s var(--ease)}
+.faq summary i{position:relative;flex:none;width:2rem;height:2rem;border-radius:50%;border:1px solid #15111e2e;transition:background .3s,border-color .3s,transform .45s var(--ease)}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:.7rem;height:1.5px;margin:-.75px 0 0 -.35rem;background:var(--p-ink);border-radius:2px;transition:transform .45s var(--ease),background .3s}
 .faq summary i::after{transform:rotate(90deg)}
 .faq details[open] summary i{background:var(--vio2);border-color:var(--vio2)}
+.faq details[open] summary i::before,.faq details[open] summary i::after{background:#fff}
 .faq details[open] summary i::after{transform:rotate(0)}
-.faq summary:hover i{border-color:#ffffff40}
+.faq summary:hover i{border-color:#15111e66}
 .faq details p{margin:0;padding:0 3.5rem 1.5rem 0;font-size:1rem;max-width:44rem}
 
-/* final + footer */
-.final{text-align:center;background:radial-gradient(50% 70% at 50% 100%,#4a22a055,transparent 70%),var(--ink);padding-bottom:calc(var(--sec)*.8)}
-.final img{width:min(17rem,64%);margin:0 auto var(--s6);mix-blend-mode:screen}
-.final h2{font-size:clamp(2.75rem,1.6rem + 4.4vw,5.5rem);letter-spacing:-.05em;line-height:.98}
-.final h2 span{background:linear-gradient(100deg,#b892ff 10%,#4ff0a3 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.final .lead{margin:var(--s5) auto var(--s7)}
-.final .cta{justify-content:center}
-.ft{position:relative;background:#050408;border-top:1px solid var(--line2);overflow:hidden;padding-top:var(--s8)}
+/* footer (also the closing call to action) */
+.ft{position:relative;background:radial-gradient(50% 45% at 50% 0%,#4a22a044,transparent 70%),#050408;overflow:hidden;padding-top:var(--sec)}
 .ft::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#9d6cff,#38e391,transparent);opacity:.6}
-.ft-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s7);align-items:start}
-.ft-brand img{height:3.25rem;width:auto;mix-blend-mode:screen;margin-bottom:var(--s4)}
-.ft-brand .slogan{font-size:clamp(1.5rem,1.2rem + 1vw,2.125rem);font-weight:600;letter-spacing:-.04em;line-height:1.1;color:var(--fg);margin-bottom:var(--s5)}
-.ft-brand .slogan span{color:var(--grn)}
-.ft-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s6)}
-.ft-cols h4{font:500 .75rem/1 var(--m);color:var(--fg3);letter-spacing:.04em;margin-bottom:var(--s4)}
-.ft-cols a,.ft-cols span{display:block;padding:.3rem 0;color:var(--fg2);text-decoration:none;font-size:.9375rem}
+.ft-cta{text-align:center;max-width:52rem;margin-inline:auto}
+.ft-cta img{width:min(15rem,60%);margin:0 auto var(--s6);mix-blend-mode:screen}
+.ft-cta .slogan{font-size:clamp(2.75rem,1.6rem + 4.4vw,5.5rem);font-weight:550;letter-spacing:-.05em;line-height:.98}
+.slogan span{background:linear-gradient(100deg,#b892ff 10%,#4ff0a3 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ft-cta .lead{margin:var(--s5) auto var(--s6)}
+.ft-cta .cta{justify-content:center}
+.ft-mid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:var(--s6);margin-top:clamp(4rem,3rem + 4vw,7rem);padding-top:var(--s6);border-top:1px solid var(--line2)}
+.ft-mid .soc{margin-top:0}
+.ft-cols{display:flex;flex-wrap:wrap;gap:var(--s5) clamp(2rem,1rem + 4vw,5rem)}
+.ft-cols h4{font-size:.875rem;font-weight:500;color:var(--fg3);margin-bottom:var(--s3)}
+.ft-cols a,.ft-cols span{display:block;padding:.25rem 0;color:var(--fg2);text-decoration:none;font-size:.9375rem}
 .ft-cols a:hover{color:var(--fg)}
-.ft-disc{margin-top:var(--s8);padding-top:var(--s5);border-top:1px solid var(--line2);font-size:.8125rem;color:var(--fg3);max-width:62rem}
-.ft-bottom{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;align-items:center;padding:var(--s4) 0 var(--s5);font-size:.8125rem;color:var(--fg3)}
+.ft-word{display:block;margin-top:clamp(3rem,2rem + 3vw,5rem);font-weight:700;font-size:clamp(7rem,26vw,24rem);line-height:.78;letter-spacing:-.07em;text-align:center;color:transparent;background:linear-gradient(180deg,#a87dff70 0%,#38e39133 65%,#38e39100 100%);-webkit-background-clip:text;background-clip:text;user-select:none;pointer-events:none}
+.ft-disc{margin-top:var(--s6);padding-top:var(--s5);border-top:1px solid var(--line2);font-size:.8125rem;color:var(--fg3);max-width:62rem}
+.ft-bottom{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;align-items:center;padding:var(--s4) 0 var(--s6);font-size:.8125rem;color:var(--fg3)}
 .ft-bottom a{color:var(--fg3);text-decoration:none}
 .ft-bottom a:hover{color:var(--fg)}
-.ft-word{display:block;margin:var(--s6) auto calc(-1 * clamp(2rem,6vw,9rem));font-weight:700;font-size:clamp(9rem,34vw,34rem);line-height:.8;letter-spacing:-.07em;text-align:center;color:transparent;-webkit-text-stroke:1px #b892ff40;background:linear-gradient(180deg,#9d6cff5c 0%,#38e39124 55%,transparent 85%);-webkit-background-clip:text;background-clip:text;user-select:none;pointer-events:none}
 
 /* 6. responsive */
 @media (min-width:1800px){html{font-size:112.5%}}
@@ -510,8 +490,6 @@ a.mrow[href]:hover{background:#ffffff0b}
 @media (max-width:1180px){
   .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:var(--s7)}
   .steps li:nth-child(3)::after{display:none}
-  .split.w5-7{grid-template-columns:minmax(0,1fr)}
-  .split.w5-7 .sh{margin-bottom:var(--s5)!important}
 }
 @media (max-width:1060px){
   .mm,.hdr-cta{display:none}
@@ -519,32 +497,37 @@ a.mrow[href]:hover{background:#ffffff0b}
   .mega{display:none}
 }
 @media (max-width:960px){
-  .split,.split.w6-5,.split.w5-7,.hero-g,.stake-g,.tk,.faq-g,.wp-band,.ft-top,.wallet-head{grid-template-columns:minmax(0,1fr)}
+  .split,.split.w6-5,.split.w5-7,.hero-g,.stake-g,.tk,.faq-g,.wallet-head,.risk,.tk-more{grid-template-columns:minmax(0,1fr)}
   .split.rev>:first-child{order:2}
   .faq-side{position:static}
-  .art{max-width:28rem;margin-inline:auto}
+  .art,.art.narrow{max-width:26rem;margin-inline:auto}
+  .stake-art{display:none}
   .tl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s7)}
   .tl li:nth-child(2)::after{display:none}
-  .eco-cols{grid-template-columns:minmax(0,1fr)}
   .vid{max-width:20rem}
-  .wallet-head img{max-width:16rem}
+  .wallet-head .art{display:none}
   .wr{grid-template-columns:minmax(0,1fr) auto}
   .wr>div:first-child{grid-column:1/-1}
-  .wp-band img{max-width:16rem}
-  .ledger.c4{--cols:2}
-  .ledger.c4>div:nth-child(n){padding-left:var(--s5);border-left:1px solid var(--line)}
-  .ledger.c4>div:nth-child(2n+1){padding-left:0;border-left:0}
-  .ledger.c5{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .ledger.c5>div:nth-child(n){padding-left:var(--s5);border-left:1px solid var(--line)}
-  .ledger.c5>div:nth-child(3n+1){padding-left:0;border-left:0}
+  .ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ledger>div:nth-child(n){padding-left:var(--s5);border-left:1px solid var(--line)}
+  .ledger>div:nth-child(2n+1){padding-left:0;border-left:0}
   .mkt,.streams{grid-template-columns:minmax(0,1fr)}
   .chan{min-height:0;flex-direction:column;align-items:stretch}
-  .chan>img{position:relative;width:100%;height:auto;aspect-ratio:16/10;order:-1;object-position:50% 50%}
-  .chan::before{background:linear-gradient(180deg,#0b091200 30%,#0b0912 calc(min(62.5vw,38rem)))}
-  .chan-in{max-width:none;margin-top:-4rem}
+  .chan>img{position:relative;width:100%;height:auto;aspect-ratio:16/9;order:-1;object-position:50% 50%}
+  .chan::before{background:linear-gradient(180deg,#0b091200 35%,#0b0912 calc(min(56.25vw,36rem)))}
+  .chan-in{max-width:none;margin-top:-1.5rem}
 }
 @media (max-width:767px){
   body{font-size:1rem}
+  :root{--sec:4.25rem}
+  .art,.art.narrow{max-width:16rem}
+  .wallet-head .art{display:none}
+  .ft-cta img{width:9rem}
+  .mrow{padding:.65rem .75rem}
+  .eq{gap:.5rem .9rem}
+  .eq div b{font-size:2.125rem}
+  .eq div span{font-size:.8125rem;margin-top:.35rem}
+  .eq i{font-size:1.5rem;padding-bottom:1.6rem}
   .slider{display:flex!important;gap:var(--s4)!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding-bottom:.25rem}
   .slider::-webkit-scrollbar{display:none}
   .slider>*{flex:0 0 84%;scroll-snap-align:start}
@@ -557,17 +540,13 @@ a.mrow[href]:hover{background:#ffffff0b}
   .tl li{padding:2.75rem var(--s5) var(--s5);border-radius:var(--r-lg);border:1px solid var(--line);background:#ffffff05}
   .tl li::before{top:var(--s5);left:var(--s5)}
   .tl li::after{display:none}
-  .rules .ledger{border-top:0}
-  .rules .ledger>div:nth-child(n){padding:var(--s5);border:1px solid var(--line);border-radius:var(--r-lg);background:#ffffff05}
-  .ledger.c5,.ledger.c3,.ledger.list{grid-template-columns:minmax(0,1fr)}
-  .ledger.c5>div:nth-child(n),.ledger.c3>div:nth-child(n),.ledger.list>div:nth-child(n){display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;border-left:0}
-  .ledger.c5 small,.ledger.c3 small,.ledger.list small{margin:0}
-  .ledger.c5 b,.ledger.c3 b,.ledger.list b{font-size:1.125rem;text-align:right}
-  .eco-pair,.lstat,.checks{grid-template-columns:minmax(0,1fr)}
-  .checks{gap:0}
+  .rl li{grid-template-columns:minmax(0,1fr);gap:.25rem}
+  .checks{grid-template-columns:minmax(0,1fr);gap:0}
   .months{grid-template-columns:repeat(6,minmax(0,1fr))}
   .terms{grid-template-columns:minmax(0,1fr)}
-  .terms div:nth-child(n){padding:.8rem 0;border-left:0}
+  .terms div:nth-child(n){display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-left:0}
+  .terms div+div{border-top:1px solid var(--line)}
+  .terms dt{margin:0}
   .legend li{grid-template-columns:.75rem minmax(0,1fr) auto}
   .wr{grid-template-columns:minmax(0,1fr)}
   .wr .acts .ib{flex:1;justify-content:center}
@@ -577,14 +556,15 @@ a.mrow[href]:hover{background:#ffffff0b}
   .ca,.cabar{grid-template-columns:minmax(0,1fr)}
   .ca .ib,.cabar .ib{grid-column:1;grid-row:auto;justify-self:start}
   .faq details p{padding-right:0}
-  .fbar div{font-size:.8125rem;padding:.75rem .6rem}
+  .fbar{border-radius:1.25rem}
+  .fbar div{font-size:.8125rem;padding:.75rem .6rem;border-radius:1rem}
   .hero .cta .btn{flex:1 1 auto}
-  .ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
   .soc span{display:none}
   .vid{max-width:15rem}
-  .wallet-head img{max-width:12rem}
   .ramp-ends{flex-wrap:wrap}
   .ramp-ends em{order:-1;width:100%;text-align:center}
+  .ft-mid{flex-direction:column}
+  .ft-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
@@ -599,72 +579,70 @@ a.mrow[href]:hover{background:#ffffff0b}
     <a class="brand" href="#top" aria-label="SX3 Protocol home"><img src="img/logo-sm.webp" alt="SX3 Protocol" width="160" height="107"></a>
     <nav class="mm" aria-label="Main">
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mg-protocol">Protocol <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <div class="mega" id="mg-protocol" data-mega>
+        <div class="wrap mega-in">
+          <div class="mega-links"><h4>Protocol</h4>
+            <a href="#overview"><b>What is SX3?</b><span>The protocol at a glance</span></a>
+            <a href="#mechanism"><b>How it works</b><span>From launch to rewards, step by step</span></a>
+            <a href="#equity"><b>3x SOL equity pool</b><span>The public perpetual position</span></a>
+            <a href="#risk"><b>Risk rules</b><span>Published limits and holder votes</span></a>
+            <a href="#reserve"><b>Emergency reserve</b><span>$100,000 restart reserve</span></a>
+          </div>
+          <a class="mega-feat" href="#mechanism"><img data-src="img/clean/chase-approve-600.webp" alt="" width="600" height="600" decoding="async"><b>How SX3 works</b><span>Six steps from fair launch to staking rewards.</span></a>
+        </div>
+      </div>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mg-earn">Earn <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <div class="mega" id="mg-earn" data-mega>
+        <div class="wrap mega-in">
+          <div class="mega-links"><h4>Earn</h4>
+            <a href="#rewards"><b>Rewards</b><span>USDT and SX3, kept separate</span></a>
+            <a href="#fees"><b>Trading fees</b><span>The 50/50 split and payout months</span></a>
+            <a href="#profit"><b>Yearly distribution</b><span>A conditional profit share</span></a>
+            <a href="#staking"><b>Stake &amp; Earn</b><span>500M SX3 native staking on Streamflow</span></a>
+          </div>
+          <a class="mega-feat" href="#staking"><img data-src="img/chase-run.webp" alt="" width="1100" height="738" decoding="async"><b>Stake &amp; Earn</b><span>The staking pool opens on launch day, January 1, 2027.</span></a>
+        </div>
+      </div>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mg-token">Token <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <div class="mega" id="mg-token" data-mega>
+        <div class="wrap mega-in">
+          <div class="mega-links"><h4>Token</h4>
+            <a href="#tokenomics"><b>Tokenomics</b><span>1B supply and how it is allocated</span></a>
+            <a href="#liquidity"><b>Liquidity</b><span>Permanently locked Raydium LP</span></a>
+            <a href="#supply"><b>Circulating supply</b><span>What is locked and what circulates</span></a>
+            <a href="#transparency"><b>Wallets</b><span>Five public addresses on Solscan</span></a>
+          </div>
+          <a class="mega-feat" href="#transparency"><img data-src="img/clean/chase-wallets-600.webp" alt="" width="480" height="600" decoding="async"><b>Verify every wallet</b><span>Copy any address or open it on Solscan.</span></a>
+        </div>
+      </div>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mg-launch">Launch <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button>
+      <div class="mega" id="mg-launch" data-mega>
+        <div class="wrap mega-in">
+          <div class="mega-links"><h4>Launch</h4>
+            <a href="#roadmap"><b>Roadmap</b><span>Launch day and exchange listings</span></a>
+            <a href="#markets"><b>Markets</b><span>Where to buy and track SX3</span></a>
+            <a href="#governance"><b>Governance</b><span>Seven-day holder votes</span></a>
+            <a href="#updates"><b>Weekly updates</b><span>Every Friday on X</span></a>
+            <a href="#docs"><b>Whitepaper</b><span>The full protocol document</span></a>
+            <a href="#channels"><b>Official channels</b><span>Website, X and Telegram</span></a>
+          </div>
+          <a class="mega-feat wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener"><img data-src="img/clean/chase-verify-600.webp" alt="" width="600" height="600" decoding="async"><b>Read the whitepaper ↗</b><span>Mechanism, tokenomics, risk rules and wallets in one PDF.</span></a>
+        </div>
+      </div>
       <a class="mm-l" href="#faq">FAQ</a>
     </nav>
     <a class="btn pri sm hdr-cta wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Whitepaper</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mob"><i></i><i></i></button>
   </div>
-
-  <div class="mega" id="mg-protocol" data-mega>
-    <div class="wrap mega-in">
-      <div class="mega-links"><h4>Protocol</h4>
-        <a href="#overview"><b>Overview</b><span>The protocol at a glance</span></a>
-        <a href="#what"><b>What is SX3?</b><span>The idea behind the token</span></a>
-        <a href="#mechanism"><b>How it works</b><span>From launch to rewards, step by step</span></a>
-        <a href="#equity"><b>3x SOL equity pool</b><span>The public perpetual position</span></a>
-        <a href="#risk"><b>Risk rules</b><span>Published limits and holder votes</span></a>
-        <a href="#reserve"><b>Emergency reserve</b><span>$100,000 restart reserve</span></a>
-      </div>
-      <a class="mega-feat" href="#mechanism"><img src="img/chase-approve.webp" alt="" width="800" height="800" loading="lazy" decoding="async"><b>How SX3 works</b><span>Six steps from fair launch to staking rewards.</span></a>
-    </div>
-  </div>
-  <div class="mega" id="mg-earn" data-mega>
-    <div class="wrap mega-in">
-      <div class="mega-links"><h4>Earn</h4>
-        <a href="#rewards"><b>Rewards</b><span>USDT and SX3, kept separate</span></a>
-        <a href="#fees"><b>Trading fees</b><span>The 50/50 split and payout months</span></a>
-        <a href="#profit"><b>Yearly distribution</b><span>A conditional profit share</span></a>
-        <a href="#staking"><b>Stake &amp; Earn</b><span>500M SX3 native staking on Streamflow</span></a>
-      </div>
-      <a class="mega-feat" href="#staking"><img src="img/chase-run.webp" alt="" width="1100" height="738" loading="lazy" decoding="async"><b>Stake &amp; Earn</b><span>The staking pool opens on launch day, January 1, 2027.</span></a>
-    </div>
-  </div>
-  <div class="mega" id="mg-token" data-mega>
-    <div class="wrap mega-in">
-      <div class="mega-links"><h4>Token</h4>
-        <a href="#tokenomics"><b>Tokenomics</b><span>1B supply and how it is allocated</span></a>
-        <a href="#liquidity"><b>Liquidity</b><span>Permanently locked Raydium LP</span></a>
-        <a href="#supply"><b>Circulating supply</b><span>What is locked and what circulates</span></a>
-        <a href="#transparency"><b>Wallets</b><span>Five public addresses on Solscan</span></a>
-      </div>
-      <a class="mega-feat" href="#transparency"><img src="img/chase-wallets.webp" alt="" width="800" height="999" loading="lazy" decoding="async"><b>Verify every wallet</b><span>Copy any address or open it on Solscan.</span></a>
-    </div>
-  </div>
-  <div class="mega" id="mg-launch" data-mega>
-    <div class="wrap mega-in">
-      <div class="mega-links"><h4>Launch</h4>
-        <a href="#roadmap"><b>Roadmap</b><span>Launch day and exchange listings</span></a>
-        <a href="#markets"><b>Markets</b><span>Where to buy and track SX3</span></a>
-        <a href="#updates"><b>Weekly updates</b><span>Every Friday on X</span></a>
-        <a href="#governance"><b>Governance</b><span>Seven-day holder votes</span></a>
-        <a href="#docs"><b>Whitepaper</b><span>The full protocol document</span></a>
-        <a href="#channels"><b>Official channels</b><span>Website, X and Telegram</span></a>
-      </div>
-      <a class="mega-feat wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener"><img src="img/chase-protocol.webp" alt="" width="800" height="800" loading="lazy" decoding="async"><b>Read the whitepaper ↗</b><span>Mechanism, tokenomics, risk rules and wallets in one PDF.</span></a>
-    </div>
-  </div>
 </header>
 
 <div class="mob" id="mob" aria-label="Menu">
-  <details class="mob-item"><summary>Protocol <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#overview">Overview</a><a href="#what">What is SX3?</a><a href="#mechanism">How it works</a><a href="#equity">3x SOL equity pool</a><a href="#risk">Risk rules</a><a href="#reserve">Emergency reserve</a></div></details>
+  <details class="mob-item"><summary>Protocol <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#overview">What is SX3?</a><a href="#mechanism">How it works</a><a href="#equity">3x SOL equity pool</a><a href="#risk">Risk rules</a><a href="#reserve">Emergency reserve</a></div></details>
   <details class="mob-item"><summary>Earn <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#rewards">Rewards</a><a href="#fees">Trading fees</a><a href="#profit">Yearly distribution</a><a href="#staking">Stake &amp; Earn</a></div></details>
   <details class="mob-item"><summary>Token <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#tokenomics">Tokenomics</a><a href="#liquidity">Liquidity</a><a href="#supply">Circulating supply</a><a href="#transparency">Wallets</a></div></details>
-  <details class="mob-item"><summary>Launch <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#roadmap">Roadmap</a><a href="#markets">Markets</a><a href="#updates">Weekly updates</a><a href="#governance">Governance</a><a href="#docs">Whitepaper</a><a href="#channels">Official channels</a></div></details>
+  <details class="mob-item"><summary>Launch <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><div><a href="#roadmap">Roadmap</a><a href="#markets">Markets</a><a href="#governance">Governance</a><a href="#updates">Weekly updates</a><a href="#docs">Whitepaper</a><a href="#channels">Official channels</a></div></details>
   <a class="mob-faq mob-item" href="#faq">FAQ</a>
-  <div class="mob-cta mob-item"><a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Read the whitepaper <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a><a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Telegram</a><a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">X</a></div>
+  <div class="mob-cta mob-item"><a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Read the whitepaper <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a><a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Telegram</a><a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">X</a></div>
 </div>
 
 <main id="main">
@@ -673,23 +651,23 @@ a.mrow[href]:hover{background:#ffffff0b}
 <section class="hero" id="top">
   <div class="wrap hero-g">
     <div>
-      <h1>Stake it.<br>Track it. <span>SX3.</span></h1>
+      <h1>Stake it.<br>Track it.&nbsp;<span>SX3.</span></h1>
       <p class="sub">First Transparent Leveraged Equity Token (TLE) on Solana</p>
       <p class="lead">A Solana token supported by a public 3x SOL equity pool, fee-funded USDT rewards, native SX3 staking and published reserve wallets.</p>
       <div class="cta">
-        <a class="btn pri" href="#mechanism">How it works <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2.5v7M2.5 6 6 9.5 9.5 6"/></svg></span></a>
+        <a class="btn pri" href="#overview">Explore the protocol <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2.5v7M2.5 6 6 9.5 9.5 6"/></svg></span></a>
         <a class="btn wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Read the whitepaper ↗</a>
       </div>
       <div class="ca" id="caBox">
-        <div class="ca-h"><b>Contract address</b><span class="chip w" id="phasePill"><span class="dot"></span>Pre-launch: fair launch January 1, 2027</span></div>
+        <div class="ca-h"><b>Contract address</b><span class="chip w" id="phasePill"><span class="dot"></span>Pre-launch: January 1, 2027</span></div>
         <span class="ca-v" id="caText">Published here and on @SX3Protocol at launch on January 1, 2027. Any address shared before then is not official.</span>
         <button class="ib" id="caCopy" type="button" hidden>Copy CA</button>
       </div>
-      <div class="hero-meta"><span class="chip g"><span class="dot"></span>Solana</span><span class="chip">$SX3</span><span class="chip">1B total supply</span></div>
+      <div class="hero-meta"><span class="sol">Solana</span><span>$SX3</span><span>1B total supply</span><span>Mascot: CHASE</span></div>
       <div class="soc">
         <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
         <a href="https://t.me/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1Z"/></svg></a>
-        <span>CHASE is the official SX3 mascot.</span>
+        <span>@SX3Protocol on X and Telegram</span>
       </div>
     </div>
     <div class="vid">
@@ -700,112 +678,81 @@ a.mrow[href]:hover{background:#ffffff0b}
   </div>
 </section>
 
-<div class="marq" aria-hidden="true"><div><span>3x SOL equity pool</span><span>50/50 fee split</span><span>USDT rewards</span><span>Native SX3 staking</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Fair launch January 1, 2027</span><span>3x SOL equity pool</span><span>50/50 fee split</span><span>USDT rewards</span><span>Native SX3 staking</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Fair launch January 1, 2027</span></div></div>
-
-<!-- OVERVIEW -->
+<!-- OVERVIEW / WHAT IS SX3 -->
 <section id="overview" class="t-ink">
   <div class="wrap">
-    <div class="sh rv">
-      <h2>The protocol at a glance</h2>
-      <p class="lead">A public leveraged SOL equity pool, two reward streams, a conditional yearly distribution, locked Raydium liquidity and a pre-funded restart reserve.</p>
-    </div>
-    <div class="ledger c4 rv" id="ovGrid"></div>
-    <p class="note" style="margin-top:var(--s5)">Figures from the SX3 whitepaper. Not a promise of returns.</p>
-  </div>
-</section>
-
-<!-- WHAT -->
-<section id="what" class="t-ink cont">
-  <div class="wrap split rev">
-    <figure class="art bezel rv"><img src="img/chase-3x.webp" alt="CHASE beside a large 3x, representing the 3x SOL equity pool" width="800" height="800" loading="lazy" decoding="async"></figure>
-    <div class="body-copy">
-      <h2>What is SX3?</h2>
-      <p>SX3 is a Solana token built around a transparent leveraged equity mechanism. $100,000 is deployed as margin on a 3x SOL perpetual, targeting about $300,000 in notional exposure, from a published wallet anyone can track.</p>
-      <p>Trading fees are split in two: half grows the equity pool, half funds USDT staking rewards. A separate 500M SX3 allocation, locked for five years, funds native staking rewards. A conditional yearly profit distribution and a $100,000 emergency reserve complete the design.</p>
-      <div class="callout"><b>Important:</b> holding SX3 does not give you ownership of the perpetual position. The equity pool is a public project reserve, not a claim on its assets.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ECOSYSTEM -->
-<section id="ecosystem" class="t-vio">
-  <div class="wrap split w5-7">
-    <div class="sh" style="margin-bottom:0">
-      <h2>How the parts connect</h2>
-      <p class="lead">Trading fees feed two streams. The locked staking allocation and the emergency reserve are funded separately.</p>
-    </div>
-    <div class="eco rv">
-      <div class="node top"><b>SX3 token</b><span>Solana · 1B total supply</span></div>
-      <div class="eco-cols">
-        <div class="eco-col">
-          <div class="node"><b>Trading fees</b><span>Raydium and pump.fun creator rewards, collected in the Fees wallet</span></div>
-          <div class="eco-lab">50 / 50 split</div>
-          <div class="eco-pair">
-            <div class="node g"><span class="chip g">50% of fees</span><b>USDT staking rewards</b><span>Converted to USDT, paid via Streamflow</span></div>
-            <div class="node v"><span class="chip v">50% of fees</span><b>Equity pool</b><span>Adds margin or size to the 3x SOL position</span></div>
-          </div>
-        </div>
-        <div class="eco-col sep">
-          <div class="node"><b>Locked allocation</b><span>500M SX3 bought at launch with external investor funds, locked 5 years on Streamflow for native staking rewards.</span><em class="tag">Separate from the fee split</em></div>
-        </div>
+    <div class="split w5-7 top">
+      <h2 id="what">What is SX3?</h2>
+      <div class="body-copy">
+        <p class="ov-big">SX3 is a Solana token built around a transparent leveraged equity mechanism: $100,000 of margin on a 3x SOL perpetual, held in a wallet anyone can track.</p>
+        <p>Trading fees are split evenly between that equity pool and USDT rewards for stakers. A separate 500M SX3 allocation, locked for five years, funds native staking rewards. A conditional yearly profit distribution and a $100,000 restart reserve complete the design.</p>
+        <div class="callout"><b>Important:</b> holding SX3 does not give you ownership of the perpetual position. The equity pool is a public project reserve, not a claim on its assets.</div>
       </div>
-      <div class="node dash"><b>Also in place</b><span>Yearly profit distribution · Emergency reserve · Holder votes · Public wallets</span></div>
-      <p class="note">Simplified diagram.</p>
     </div>
+    <div class="ledger ov-grid rv" id="ovGrid"></div>
+    <p class="note mt5">Figures from the SX3 whitepaper. Not a promise of returns.</p>
   </div>
 </section>
 
 <!-- MECHANISM -->
-<section id="mechanism" class="t-vio cont">
+<section id="mechanism" class="t-vio">
   <div class="wrap">
-    <div class="sh"><h2>How SX3 works</h2></div>
+    <div class="sh" id="ecosystem">
+      <h2>How SX3 works</h2>
+      <p class="lead">Trading fees feed two streams. The locked staking allocation and the emergency reserve are funded separately.</p>
+    </div>
     <ol class="steps slider" id="steps"></ol>
   </div>
 </section>
 
-<!-- EQUITY -->
+<!-- EQUITY POOL + RISK RULES -->
 <section id="equity" class="t-ink">
-  <div class="wrap split w6-5">
-    <div>
-      <h2 style="margin-bottom:var(--s5)">The 3x SOL equity pool</h2>
-      <p class="lead" style="margin-bottom:var(--s7)">$100,000 margin on a 3x SOL perpetual, targeting about $300,000 notional, held on a Solana perpetual protocol. Half of all trading fees are added to the pool as extra margin or position size. The controlling wallet is public, so anyone can follow its activity.</p>
-      <div class="ledger c3 rv">
-        <div><small>Initial margin</small><b>$100,000</b></div>
-        <div><small>Leverage</small><b>3x SOL</b></div>
-        <div><small>Target notional</small><b>≈ $300,000</b></div>
-        <div><small>Share of fees</small><b>50%</b></div>
-        <div><small>Max drawdown</small><b>50% of equity</b></div>
-        <div><small>Max size vs reserve</small><b>50%</b></div>
-      </div>
-      <div data-wallet="perp"></div>
-      <p class="note" style="margin-top:var(--s4)">Live equity and PnL appear here once a verified data source is connected. Until then, check the wallet on Solscan.</p>
-    </div>
-    <figure class="art bezel narrow rv"><img src="img/chase-approve.webp" alt="CHASE with the message: no black boxes, verify on-chain" width="800" height="800" loading="lazy" decoding="async"></figure>
-  </div>
-</section>
-
-<!-- RISK -->
-<section id="risk" class="t-ink cont">
   <div class="wrap">
-    <div class="split top">
-      <h2>Published risk rules</h2>
-      <div>
-        <p class="lead">The pool runs under fixed limits. Drawdown is capped at 50% of equity: reaching it triggers mandatory risk reduction or closure. Position size is capped at 50% relative to the emergency reserve. Changing either rule takes a token-holder vote, and every project wallet requires multisig.</p>
-        <p class="note">These rules limit risk. They do not remove liquidation risk.</p>
+    <div class="split w6-5">
+      <div class="body-copy">
+        <h2>The 3x SOL equity pool</h2>
+        <p class="lead">The margin sits on a Solana perpetual protocol. Half of all trading fees are added to the pool as extra margin or position size, and the controlling wallet is public, so anyone can follow its activity.</p>
+        <p class="note mt5">Live equity and PnL appear here once a verified data source is connected. Until then, follow the wallet on Solscan.</p>
+        <a class="wlink" data-wlink="perp"></a>
       </div>
+      <figure class="art narrow rv"><img src="img/clean/chase-3x.webp" srcset="img/clean/chase-3x-600.webp 600w, img/clean/chase-3x.webp 1200w" sizes="(max-width:960px) 26rem, 30rem" alt="CHASE beside a large 3x, representing the 3x SOL equity pool" width="1200" height="1200" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="rules">
-      <div class="ledger c4 slider">
-        <div><b>50%</b><span>Maximum equity drawdown before mandatory reduction or closure</span></div>
-        <div><b>50%</b><span>Maximum position size relative to the emergency reserve</span></div>
-        <div><b>Vote</b><span>Required to change any core rule</span></div>
-        <div><b>Multisig</b><span>Required on all project wallets · <span id="msProof" style="display:inline;margin:0">configuration proof pending</span></span></div>
+    <div class="eq rv" aria-label="$100,000 initial margin at 3x leverage targets about $300,000 notional">
+      <div><b>$100,000</b><span>Initial margin</span></div>
+      <i aria-hidden="true">×</i>
+      <div><b>3x</b><span>SOL perpetual</span></div>
+      <span class="eq-r"><i aria-hidden="true">=</i><div class="hl"><b>≈ $300,000</b><span>Target notional</span></div></span>
+    </div>
+    <div class="risk" id="risk">
+      <div>
+        <h3>Published risk rules</h3>
+        <p>The pool runs under fixed limits. These rules limit risk; they do not remove liquidation risk.</p>
       </div>
+      <ul class="rl">
+        <li><b>50%</b><span>Maximum equity drawdown. Reaching it triggers mandatory risk reduction or closure.</span></li>
+        <li><b>50%</b><span>Maximum position size relative to the emergency reserve.</span></li>
+        <li><b>Vote</b><span>Changing either limit, or any core rule, takes a token-holder vote.</span></li>
+        <li><b>Multisig</b><span>Required on every project wallet. <span id="msProof">Configuration proof pending.</span></span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- REWARDS -->
+<!-- RESERVE -->
+<section id="reserve" class="t-ink cont">
+  <div class="wrap split rev">
+    <figure class="art narrow rv"><img src="img/clean/chase-button.webp" srcset="img/clean/chase-button-600.webp 480w, img/clean/chase-button.webp 960w" sizes="(max-width:960px) 26rem, 30rem" alt="CHASE about to press a red emergency button" width="960" height="1200" loading="lazy" decoding="async"></figure>
+    <div class="body-copy">
+      <b class="bigfig">$100,000</b>
+      <h2>Emergency restart reserve</h2>
+      <p>A separate, pre-funded reserve held in its own wallet. If the 3x SOL position is liquidated, it reopens a new $100,000-margin 3x SOL position in the same equity-pool wallet, under the published risk rules. No new capital raise is needed.</p>
+      <p class="note">The reserve does not guarantee recovery, protect the token price or remove liquidation risk.</p>
+      <a class="wlink" data-wlink="emergency"></a>
+    </div>
+  </div>
+</section>
+
+<!-- REWARDS + FEES -->
 <section id="rewards" class="t-raised">
   <div class="wrap">
     <div class="sh">
@@ -814,40 +761,29 @@ a.mrow[href]:hover{background:#ffffff0b}
     </div>
     <div class="streams">
       <article class="stream u rv">
-        <span class="chip g">From trading fees</span>
-        <h3>USDT rewards</h3>
-        <p>Funded by 50% of trading fees from Raydium and pump.fun creator rewards. Paid to stakers in proportion to their stake via Streamflow.</p>
-        <dl><dt>Source</dt><dd>Trading fees</dd><dt>Paid in</dt><dd>USDT</dd><dt>When</dt><dd>First week of Jan, Mar, Jun and Sep</dd></dl>
+        <h3><em>USDT</em> from trading fees</h3>
+        <p>Half of all trading fees, converted to USDT and paid to stakers in proportion to their stake via Streamflow.</p>
+        <dl><dt>Source</dt><dd>50% of trading fees</dd><dt>Paid in</dt><dd>USDT</dd><dt>When</dt><dd>First week of Jan, Mar, Jun and Sep</dd></dl>
       </article>
       <article class="stream n rv">
-        <span class="chip v">From the locked allocation</span>
-        <h3>Native SX3 rewards</h3>
+        <h3><em>SX3</em> from the locked allocation</h3>
         <p>Funded by the 500M SX3 allocation bought at launch and locked for five years. Paid in SX3 via Streamflow.</p>
         <dl><dt>Source</dt><dd>Locked 500M SX3</dd><dt>Paid in</dt><dd>SX3</dd><dt>When</dt><dd>Released on a published schedule</dd></dl>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- FEES -->
-<section id="fees" class="t-raised cont">
-  <div class="wrap split top">
-    <div class="body-copy">
-      <h2>Where trading fees go</h2>
-      <p>All trading fees from Raydium and pump.fun creator rewards go to the Fees wallet. The same wallet funds the Raydium LP and receives pump.fun creator rewards. Fees are split evenly.</p>
-      <div class="fbar"><div>50% to the 3x SOL equity pool</div><div>50% to USDT staking rewards</div></div>
-      <p class="note">Staked SX3 earns a proportional share of USDT rewards, under the published staking rules.</p>
-    </div>
-    <div class="side-stack">
-      <div class="cal">
-        <h3>USDT payout schedule</h3>
-        <div class="months" aria-label="USDT payouts in the first week of January, March, June and September"><span class="on">Jan</span><span>Feb</span><span class="on">Mar</span><span>Apr</span><span>May</span><span class="on">Jun</span><span>Jul</span><span>Aug</span><span class="on">Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
-        <p class="note">Paid in the first week of each highlighted month.</p>
+    <div class="fees split top" id="fees">
+      <div class="body-copy">
+        <h3>Where trading fees go</h3>
+        <p>Fees from Raydium and pump.fun creator rewards are collected in the Fees wallet, the same wallet that funds the Raydium LP. They are split evenly.</p>
+        <div class="fbar"><div>50% to the 3x SOL equity pool</div><div>50% to USDT staking rewards</div></div>
       </div>
-      <div data-wallet="fees"></div>
-      <div class="sfbox">
-        <div class="sf-h"><img src="img/venues/streamflow.webp" alt="" width="128" height="128" loading="lazy" decoding="async"><div><b>Streamflow staking</b><small>USDT and SX3 staking</small></div></div>
-        <a class="btn sm" data-link="streamflow" data-base="Open Streamflow staking">Open Streamflow staking</a>
+      <div>
+        <div class="cal">
+          <h4>USDT payout months</h4>
+          <div class="months" aria-label="USDT payouts in the first week of January, March, June and September"><span class="on">Jan</span><span>Feb</span><span class="on">Mar</span><span>Apr</span><span>May</span><span class="on">Jun</span><span>Jul</span><span>Aug</span><span class="on">Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+          <p class="note">Paid in the first week of each highlighted month. Amounts depend on trading volume.</p>
+        </div>
+        <a class="wlink" data-wlink="fees"></a>
       </div>
     </div>
   </div>
@@ -858,7 +794,7 @@ a.mrow[href]:hover{background:#ffffff0b}
   <div class="wrap split top">
     <div class="body-copy">
       <h2>Yearly profit distribution</h2>
-      <p>Once a year the equity pool is evaluated. If the position is in profit, half of that profit is realized by closing only the minimum part of the position needed. The USDT goes to eligible stakers and the rest of the position stays open. If there is no profit, there is no distribution. Rules, snapshots and transaction hashes are published.</p>
+      <p>Once a year the equity pool is evaluated. If it is in profit, half of that profit goes to eligible stakers in USDT. If not, nothing is distributed. Rules, snapshots and transaction hashes are published.</p>
       <span class="chip w"><span class="dot"></span>Conditional, not guaranteed</span>
     </div>
     <ul class="flow rv" id="flow"></ul>
@@ -868,29 +804,29 @@ a.mrow[href]:hover{background:#ffffff0b}
 <!-- STAKE & EARN -->
 <section id="staking" class="stake">
   <div class="wrap stake-g">
-    <div>
-      <h2 style="margin-bottom:var(--s5)">Stake &amp; Earn</h2>
-      <p class="lead">Native staking rewards come from a 500M SX3 allocation: 50% of supply, bought at launch with external investor funds and locked for five years on Streamflow. It is separate from the $100,000 equity pool and the $100,000 emergency reserve. The staking pool opens on launch day, January 1, 2027.</p>
-      <p>Lock SX3 for 1 to 52 weeks. Longer locks earn a higher APR. Rewards are paid in SX3 from the locked allocation on a published schedule.</p>
+    <div class="body-copy">
+      <h2>Stake &amp; Earn</h2>
+      <p class="lead">Native staking rewards come from 500M SX3, half of the supply, bought at launch with external investor funds and locked for five years on Streamflow. It is separate from the equity pool and the emergency reserve.</p>
+      <p>Lock SX3 for 1 to 52 weeks. Longer locks earn a higher APR. The pool opens on launch day, January 1, 2027.</p>
       <figure class="stake-art art rv"><img src="img/chase-run.webp" alt="CHASE running at speed" width="1100" height="738" loading="lazy" decoding="async"></figure>
     </div>
     <div class="bezel rv">
       <div class="sc">
         <div class="sc-head">
-          <div><small>Native staking pool</small><strong>Stake SX3, earn SX3</strong></div>
+          <strong>Stake SX3, earn SX3</strong>
           <span class="status" id="stakeStatus"><i></i><span>Opens January 1, 2027</span></span>
         </div>
         <div>
           <div class="sc-big"><b>500,000,000</b><span>SX3</span></div>
           <div class="sc-sub">50% of total supply, locked 5 years on Streamflow</div>
           <div class="sbar" aria-hidden="true">
-            <div class="fill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Staking allocation 50%</div>
+            <div class="fill"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Staking 50%</div>
             <div class="rest">Rest of supply</div>
           </div>
           <div class="lockline" aria-hidden="true"><span>Locked at launch</span><span>5-year Streamflow lock</span></div>
         </div>
         <div class="lockp">
-          <div class="lockp-h"><span>Your lock period</span><output id="lockOut" for="lockRange">26 weeks</output></div>
+          <div class="lockp-h"><span>Lock length preview</span><output id="lockOut" for="lockRange">26 weeks</output></div>
           <div class="ramp">
             <svg viewBox="0 0 520 56" preserveAspectRatio="none" aria-hidden="true">
               <defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#6d3ad6"/><stop offset="1" stop-color="#38e391"/></linearGradient>
@@ -898,17 +834,14 @@ a.mrow[href]:hover{background:#ffffff0b}
               <path d="M0 54 L520 6 L520 54 Z" fill="#ffffff0d"/>
               <path d="M0 54 L520 6 L520 54 Z" fill="url(#rg)" clip-path="url(#rc)" opacity=".9"/>
             </svg>
-            <input type="range" id="lockRange" min="1" max="52" step="1" value="26" aria-label="Lock period in weeks">
+            <input type="range" id="lockRange" min="1" max="52" step="1" value="26" aria-label="Lock length in weeks">
           </div>
           <div class="ramp-ends"><span>1 week</span><em>Longer lock, higher APR</em><span>52 weeks</span></div>
-          <p class="note">APR figures are not shown here until the staking pool is live.</p>
+          <p class="note">APR figures are shown once the staking pool is live.</p>
         </div>
         <dl class="terms">
           <div><dt>Rewards paid in</dt><dd>SX3</dd></div>
           <div><dt>Platform</dt><dd>Streamflow</dd></div>
-          <div><dt>Staking period</dt><dd>1-52 weeks</dd></div>
-          <div><dt>APR</dt><dd>Higher for longer locks</dd></div>
-          <div><dt>Allocation lock</dt><dd>5 years</dd></div>
           <div><dt>Funded by</dt><dd>External investor funds</dd></div>
         </dl>
         <div data-wallet="staking"></div>
@@ -918,37 +851,8 @@ a.mrow[href]:hover{background:#ffffff0b}
   </div>
 </section>
 
-<!-- RESERVE -->
-<section id="reserve" class="t-ink">
-  <div class="wrap split">
-    <div class="body-copy">
-      <h2>$100,000 emergency reserve</h2>
-      <p>A separate, pre-funded $100,000 is held in the Emergency / Restart Reserve wallet. If the 3x SOL position is liquidated, it is used to reopen a new $100,000-margin 3x SOL position in the same equity-pool wallet, under the published risk rules. No new capital raise is needed.</p>
-      <p class="note">The reserve does not guarantee recovery, protect the token price or remove liquidation risk.</p>
-      <div class="ledger c2" style="margin-top:var(--s6)"><div><small>Reserve</small><b>$100,000</b></div><div><small>Purpose</small><b>Restart after liquidation</b></div></div>
-      <div data-wallet="emergency"></div>
-    </div>
-    <figure class="art bezel narrow rv"><img src="img/chase-button.webp" alt="CHASE about to press a red emergency button" width="800" height="999" loading="lazy" decoding="async"></figure>
-  </div>
-</section>
-
-<!-- WALLETS -->
-<section id="transparency" class="t-paper">
-  <div class="wrap">
-    <div class="wallet-head">
-      <div class="sh" style="margin-bottom:0">
-        <h2>Verify every wallet</h2>
-        <p class="lead">Five project wallets, published in full. Copy any address or open it on Solscan.</p>
-        <p class="note" style="margin-top:var(--s4);max-width:40rem">Balances are not shown until a verified live source is connected. All wallets require multisig; configuration proof will be linked once published.</p>
-      </div>
-      <img src="img/chase-wallets.webp" alt="CHASE checking SX3 Protocol on a phone" width="800" height="999" loading="lazy" decoding="async">
-    </div>
-    <div class="wl" id="wgrid"></div>
-  </div>
-</section>
-
-<!-- TOKENOMICS -->
-<section id="tokenomics" class="t-raised">
+<!-- TOKENOMICS + LIQUIDITY + CIRCULATION -->
+<section id="tokenomics" class="t-ink">
   <div class="wrap">
     <div class="sh">
       <h2>Tokenomics</h2>
@@ -961,70 +865,51 @@ a.mrow[href]:hover{background:#ffffff0b}
       </div>
       <div>
         <ul class="legend" id="alloc"></ul>
-        <p class="note" style="margin-top:var(--s5)">The team share is under 10% and the remainder depends on pump.fun mechanics, so neither has a fixed figure. Both chart segments are approximate.</p>
+        <p class="note mt5">The team share is under 10% and the remainder depends on pump.fun mechanics, so neither has a fixed figure. Both chart segments are approximate.</p>
+      </div>
+    </div>
+    <div class="tk-more">
+      <div id="liquidity">
+        <h3>Permanently locked liquidity</h3>
+        <p>On trading day, 10% of supply is bought at market to create a permanently locked Raydium pool, funded and managed through the Fees wallet. The team also adds matching 1:1 liquidity to pump.fun, separate from the 10% and also permanently locked.</p>
+        <div class="cta"><a class="btn sm" href="https://solscan.io/account/Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua" target="_blank" rel="noopener">Fees wallet on Solscan ↗</a><a class="btn sm" data-link="lpLockProof" data-base="Liquidity lock proof">Liquidity lock proof</a></div>
+      </div>
+      <div id="supply">
+        <h3>What circulates</h3>
+        <p>Half of supply is locked for five years and the Raydium LP is locked permanently, which reduces what circulates. Native staking rewards are released over time and do re-enter circulation.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- LIQUIDITY -->
-<section id="liquidity" class="t-raised cont">
-  <div class="wrap split">
-    <div class="body-copy">
-      <h2>Permanently locked liquidity</h2>
-      <p>On trading day, 10% of supply is bought at market to create a permanently locked Raydium pool, funded and managed through the Fees wallet. The team also adds matching 1:1 liquidity to pump.fun, also permanently locked. Lock proof will be published.</p>
-      <div class="cta" style="margin-top:var(--s6)"><a class="btn sm" href="https://solscan.io/account/Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua" target="_blank" rel="noopener">Fees wallet on Solscan ↗</a><a class="btn sm" data-link="lpLockProof" data-base="Liquidity lock proof">Liquidity lock proof</a></div>
-    </div>
-    <div class="lstat rv">
-      <div><span class="chip v">Raydium LP</span><b>10% of supply</b><span>Bought on trading day, permanently locked</span></div>
-      <div><span class="chip g">Team matching</span><b>1:1 to pump.fun</b><span>Separate from the 10%, permanently locked</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- SUPPLY -->
-<section id="supply" class="t-raised cont">
+<!-- WALLETS -->
+<section id="transparency" class="t-paper">
   <div class="wrap">
-    <div class="sh">
-      <h2>What circulates</h2>
-      <p class="lead">Half of supply is locked for five years and the Raydium LP is locked permanently, which reduces what circulates. Staking rewards are released over time and do re-enter circulation.</p>
+    <div class="wallet-head">
+      <div class="sh" style="margin-bottom:0">
+        <h2>Verify every wallet</h2>
+        <p class="lead">Five project wallets, published in full. Copy any address or open it on Solscan.</p>
+        <p class="note mt5" style="max-width:40rem">Balances appear once a verified live source is connected. All project wallets require multisig; the configuration proof will be linked once published.</p>
+      </div>
+      <figure class="art"><img src="img/clean/chase-wallets.webp" srcset="img/clean/chase-wallets-600.webp 480w, img/clean/chase-wallets.webp 960w" sizes="(max-width:960px) 13rem, 16rem" alt="CHASE checking a phone" width="960" height="1200" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="ledger c5 rv">
-      <div><small>Total supply</small><b>1B SX3</b></div>
-      <div><small>Native staking</small><b>500M, 5-year lock</b></div>
-      <div><small>Raydium LP</small><b>10%, locked</b></div>
-      <div><small>Team</small><b>&lt;10%</b></div>
-      <div><small>Remaining</small><b>~30%+, pump.fun</b></div>
-    </div>
+    <div class="wl" id="wgrid"></div>
   </div>
 </section>
 
-<!-- GOVERNANCE -->
+<!-- GOVERNANCE + WEEKLY UPDATES -->
 <section id="governance" class="t-grn">
-  <div class="wrap split rev">
-    <figure class="art bezel narrow rv"><img src="img/chase-verify.webp" alt="CHASE with the message: verify everything yourself on-chain" width="800" height="800" loading="lazy" decoding="async"></figure>
+  <div class="wrap split top">
     <div class="body-copy">
       <h2>Holders vote on core rules</h2>
-      <p>Material changes to core rules, including the risk limits, go to a token-holder vote using X's native polls. Each poll runs seven days on @SX3Protocol, and the result is recorded and announced.</p>
-      <div class="ledger c2" style="margin:var(--s6) 0">
-        <div><small>Platform</small><b>X polls</b></div><div><small>Duration</small><b>7 days</b></div>
-        <div><small>Posted by</small><b>@SX3Protocol</b></div><div><small>Outcome</small><b>Recorded and announced</b></div>
-      </div>
-      <a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow polls on X ↗</a>
+      <p>Material changes to core rules, including the risk limits, go to a token-holder vote: a native X poll on @SX3Protocol that runs for seven days. Every result is recorded and announced.</p>
+      <a class="btn mt5" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow polls on X ↗</a>
     </div>
-  </div>
-</section>
-
-<!-- UPDATES -->
-<section id="updates" class="t-grn cont">
-  <div class="wrap split top">
-    <div class="sh" style="margin-bottom:0">
-      <h2>Weekly updates, every Friday</h2>
-      <p class="lead">Posted on @SX3Protocol every Friday, covering:</p>
-    </div>
-    <div>
+    <div class="upd" id="updates">
+      <h3>Weekly updates, every Friday</h3>
+      <p>Posted on @SX3Protocol, covering:</p>
       <ul class="checks" id="wk"></ul>
-      <div class="archive"><h3>Past updates</h3><div id="archive"></div></div>
+      <div class="archive"><h4>Past updates</h4><div id="archive"></div></div>
     </div>
   </div>
 </section>
@@ -1034,7 +919,7 @@ a.mrow[href]:hover{background:#ffffff0b}
   <div class="wrap">
     <div class="sh"><h2>Launch and listings</h2></div>
     <ol class="tl slider" id="tl"></ol>
-    <p class="note" style="margin-top:var(--s6)">Status updates once each event is officially confirmed.</p>
+    <p class="note mt6">Status updates once each event is officially confirmed.</p>
   </div>
 </section>
 
@@ -1068,28 +953,15 @@ a.mrow[href]:hover{background:#ffffff0b}
   </div>
 </section>
 
-<!-- WHITEPAPER -->
-<section id="docs" class="t-ink">
+<!-- WHITEPAPER + OFFICIAL CHANNELS (CHASE art above the FAQ) -->
+<section id="channels" class="t-ink">
   <div class="wrap">
-    <div class="wp-band rv">
-      <div>
-        <h2>Read the whitepaper</h2>
-        <p>The full mechanism, tokenomics, risk rules, reward schedules, wallets and governance process in one document.</p>
-        <a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Open whitepaper (PDF) <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a>
-      </div>
-      <img src="img/chase-protocol.webp" alt="CHASE running with the SX3 Protocol logo" width="800" height="800" loading="lazy" decoding="async">
-    </div>
-  </div>
-</section>
-
-<!-- CHANNELS (new CHASE art above the FAQ) -->
-<section id="channels" class="t-ink cont" style="border-top:0">
-  <div class="wrap" style="border-top:0;padding-top:0">
-    <div class="chan rv">
-      <img src="img/chase-faq.webp" srcset="img/chase-faq-800.webp 800w, img/chase-faq.webp 1600w" sizes="(max-width:960px) 100vw, 50vw" alt="CHASE, the official SX3 mascot" width="1600" height="900" loading="lazy" decoding="async">
+    <div class="chan rv" id="docs">
+      <img src="img/chase-faq.webp" srcset="img/chase-faq-800.webp 800w, img/chase-faq.webp 1600w" sizes="(max-width:960px) 100vw, 60vw" alt="CHASE, the official SX3 mascot" width="1600" height="900" loading="lazy" decoding="async">
       <div class="chan-in">
         <h2>Official channels</h2>
-        <p class="lead">Anything outside these channels is not from SX3.</p>
+        <p class="lead">The whitepaper covers the full mechanism, tokenomics, risk rules, reward schedules, wallets and governance. Anything outside these channels is not from SX3.</p>
+        <a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Open the whitepaper (PDF) <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a>
         <div class="clinks">
           <a href="https://sx3protocol.com/" target="_blank" rel="noopener"><small>Website</small><b>SX3Protocol.com</b><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></a>
           <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener"><small>X</small><b>@SX3Protocol</b><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></a>
@@ -1102,10 +974,10 @@ a.mrow[href]:hover{background:#ffffff0b}
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="t-ink" style="padding-top:calc(var(--sec)*.6)">
+<section id="faq" class="t-paper">
   <div class="wrap faq-g">
     <div class="faq-side">
-      <h2>Frequently asked questions</h2>
+      <h2>Common questions</h2>
       <p>Still unsure? Ask the team on Telegram.</p>
       <a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Ask on Telegram ↗</a>
     </div>
@@ -1113,33 +985,25 @@ a.mrow[href]:hover{background:#ffffff0b}
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="final">
-  <div class="wrap">
-    <img src="img/logo.webp" alt="SX3 Protocol" width="700" height="469" loading="lazy" decoding="async">
-    <h2>Stake it. Track it. <span>SX3.</span></h2>
-    <p class="lead">Read the whitepaper, check the wallets and follow launch updates on X and Telegram.</p>
-    <div class="cta">
-      <a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Read the whitepaper <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a>
-      <a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Join Telegram</a>
-      <a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow on X</a>
-      <a class="btn" href="#transparency">View public wallets</a>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer class="ft">
   <div class="wrap">
-    <div class="ft-top">
-      <div class="ft-brand">
-        <img src="img/logo-sm.webp" alt="SX3 Protocol" width="160" height="107" loading="lazy" decoding="async">
-        <p class="slogan">Stake it. Track it. <span>SX3.</span></p>
-        <div class="soc">
-          <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
-          <a href="https://t.me/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1Z"/></svg></a>
-        </div>
+    <div class="ft-cta">
+      <img src="img/logo.webp" alt="SX3 Protocol" width="700" height="469" loading="lazy" decoding="async">
+      <p class="slogan">Stake it. Track it.&nbsp;<span>SX3.</span></p>
+      <p class="lead">Read the whitepaper, check the wallets and follow launch updates on X and Telegram.</p>
+      <div class="cta">
+        <a class="btn pri wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Read the whitepaper <span class="ic"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg></span></a>
+        <a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Join Telegram</a>
+        <a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow on X</a>
+        <a class="btn" href="#transparency">View public wallets</a>
+      </div>
+    </div>
+    <div class="ft-mid">
+      <div class="soc">
+        <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
+        <a href="https://t.me/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1Z"/></svg></a>
       </div>
       <div class="ft-cols">
         <div><h4>Protocol</h4><a class="wp" href="SX3Protocol-whitepaper.pdf" target="_blank" rel="noopener">Whitepaper</a><a href="#transparency">Wallets</a><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
@@ -1147,10 +1011,10 @@ a.mrow[href]:hover{background:#ffffff0b}
         <div><h4>Markets</h4><div id="ftMk"></div></div>
       </div>
     </div>
+    <span class="ft-word" aria-hidden="true">SX3</span>
     <p class="ft-disc">This site is for information only and is not financial, investment or legal advice. Crypto assets are highly volatile and carry a substantial risk of loss, so do your own research.</p>
-    <div class="ft-bottom"><span>© 2026 SX3 Protocol</span><span>Site updated <span id="upd"></span></span><a href="https://digitalheroesco.com/" target="_blank" rel="noopener">Made with Digital Heroes</a></div>
+    <div class="ft-bottom"><span id="copy">© 2026 SX3 Protocol</span><span>Site updated <span id="upd"></span></span><a href="https://digitalheroesco.com/" target="_blank" rel="noopener">Made with Digital Heroes</a></div>
   </div>
-  <span class="ft-word" aria-hidden="true">SX3</span>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1161,6 +1025,8 @@ a.mrow[href]:hover{background:#ffffff0b}
    config.json fields (all optional, these defaults apply when missing
    or when config.json cannot be loaded, e.g. opened from file://):
    - phase            "prelaunch" | "live"
+                      "live" turns the hero chip into "Live on Solana" and
+                      shows venues that are still pending as "Coming soon".
    - contractAddress  null, or the Solana mint address (base58, 32-44 chars).
                       When set, the hero CA box and the markets CA bar show it
                       with a Copy button.
@@ -1171,7 +1037,7 @@ a.mrow[href]:hover{background:#ffffff0b}
                       lpLockProof, multisigProof.
                       A link only becomes clickable when status is "live"
                       AND url starts with https://.
-   - updatedAt        "YYYY-MM-DD" shown in the footer
+   - updatedAt        "YYYY-MM-DD" shown in the footer (as "Jan 1, 2027")
    - updates          [{ "date": "...", "summary": "...", "url": "https://x.com/..." }]
    ========================================================= */
 {
@@ -1202,23 +1068,27 @@ const okCA=a=>typeof a==="string"&&/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a);
 const ARROW='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 8.5 8.5 3.5M4.5 3.5h4v4"/></svg>';
 const COPYI='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="2"/><path d="M10.5 5V3.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5H5"/></svg>';
 const CHECK='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="m5.2 8.2 1.9 1.9 3.8-4"/></svg>';
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmtDate=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||""));return m&&+m[2]>=1&&+m[2]<=12?`${MON[+m[2]-1]} ${+m[3]}, ${m[1]}`:String(s||"")};
+/* keep the last two words of every heading together (no one-word last line) */
+const nb=root=>root.querySelectorAll("h1,h2,h3,.slogan").forEach(h=>{const w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT);let n,last=null;while(n=w.nextNode())if(/\S\s+\S/.test(n.nodeValue))last=n;if(last)last.nodeValue=last.nodeValue.replace(/\s+(\S+\s*)$/,"\u00a0$1")});
 
 /* static content */
-$("#ovGrid").innerHTML=[["Network","Solana"],["Total supply","1,000,000,000 SX3"],["Initial margin","$100,000"],["Target exposure","≈ $300,000 (3x SOL)"],["Fee split","50 / 50"],["Emergency reserve","$100,000"],["Native staking","500M SX3"],["Staking lock","5 years"]].map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join("");
-$("#steps").innerHTML=[["Launch","Fair launch on pump.fun, Solana, on January 1, 2027. Total supply 1 billion SX3."],["Equity pool","$100,000 margin opens a 3x SOL perpetual, targeting about $300,000 notional."],["Fee collection","Trading fees from Raydium and pump.fun creator rewards go to the Fees wallet."],["Fee split","50% goes to the equity pool, 50% is converted to USDT for stakers."],["Native staking","500M SX3, bought with external investor funds, is locked 5 years on Streamflow to fund SX3 rewards."],["Safeguards","A separate $100,000 emergency reserve, published wallets, binding risk rules and holder votes."]].map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join("");
+$("#ovGrid").innerHTML=[["Network","Solana"],["Total supply","1,000,000,000 SX3"],["Equity pool","$100,000 at 3x SOL"],["Fee split","50 / 50"],["Native staking","500M SX3"],["Staking lock","5 years"],["Emergency reserve","$100,000"],["Public wallets","5"]].map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join("");
+$("#steps").innerHTML=[["Launch","Fair launch on pump.fun, Solana, on January 1, 2027. Total supply 1 billion SX3."],["Equity pool","$100,000 margin opens a 3x SOL perpetual, targeting about $300,000 notional."],["Fee collection","Trading fees from Raydium and pump.fun creator rewards go to the Fees wallet."],["Fee split","50% goes to the equity pool, 50% is converted to USDT for stakers."],["Native staking","500M SX3, bought with external investor funds and separate from the fee split, is locked 5 years on Streamflow."],["Safeguards","A separate $100,000 emergency reserve, published wallets, binding risk rules and holder votes."]].map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join("");
 $("#flow").innerHTML=["Annual evaluation of the equity pool","Check whether the position is in profit","Calculate half of the profit","Close only the minimum needed to realize it","Pay the USDT to eligible stakers","Keep the rest of the position open"].map(t=>`<li>${t}</li>`).join("");
 $("#wk").innerHTML=["Equity pool value and % change / PnL","Fees collected this week","The 50/50 fee split","Remaining Streamflow rewards","Next reward release","Emergency reserve balance","Next USDT distribution date","Drawdown vs the 50% limit"].map(t=>`<li>${CHECK}<span>${t}</span></li>`).join("");
 
 /* tokenomics: arc sizes approximate (team about 8, remainder about 32), labels never show those numbers.
    Order clockwise from 12 o'clock, as in the client's chart. */
 const AL=[
- {c:"#9d6cff",n:"Native staking",v:"50%",s:"500M SX3",d:"Bought at launch with external investor funds. Locked 5 years on Streamflow for native staking rewards.",arc:50,tx:"#fff"},
- {c:"#38e391",n:"Raydium LP",v:"10%",s:"Locked",d:"Bought at market on trading day. Permanently locked, funded via the Fees wallet.",arc:10,tx:"#04160c"},
- {c:"#e6b65c",n:"Team",v:"<10%",s:"Public wallet",d:"Bought at market for future CEX-related purposes. Public wallet, subject to published locks.",arc:8,tx:"#2a1c04"},
+ {c:"#9d6cff",n:"Native staking",v:"50%",s:"500M SX3",d:"Bought at launch with external investor funds and locked 5 years on Streamflow for staking rewards.",arc:50,tx:"#fff"},
+ {c:"#38e391",n:"Raydium LP",v:"10%",s:"Locked",d:"Permanently locked liquidity pool.",arc:10,tx:"#04160c"},
+ {c:"#e6b65c",n:"Team",v:"<10%",s:"Public wallet",d:"Bought at market for future CEX-related purposes. Subject to published locks.",arc:8,tx:"#2a1c04"},
  {c:"#5b5676",n:"Remaining supply",v:"~30%+",s:"pump.fun",d:"Follows pump.fun launch mechanics and other liquidity.",arc:32,tx:"#fff"}];
 $("#alloc").innerHTML=AL.map(a=>`<li><i style="background:${a.c}"></i><div><b>${a.n}</b><p>${esc(a.d)}</p></div><strong>${esc(a.v)}<small>${esc(a.s)}</small></strong></li>`).join("");
 {
- const cx=110,cy=110,r=84,w=30,C=2*Math.PI*r,gap=.9;
+ const cx=110,cy=110,r=82,w=36,C=2*Math.PI*r,gap=.9;
  const order=[AL[3],AL[2],AL[1],AL[0]];
  let acc=0,out=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#ffffff0a" stroke-width="${w}"/>`;
  order.forEach(a=>{
@@ -1231,13 +1101,14 @@ $("#alloc").innerHTML=AL.map(a=>`<li><i style="background:${a.c}"></i><div><b>${
  $("#donut").innerHTML=out;
 }
 
-const FAQ=[["What is SX3?","A Solana token supported by a public 3x SOL perpetual equity pool, fee-funded USDT rewards, native SX3 staking rewards and a published emergency reserve."],["What is the total supply?","1,000,000,000 SX3."],["What is the 3x SOL perpetual equity pool?","A 3x leveraged SOL perpetual opened with $100,000 margin, targeting about $300,000 notional. Half of all trading fees are added to it, and its wallet is public."],["Do SX3 holders own the perpetual position?","No. Holding SX3 gives no direct ownership of any share of the position. The pool is a public project reserve."],["How are trading fees split?","Fees from Raydium and pump.fun creator rewards are split 50/50: half goes to the equity pool, half is converted to USDT for staking rewards."],["When are USDT rewards paid?","In the first week of January, March, June and September. Amounts depend on trading volume and are not guaranteed."],["How does native SX3 staking work?","500M SX3, bought at launch with external investor funds, is locked for five years on Streamflow. Rewards are paid in SX3 from that allocation on a published schedule."],["How long can I stake?","From 1 to 52 weeks. Longer locks earn a higher APR."],["What is the yearly profit distribution?","Once a year the pool is evaluated. If it is in profit, half of the profit is realized by closing only the minimum part of the position needed, and the USDT goes to eligible stakers. If not, nothing is distributed."],["What happens if the position is liquidated?","The separate $100,000 emergency reserve is used to reopen a new $100,000-margin 3x SOL position in the same wallet, under the published risk rules. It does not guarantee recovery or remove risk."],["Where can I verify the project wallets?","All five wallets are listed in the Wallets section, each with a copy button and a Solscan link."],["Where can I buy SX3?","On pump.fun and Raydium on Solana, on GroveX from January 1, 2027 and on OurBit from January 4, 2027. Verified links appear on this site once each venue is live."],["Where can I stake SX3?","On Streamflow. The staking link will be added here once the pool is live on launch day."],["Is there inflationary minting?","No. There is no minting beyond the defined 1 billion SX3."],["How does governance work?","Material rule changes go to a seven-day poll on the official SX3 X account. The result is recorded and announced."]];
+const FAQ=[["What is SX3?","A Solana token supported by a public 3x SOL perpetual equity pool, fee-funded USDT rewards, native SX3 staking rewards and a published emergency reserve. Total supply is 1,000,000,000 SX3, with no minting beyond it."],["Do SX3 holders own the perpetual position?","No. Holding SX3 gives no direct ownership of any share of the position. The pool is a public project reserve."],["How are trading fees split?","Fees from Raydium and pump.fun creator rewards are split 50/50: half goes to the equity pool, half is converted to USDT for staking rewards."],["When are USDT rewards paid?","In the first week of January, March, June and September. Amounts depend on trading volume and are not guaranteed."],["How does native SX3 staking work?","500M SX3, bought at launch with external investor funds, is locked for five years on Streamflow. You can lock SX3 for 1 to 52 weeks; longer locks earn a higher APR. Rewards are paid in SX3 on a published schedule."],["What is the yearly profit distribution?","Once a year the pool is evaluated. If it is in profit, half of the profit is realized by closing only the minimum part of the position needed, and the USDT goes to eligible stakers. If not, nothing is distributed."],["What happens if the position is liquidated?","The separate $100,000 emergency reserve is used to reopen a new $100,000-margin 3x SOL position in the same wallet, under the published risk rules. It does not guarantee recovery or remove risk."],["Where can I verify the project wallets?","All five wallets are listed in the Wallets section, each with a copy button and a Solscan link."],["Where can I buy SX3?","On pump.fun and Raydium on Solana, on GroveX from January 1, 2027 and on OurBit from January 4, 2027. Verified links appear on this site once each venue is live."],["Where can I stake SX3?","On Streamflow. The staking link will be added here once the pool is live on launch day."],["How does governance work?","Material rule changes go to a seven-day poll on the official SX3 X account. The result is recorded and announced."]];
 $("#faqList").innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}<i aria-hidden="true"></i></summary><p>${a}</p></details>`).join("");
 
 /* wallets */
 const sol=a=>`https://solscan.io/account/${a}`;
 const acts=w=>`<div class="acts"><button class="ib" type="button" data-copy="${w.a}" aria-label="Copy ${w.n} wallet address">${COPYI}<span>Copy address</span></button><a class="ib" href="${sol(w.a)}" target="_blank" rel="noopener" aria-label="View ${w.n} wallet on Solscan">View on Solscan ↗</a></div>`;
 $("#wgrid").innerHTML=WALLETS.map(w=>`<div class="wr"><div><h3>${w.n}</h3><p>${w.d}</p></div><code>${w.a}</code>${acts(w)}</div>`).join("");
+$$("[data-wlink]").forEach(el=>{const w=WALLETS.find(x=>x.k===el.dataset.wlink);el.href=sol(w.a);el.target="_blank";el.rel="noopener";el.setAttribute("aria-label",`View the ${w.n} wallet on Solscan`);el.innerHTML=`${w.n} wallet <code>${w.a.slice(0,4)}…${w.a.slice(-4)}</code> on Solscan ↗`});
 $$("[data-wallet]").forEach(el=>{const w=WALLETS.find(x=>x.k===el.dataset.wallet);el.innerHTML=`<div class="wchip"><span class="wn">${w.n} wallet</span><code>${w.a}</code>${acts(w)}</div>`});
 
 /* copy */
@@ -1251,14 +1122,15 @@ document.addEventListener("click",async e=>{
  setTimeout(()=>{lab.textContent=orig;b.classList.remove("ok")},2200);
 });
 
-/* mega menu (desktop) */
+/* mega menu (desktop). Each panel follows its trigger in the DOM, so Tab moves from the trigger into the open panel. */
 {
  const trig=$$(".mm-t"),panels=$$("[data-mega]");let hideT,openedAt=0;
  const close=()=>{trig.forEach(t=>t.setAttribute("aria-expanded","false"));panels.forEach(p=>p.classList.remove("open"))};
- const open=t=>{clearTimeout(hideT);if(t.getAttribute("aria-expanded")==="true")return;openedAt=Date.now();close();t.setAttribute("aria-expanded","true");$("#"+t.getAttribute("aria-controls")).classList.add("open")};
+ const open=t=>{clearTimeout(hideT);if(t.getAttribute("aria-expanded")==="true")return;openedAt=Date.now();close();t.setAttribute("aria-expanded","true");const p=$("#"+t.getAttribute("aria-controls"));p.querySelectorAll("img[data-src]").forEach(i=>{i.src=i.dataset.src;i.removeAttribute("data-src")});p.classList.add("open")};
  const fine=matchMedia("(hover:hover) and (pointer:fine)");
  trig.forEach(t=>{
   t.addEventListener("click",()=>{if(t.getAttribute("aria-expanded")!=="true")open(t);else if(Date.now()-openedAt>600)close()});
+  t.addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();open(t);$("#"+t.getAttribute("aria-controls")+" a")?.focus()}});
   t.addEventListener("mouseenter",()=>{if(fine.matches)open(t)});
   t.addEventListener("mouseleave",()=>{if(fine.matches)hideT=setTimeout(close,220)});
  });
@@ -1266,6 +1138,7 @@ document.addEventListener("click",async e=>{
   p.addEventListener("mouseenter",()=>clearTimeout(hideT));
   p.addEventListener("mouseleave",()=>{if(fine.matches)hideT=setTimeout(close,220)});
   p.addEventListener("click",e=>{if(e.target.closest("a"))close()});
+  p.addEventListener("focusout",e=>{if(!e.relatedTarget||!e.relatedTarget.closest(".mm"))close()});
  });
  document.addEventListener("keydown",e=>{if(e.key==="Escape"){const o=trig.find(t=>t.getAttribute("aria-expanded")==="true");close();o&&o.focus();closeMob()}});
  document.addEventListener("click",e=>{if(!e.target.closest(".hdr"))close()});
@@ -1276,23 +1149,25 @@ function closeMob(){mob.classList.remove("open");burger.setAttribute("aria-expan
 burger.onclick=()=>{const o=!mob.classList.contains("open");if(!o)return closeMob();mob.classList.add("open");burger.setAttribute("aria-expanded","true");burger.setAttribute("aria-label","Close menu");document.body.classList.add("lock")};
 mob.addEventListener("click",e=>{if(e.target.closest("a"))closeMob()});
 
-/* lock-period visual (no rates shown) */
+/* lock-length preview (no rates shown) */
 {
  const r=$("#lockRange"),o=$("#lockOut"),clip=$("#rampClip");
  const set=()=>{const v=+r.value;o.textContent=v+(v===1?" week":" weeks");clip.setAttribute("width",String((v-1)/51*520+0.5))};
  r.addEventListener("input",set);set();
 }
 
-/* mobile sliders: dots synced with scroll */
-$$(".slider").forEach(sl=>{
+/* mobile sliders: dots synced with scroll. Re-run after a slider's items are (re)rendered. */
+const initSlider=sl=>{
+ sl._dots?.remove();sl._dots=null;
  const items=[...sl.children];if(items.length<2)return;
  const d=document.createElement("div");d.className="dots";
  d.innerHTML=items.map((_,i)=>`<button type="button" aria-label="Show item ${i+1} of ${items.length}"></button>`).join("");
- sl.after(d);const bs=[...d.children];
+ sl.after(d);sl._dots=d;const bs=[...d.children];
  const upd=()=>{const w=items[0].getBoundingClientRect().width+parseFloat(getComputedStyle(sl).columnGap||0)||1;let i=Math.round(sl.scrollLeft/w);if(sl.scrollLeft+sl.clientWidth>=sl.scrollWidth-4)i=items.length-1;bs.forEach((b,j)=>b.classList.toggle("on",j===i))};
  bs.forEach((b,i)=>b.onclick=()=>sl.scrollTo({left:items[i].offsetLeft-sl.offsetLeft,behavior:"smooth"}));
- sl.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});upd();
-});
+ sl.onscroll=()=>requestAnimationFrame(upd);upd();
+};
+initSlider($("#steps"));
 
 /* hero video: poster first, play only while visible */
 {
@@ -1304,10 +1179,13 @@ $$(".slider").forEach(sl=>{
  }
 }
 
+/* footer year: 2026, or 2026-<current year> from 2027 on */
+{const y=Math.max(2026,new Date().getFullYear());$("#copy").textContent=`© ${y>2026?"2026-"+y:"2026"} SX3 Protocol`}
+
 /* config-driven parts */
 const icon=k=>`<img src="img/venues/${LINKMETA[k][3]}" alt="" width="40" height="40" loading="lazy" decoding="async">`;
 function render(c){
- const L=c.links||{};
+ const L=c.links||{},live=c.phase==="live";
  const wp=okPath(c.whitepaper)?c.whitepaper:DEFAULTS.whitepaper;
  $$(".wp").forEach(a=>a.setAttribute("href",wp));
  const ca=okCA(c.contractAddress)?c.contractAddress:null;
@@ -1316,29 +1194,32 @@ function render(c){
   if(ca){te.textContent=ca;te.classList.add("mono");be.hidden=false;be.dataset.copy=ca;be.innerHTML=`${COPYI}<span>Copy CA</span>`}
  });
  const pp=$("#phasePill");
- if(ca||c.phase==="live"){pp.className="chip g";pp.innerHTML='<span class="dot"></span>Live on Solana'}
+ if(ca||live){pp.className="chip g";pp.innerHTML='<span class="dot"></span>Live on Solana'}
  $$("[data-link]").forEach(a=>{
   const l=L[a.dataset.link],base=a.dataset.base||a.textContent;
   if(isLive(l)){a.href=l.url;a.target="_blank";a.rel="noopener";a.removeAttribute("aria-disabled");a.removeAttribute("tabindex");a.textContent=base+" ↗"}
-  else{a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.setAttribute("tabindex","-1");a.textContent=base+" (after launch)"}
+  else{a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.setAttribute("tabindex","-1");a.textContent=base+(live?" (coming soon)":" (after launch)")}
  });
  const st=$("#stakeStatus");
  if(isLive(L.streamflow)){st.classList.add("live");st.lastElementChild.textContent="Live on Streamflow"}
+ else if(live){st.lastElementChild.textContent="Coming soon"}
  const row=k=>{const l=L[k],[n,s,pend]=LINKMETA[k];
   return isLive(l)?`<a class="mrow" href="${esc(l.url)}" target="_blank" rel="noopener">${icon(k)}<div><b>${n}</b><small>${s}</small></div><span class="go">Open ${ARROW}</span></a>`
-   :`<div class="mrow" aria-disabled="true">${icon(k)}<div><b>${n}</b><small>${s}</small></div><span class="chip">${pend}</span></div>`};
+   :`<div class="mrow" aria-disabled="true">${icon(k)}<div><b>${n}</b><small>${s}</small></div><span class="chip">${live?"Coming soon":pend}</span></div>`};
  $("#mkDex").innerHTML=["pumpfun","raydium"].map(row).join("");
  $("#mkCex").innerHTML=["grovex","ourbit"].map(row).join("");
  $("#mkTrack").innerHTML=["dexscreener","dextools","coinmarketcap","coingecko"].map(row).join("");
  $("#mkStake").innerHTML=row("streamflow");
- $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("")||"<span>Listed after launch</span>";
- $("#msProof").innerHTML=isLive(L.multisigProof)?`<a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">view configuration ↗</a>`:"configuration proof pending";
+ $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("")||`<span>${live?"Coming soon":"Listed after launch"}</span>`;
+ $("#msProof").innerHTML=isLive(L.multisigProof)?`<a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">View configuration ↗</a>`:"Configuration proof pending.";
  const pill=(k,s)=>k&&isLive(L[k])?`<span class="chip g"><span class="dot"></span>Live</span>`:`<span class="chip${k?" w":" v"}">${s}</span>`;
  $("#tl").innerHTML=[["January 1, 2027","Fair launch","SX3 launches on pump.fun, Solana.","pumpfun","Launch day"],["January 1, 2027","GroveX","SX3 trades on GroveX from launch.","grovex","Planned","https://x.com/GroveXchange","GroveX on X ↗"],["January 4, 2027","OurBit","Signed listing. OurBit will announce it on X before launch.","ourbit","Agreed","https://x.com/ourbit","OurBit on X ↗"],["End of Year 1","More CEX listings","Additional exchange listings are targeted.","","Targeted"]]
   .map(([d,h,p,k,s,x,xl])=>`<li><time>${d}</time><h3>${h}</h3><p>${p}</p>${x?`<a class="xl" href="${x}" target="_blank" rel="noopener">${xl}</a>`:""}${pill(k,s)}</li>`).join("");
+ initSlider($("#tl"));
  const ups=Array.isArray(c.updates)?c.updates:[];
  $("#archive").innerHTML=ups.length?ups.map(u=>`<div class="arow"><span><b style="color:var(--fg);font-weight:500">${esc(u.date)}:</b> ${esc(u.summary)}</span>${okUrl(u.url)?`<a href="${esc(u.url)}" target="_blank" rel="noopener">View on X ↗</a>`:""}</div>`).join(""):`<div class="arow"><span>The first update will be posted on X after launch. Each one will be linked here.</span><a href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow @SX3Protocol ↗</a></div>`;
- $("#upd").textContent=c.updatedAt||DEFAULTS.updatedAt;
+ $("#upd").textContent=fmtDate(c.updatedAt||DEFAULTS.updatedAt);
+ nb(document);
 }
 render(DEFAULTS);
 fetch("config.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(c=>{if(c&&typeof c==="object")render({...DEFAULTS,...c,links:{...(c.links||{})}})}).catch(()=>{});

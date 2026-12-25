@@ -9,8 +9,8 @@ If `config.json` is missing, broken or cannot be loaded (for example when `index
 
 | Field | Value | Effect |
 | --- | --- | --- |
-| `updatedAt` | `"2027-01-01"` | Date shown in the footer ("Site updated ...") |
-| `phase` | `"prelaunch"` or `"live"` | `"live"` turns the hero status chip into "Live on Solana" |
+| `updatedAt` | `"2027-01-01"` | Date shown in the footer, written as "Site updated Jan 1, 2027". The copyright year updates by itself. |
+| `phase` | `"prelaunch"` or `"live"` | `"live"` turns the hero status chip into "Live on Solana". Venues and buttons that are still pending then show "Coming soon" instead of the pre-launch dates. |
 | `contractAddress` | `null` or the SX3 mint address | When set (valid Solana base58, 32-44 characters) the hero CA box and the CA bar in "Where to buy and track" show the address with a Copy CA button. The status chip also switches to "Live on Solana". |
 | `whitepaper` | `"SX3Protocol-whitepaper.pdf"` or an `https://` URL | Every whitepaper button and link |
 | `links.<key>` | `{ "status": "live", "url": "https://..." }` | Turns that venue into an active link. Both are required: `status` must be `"live"` and `url` must start with `https://`. Anything else keeps the pending state. |
@@ -25,9 +25,9 @@ If `config.json` is missing, broken or cannot be loaded (for example when `index
 | `grovex` | Where to buy (CEX), roadmap "GroveX" status |
 | `ourbit` | Where to buy (CEX), roadmap "OurBit" status |
 | `dexscreener`, `dextools`, `coinmarketcap`, `coingecko` | Track SX3 |
-| `streamflow` | Track SX3 (Staking), "Stake SX3" button in Stake & Earn, "Open Streamflow staking" in the fees section. The staking card status changes to "Live on Streamflow". |
-| `lpLockProof` | "Liquidity lock proof" button in the liquidity section |
-| `multisigProof` | "configuration proof pending" in the risk rules becomes a "view configuration" link |
+| `streamflow` | Track SX3 (Staking) and the "Stake SX3" button in Stake & Earn. The staking card status changes to "Live on Streamflow". |
+| `lpLockProof` | "Liquidity lock proof" button under Tokenomics (Permanently locked liquidity) |
+| `multisigProof` | "Configuration proof pending." in the risk rules (3x SOL equity pool section) becomes a "View configuration" link |
 
 Every live market link is also listed in the footer under Markets.
 
