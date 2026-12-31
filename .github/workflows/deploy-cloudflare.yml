@@ -1,0 +1,52 @@
+name: Deploy to Cloudflare Pages
+
+# Every push to main publishes the site to Cloudflare Pages project "sx3protocol"
+# (live at https://www.sx3protocol.com). Needs the repo secret CLOUDFLARE_API_TOKEN
+# (Cloudflare API token with "Cloudflare Pages: Edit"). Without it the deploy is skipped.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check token
+        id: chk
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::CLOUDFLARE_API_TOKEN secret is not set, deploy skipped"
+          fi
+
+      - name: Build site folder
+        if: steps.chk.outputs.skip != 'true'
+        run: |
+          mkdir dist
+          git archive HEAD | tar -x -C dist
+          rm -rf dist/.github dist/UPDATING.md
+
+      - name: Deploy
+        if: steps.chk.outputs.skip != 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 2b626128cfb0f1ff5172afcc168ec18f
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          SUBJECT=$(printf '%s' "${MSG:-manual deploy}" | head -n1 | cut -c1-200)
+          npx --yes wrangler@4.177.0 pages deploy dist \
+            --project-name sx3protocol --branch main \
+            --commit-hash "$GITHUB_SHA" --commit-message "$SUBJECT" --commit-dirty=true
