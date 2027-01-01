@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SX3 Protocol</title>
-<meta name="claude:search" content="Single-page pre-launch website for SX3 Protocol, a Solana token built around a transparent 3x SOL perpetual equity pool, USDT and native staking rewards and an emergency reserve. Visitors read how the mechanism works, copy the five public wallet addresses, open them on Solscan, view tokenomics, the launch roadmap and FAQ. Dark violet-and-green crypto protocol landing page featuring the CHASE mascot.">
-<meta name="description" content="SX3 is a Solana token built around a transparent 3x SOL perpetual equity pool, fee-funded USDT rewards, native SX3 staking and publicly trackable project reserves.">
+<meta name="claude:search" content="Single-page website for SX3 Protocol, a live Solana token built around a transparent 3x SOL perpetual equity pool, USDT and native staking rewards and an emergency reserve. Visitors read how the mechanism works, copy the contract address, buy SX3 on the linked platforms, stake on Streamflow, check the five public wallets, view tokenomics, the roadmap and FAQ. Dark violet-and-green crypto protocol landing page featuring the CHASE mascot.">
+<meta name="description" content="SX3 is live on Solana: a token built around a transparent 3x SOL perpetual equity pool, fee-funded USDT rewards, native SX3 staking and publicly trackable project reserves.">
 <meta property="og:title" content="SX3 Protocol — Stake it. Track it. SX3.">
 <meta property="og:description" content="First Transparent Leveraged Equity Token (TLE) on Solana.">
 <meta property="og:type" content="website">
@@ -133,11 +133,12 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 </style>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="SX3 Protocol home"><img src="img/logo-sm.webp" alt="SX3 logo"></a>
+    <a class="brand" href="#top" aria-label="SX3 Protocol home"><img src="img/logo-sm.webp" width="160" height="107" alt="SX3 logo"></a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#overview">Overview</a><a href="#ecosystem">Ecosystem</a><a href="#mechanism">Mechanism</a><a href="#rewards">Rewards</a><a href="#tokenomics">Tokenomics</a><a href="#transparency">Transparency</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a>
     </nav>
-    <a class="btn p wp" href="#" target="_blank" rel="noopener">Whitepaper</a>
+    <a class="btn wp" href="SX3Protocol-whitepaper.pdf?v=6" target="_blank" rel="noopener">Whitepaper</a>
+    <a class="btn p buy" href="#buy" aria-label="Buy SX3">$BUY</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
   </div>
 </header>
@@ -163,15 +164,15 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 <section class="hero" id="top">
   <div class="wrap hgrid">
     <div>
-      <div class="meta" style="margin-top:0"><span class="pill g">● Solana</span><span class="pill">$SX3</span><span class="pill">Total supply 1,000,000,000</span><span class="pill w" id="phasePill">Pre-launch · fair launch Jan 1, 2027</span></div>
+      <div class="meta" style="margin-top:0"><span class="pill g livep" id="phasePill">Live on Solana</span><span class="pill">$SX3</span><span class="pill">Total supply 1,000,000,000</span></div>
       <h1>Stake it.<br>Track it. <span>SX3.</span></h1>
       <p class="sub">First Transparent Leveraged Equity Token (TLE) on Solana.</p>
       <p class="lead">SX3 is a Solana-based token built around a transparent 3x SOL perpetual equity pool, fee-funded USDT rewards, native-token staking and publicly trackable project reserves.</p>
-      <div class="cta"><a class="btn p" href="#what">Explore the Protocol</a><a class="btn wp" href="#" target="_blank" rel="noopener">Read Whitepaper ↗</a></div>
-      <div class="ca" id="caBox">
-        <b>Contract address (CA)</b>
-        <span class="mono" id="caText">Published here and on the official X account at launch on January 1, 2027. Any CA shared before then is not official.</span>
-        <button class="btn" id="caCopy" hidden>Copy CA</button>
+      <div class="cta"><a class="btn p" href="#buy">Buy $SX3</a><a class="btn" href="#what">Explore the Protocol</a><a class="btn wp" href="SX3Protocol-whitepaper.pdf?v=6" target="_blank" rel="noopener">Read Whitepaper ↗</a></div>
+      <div class="ca">
+        <b>Official contract address (CA)</b>
+        <span class="mono caText">E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump</span>
+        <button class="btn caCopy" data-copy="E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump">Copy CA</button>
       </div>
       <div class="soc">
         <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" aria-label="SX3 on X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
@@ -185,7 +186,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
   </div>
 </section>
 
-<div class="marq" aria-hidden="true"><div><span>Transparent Leveraged Equity</span><span>3x SOL perpetual equity pool</span><span>50 / 50 fee split</span><span>USDT rewards</span><span>Native SX3 staking</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Fair launch · Jan 1, 2027</span><span>Transparent Leveraged Equity</span><span>3x SOL perpetual equity pool</span><span>50 / 50 fee split</span><span>USDT rewards</span><span>Native SX3 staking</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Fair launch · Jan 1, 2027</span></div></div>
+<div class="marq" aria-hidden="true"><div><span>Transparent Leveraged Equity</span><span>3x SOL perpetual equity pool</span><span>50 / 50 fee split</span><span>USDT rewards</span><span>SX3 staking is live</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Live on Solana</span><span>Transparent Leveraged Equity</span><span>3x SOL perpetual equity pool</span><span>50 / 50 fee split</span><span>USDT rewards</span><span>SX3 staking is live</span><span>$100K emergency reserve</span><span>Five public wallets</span><span>Live on Solana</span></div></div>
 
 <style>
 .ov{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -215,9 +216,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
       <p>Trading fees generated by SX3 are divided into two streams. One portion supports the growth of the perpetual equity pool, while the other funds USDT staking rewards.</p>
       <p>The ecosystem also includes native SX3 staking rewards funded by a five-year locked allocation, a conditional yearly profit distribution and a separate emergency reserve.</p>
       <p>The objective is to make the project's mechanisms, wallets, allocations and distributions publicly trackable.</p>
-      <div class="card" style="border-color:#4a3a1c;background:#1a140a;margin-top:20px"><strong style="color:var(--warn)">Important distinction.</strong> Holding SX3 does not give direct ownership of a percentage of the underlying perpetual position. The equity pool is a publicly trackable project reserve, not an ownership claim.</div>
+      <div class="card amber" style="margin-top:20px"><strong style="color:var(--warn)">Important distinction.</strong> Holding SX3 does not give direct ownership of a percentage of the underlying perpetual position. The equity pool is a publicly trackable project reserve, not an ownership claim.</div>
     </div>
-    <img class="shot" src="img/chase-3x.webp" alt="CHASE next to a large 3x — Transparent 3x SOL equity pool" loading="lazy">
+    <img class="shot" src="img/chase-3x.webp" width="800" height="800" alt="CHASE next to a large 3x — Transparent 3x SOL equity pool" loading="lazy">
   </div>
 </section>
 
@@ -285,7 +286,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     <div>
       <div class="kicker">The 3x SOL perpetual equity pool</div>
       <h2>A publicly trackable <em>3x SOL</em> equity pool.</h2>
-      <p>SX3's equity pool is built around an initial $300,000 margin deployment into a 3x SOL perpetual position, targeting approximately $900,000 in notional exposure. The position is held on a Solana perpetual protocol and controlled through a publicly published wallet.</p>
+      <p>SX3's equity pool is built around an initial $300,000 margin deployment into a 3x SOL perpetual position, targeting approximately $900,000 in notional exposure. The position is held on Hyperliquid and controlled through a publicly published wallet.</p>
       <p>The project allocates 50% of collected trading fees to this pool, increasing its margin or position size in accordance with the project's operating rules. Anyone can monitor the wallet and verify its activity.</p>
       <div class="facts">
         <div><small>Initial margin</small><b>$300,000</b></div><div><small>Leverage</small><b>3x SOL</b></div>
@@ -293,9 +294,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <div><small>Max drawdown threshold</small><b>50% of equity</b></div><div><small>Max size vs emergency reserve</small><b>50%</b></div>
       </div>
       <div data-wallet="perp"></div>
-      <p class="note" style="margin-top:12px">Live equity, position and PnL figures are not shown until a verified data source is connected. Use the Hyperliquid explorer to view the wallet directly.</p>
+      <p class="note" style="margin-top:12px">Follow the wallet's equity, position and PnL directly on the Hyperliquid explorer.</p>
     </div>
-    <img class="shot" src="img/chase-approve.webp" alt="CHASE: No black boxes. Verify on-chain." loading="lazy">
+    <img class="shot" src="img/chase-approve.webp" width="800" height="800" alt="CHASE: No black boxes. Verify on-chain." loading="lazy">
   </div>
 </section>
 
@@ -316,13 +317,13 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <p>The maximum position size is also defined as 50% relative to the emergency reserve. Any changes to these core parameters require a token-holder vote. All project wallets are required by the whitepaper to operate with multisig.</p>
         <p class="note">These are risk-management rules, not guarantees. They do not eliminate liquidation risk.</p>
       </div>
-      <img class="shot" src="img/risk.webp" alt="Emergency reserve and risk rules graphic" loading="lazy">
+      <img class="shot" src="img/risk.webp" width="1100" height="738" alt="Emergency reserve and risk rules graphic" loading="lazy">
     </div>
     <div class="rgrid">
       <div class="card"><b>50%</b><span>Maximum equity drawdown before mandatory reduction or closure</span></div>
       <div class="card"><b>50%</b><span>Maximum position size relative to the emergency reserve</span></div>
       <div class="card"><b>Vote</b><span>Core rule changes require a token-holder vote</span></div>
-      <div class="card"><b>Multisig</b><span>Required for all project wallets · <span id="msProof">configuration proof pending</span></span></div>
+      <div class="card"><b>Multisig</b><span>Required for all project wallets<span id="msProof"></span></span></div>
     </div>
   </div>
 </section>
@@ -371,7 +372,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     </div>
     <div>
       <div data-wallet="fees"></div>
-      <div class="wallet"><b>Streamflow staking destination</b><div class="row"><a class="btn" data-link="streamflow">Open Streamflow staking</a></div></div>
+      <div class="wallet sfc"><div class="sfh"><img src="img/venues/streamflow.webp" alt="" width="40" height="40"><b>SX3 staking on Streamflow</b><span class="pill g livep">Live</span></div><div class="row"><a class="btn p" data-link="streamflow" href="https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB" target="_blank" rel="noopener">Open SX3 staking ↗</a></div></div>
     </div>
   </div>
 </section>
@@ -395,21 +396,33 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 </section>
 
 <section id="staking">
-  <div class="wrap two">
-    <img class="shot" src="img/chase-run.webp" alt="CHASE running at speed" loading="lazy">
-    <div>
-      <div class="kicker">Native SX3 staking program</div>
-      <h2>Stake SX3. <em>Earn SX3.</em></h2>
-      <p>SX3 allocates 50% of total supply, 500 million tokens, to native staking rewards. The allocation is purchased at launch with external investor funds, separate from the perpetual equity pool and the $100,000 emergency reserve, and locked for five years through Streamflow. The native staking pool is intended to be established on January 1, 2027.</p>
-      <p>Stake for 1 to 52 weeks. Longer lock periods receive higher APR. Rewards are paid in SX3 from the locked allocation on a published schedule.</p>
+  <div class="wrap">
+    <div class="stk">
+      <div class="stkc">
+        <span class="pill g livep">Staking is live</span>
+        <h2>Stake SX3. <em>Earn SX3.</em></h2>
+        <p class="lead">Native SX3 staking is open on Streamflow. Connect your Solana wallet, stake your SX3 and earn rewards paid in SX3.</p>
+        <div class="cta"><a class="btn p" data-link="streamflow" href="https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB" target="_blank" rel="noopener">Stake SX3 now ↗</a><a class="btn" href="#buy">Buy $SX3</a></div>
+        <p class="note">Opens the SX3 staking pool on Streamflow, where the current rate, lock period and pool details are shown.</p>
+      </div>
+      <img src="img/chase-run.webp" width="1100" height="738" alt="CHASE running at speed" loading="lazy">
+    </div>
+    <div class="steps stks">
+      <div class="step"><h3>Get SX3</h3><p>Buy SX3 on one of the <a href="#buy">live platforms</a> and keep it in your Solana wallet.</p></div>
+      <div class="step"><h3>Connect your wallet</h3><p>Open the SX3 pool on Streamflow and connect the same wallet.</p></div>
+      <div class="step"><h3>Stake and earn</h3><p>Choose your amount, check the rate and lock period, then confirm.</p></div>
+    </div>
+    <div class="two stkb">
+      <div>
+        <h3>How the rewards are funded</h3>
+        <p>SX3 allocates 50% of total supply, 500 million tokens, to native staking rewards. The allocation is purchased at launch with external investor funds, separate from the perpetual equity pool and the $100,000 emergency reserve, and locked for five years through Streamflow. Rewards are paid in SX3 from the locked allocation on a published schedule.</p>
+        <div data-wallet="staking"></div>
+      </div>
       <div class="facts">
         <div><small>Allocation</small><b>500,000,000 SX3</b></div><div><small>Share of supply</small><b>50%</b></div>
-        <div><small>Lock duration</small><b>5 years</b></div><div><small>Platform</small><b>Streamflow</b></div>
-        <div><small>Staking period</small><b>1–52 weeks</b></div><div><small>APR</small><b>Higher for longer locks</b></div>
+        <div><small>Allocation lock</small><b>5 years</b></div><div><small>Platform</small><b>Streamflow</b></div>
         <div><small>Reward asset</small><b>SX3</b></div><div><small>Funded by</small><b>External investor funds</b></div>
       </div>
-      <div data-wallet="staking"></div>
-      <div class="row" style="display:flex;gap:10px;margin-top:14px"><a class="btn p" data-link="streamflow">Stake SX3</a></div>
     </div>
   </div>
 </section>
@@ -425,7 +438,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
       <div class="facts"><div><small>Stated reserve</small><b>$100,000</b></div><div><small>Purpose</small><b>Restart after liquidation</b></div></div>
       <div data-wallet="emergency"></div>
     </div>
-    <img class="shot" src="img/chase-button.webp" alt="CHASE about to press a red emergency button" loading="lazy" style="max-width:440px;margin:0 auto">
+    <img class="shot" src="img/chase-button.webp" width="800" height="999" alt="CHASE about to press a red emergency button" loading="lazy" style="max-width:440px;margin:0 auto">
   </div>
 </section>
 
@@ -445,9 +458,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
         <div class="kicker">On-chain transparency dashboard</div>
         <h2>Don't just read it. <em>Verify it.</em></h2>
         <p class="lead">SX3 publishes its key wallet addresses so anyone can independently track the project's funds and allocations.</p>
-        <p class="note">Addresses below are published wallets. Balances are not displayed here until a verified live source is connected; open each wallet on Solscan (Perpetual Equity on the Hyperliquid explorer) to view it. The whitepaper requires multisig on all wallets; configuration proof will be linked when published.</p>
+        <p class="note">Open any wallet below on Solscan (Perpetual Equity on the Hyperliquid explorer) to see its current balance and activity. The whitepaper requires multisig on all wallets; configuration proof will be linked when published.</p>
       </div>
-      <img class="shot" src="img/chase-wallets.webp" alt="CHASE checking SX3 Protocol on a phone" loading="lazy" style="max-width:380px;margin:0 auto">
+      <img class="shot" src="img/chase-wallets.webp" width="800" height="999" alt="CHASE checking SX3 Protocol on a phone" loading="lazy" style="max-width:380px;margin:0 auto">
     </div>
     <div class="wgrid" id="wgrid"></div>
   </div>
@@ -484,9 +497,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     <div>
       <div class="kicker">Liquidity and Raydium LP</div>
       <h2>Permanently <em>locked</em> liquidity.</h2>
-      <p>SX3 plans to establish Raydium liquidity using 10% of total supply, purchased at market on the day of trading, to create a permanently locked liquidity pool. The liquidity is funded and managed through the Fees wallet.</p>
-      <p>Separately, the team provides additional matching liquidity on a 1:1 basis to pump.fun, also permanently locked. Additional liquidity will also be added upon launching to <a href="https://x.com/orca_so" target="_blank" rel="noopener">Orca</a>. Proof of the liquidity and locking arrangements will be published for independent verification.</p>
-      <div class="row" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px"><a class="btn" href="https://solscan.io/account/Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua" target="_blank" rel="noopener">Fees wallet on Solscan ↗</a><a class="btn" data-link="lpLockProof">Liquidity lock proof</a></div>
+      <p>SX3 trades against live liquidity pools on Solana. Under the whitepaper, 10% of total supply, purchased at market on the day of trading, goes into a permanently locked Raydium pool, funded and managed through the Fees wallet.</p>
+      <p>Separately, the team provides additional matching liquidity on a 1:1 basis to pump.fun, also permanently locked. Additional liquidity is live on <a href="https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg" target="_blank" rel="noopener">Orca</a>. Proof of the liquidity and locking arrangements will be published for independent verification.</p>
+      <div class="row" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px"><a class="btn" href="https://solscan.io/account/Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua" target="_blank" rel="noopener">Fees wallet on Solscan ↗</a><a class="btn" data-link="lpLockProof" hidden>Liquidity lock proof ↗</a></div>
     </div>
     <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
       <div class="card"><span class="pill">Raydium LP</span><h3 style="margin-top:10px">10% of supply</h3><p class="note">Bought at market on trading day · permanently locked</p></div>
@@ -519,7 +532,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
       <div class="facts"><div><small>Platform</small><b>X native polls</b></div><div><small>Duration</small><b>7 days</b></div><div><small>Posted by</small><b>@SX3Protocol</b></div><div><small>Outcome</small><b>Recorded &amp; announced</b></div></div>
       <a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow governance polls on X ↗</a>
     </div>
-    <img class="shot" src="img/chase-verify.webp" alt="CHASE: Verify everything yourself on-chain" loading="lazy" style="max-width:440px;margin:0 auto">
+    <img class="shot" src="img/chase-verify.webp" width="800" height="800" alt="CHASE: Verify everything yourself on-chain" loading="lazy" style="max-width:440px;margin:0 auto">
   </div>
 </section>
 
@@ -559,7 +572,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     <div class="kicker">Launch and exchange listings</div>
     <h2>Launch and <em>exchange roadmap.</em></h2>
     <div class="tl" id="tl"></div>
-    <p class="note" style="margin-top:14px">Planned and agreed listings, as stated in the whitepaper. Statuses update after each event is officially confirmed.</p>
+    <p class="note" style="margin-top:14px">Planned exchange listings. Each one is marked live once it is officially confirmed.</p>
   </div>
 </section>
 
@@ -571,12 +584,17 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 @media(max-width:860px){.mk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section id="markets">
-  <div class="wrap">
-    <div class="kicker">Market tracking and where to buy</div>
-    <h2>Markets, trackers <em>and venues.</em></h2>
-    <p class="lead">Only verified SX3 pages are linked. Until launch and confirmation, every venue below is marked as not yet available.</p>
-    <h3 style="margin-top:26px">Trade</h3><div class="mk" id="mkTrade"></div>
-    <h3 style="margin-top:30px">Track</h3><div class="mk" id="mkTrack"></div>
+  <div class="wrap" id="buy">
+    <div class="kicker">Buy and track SX3</div>
+    <h2>Buy $SX3. <em>Trading is live.</em></h2>
+    <p class="lead">Use only the links below and check that the contract address matches before you trade.</p>
+    <div class="ca">
+      <b>Official contract address (CA)</b>
+      <span class="mono caText">E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump</span>
+      <button class="btn caCopy" data-copy="E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump">Copy CA</button>
+    </div>
+    <h3 class="mkh">Buy</h3><div class="mk" id="mkTrade"></div>
+    <h3 class="mkh">Track</h3><div class="mk" id="mkTrack"></div>
   </div>
 </section>
 
@@ -586,9 +604,9 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
       <div class="kicker">Whitepaper and documentation</div>
       <h2>Read the SX3 <em>whitepaper.</em></h2>
       <p>The whitepaper covers the project overview, mechanism, tokenomics, risk parameters, reward mechanisms, public wallet references, transparency and governance.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn p wp" href="#" target="_blank" rel="noopener">Open whitepaper (PDF) ↗</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn p wp" href="SX3Protocol-whitepaper.pdf?v=6" target="_blank" rel="noopener">Open whitepaper (PDF) ↗</a></div>
     </div>
-    <img class="shot" src="img/chase-protocol.webp" alt="CHASE running with the SX3 Protocol logo" style="max-width:440px;margin:0 auto" loading="lazy">
+    <img class="shot" src="img/chase-protocol.webp" width="800" height="800" alt="CHASE running with the SX3 Protocol logo" style="max-width:440px;margin:0 auto" loading="lazy">
   </div>
 </section>
 
@@ -617,7 +635,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 </style>
 <section id="faq">
   <div class="wrap">
-    <div class="kicker" style="text-align:center">FAQ</div>
+    <div class="kicker kc">FAQ</div>
     <h2 style="text-align:center">Questions, <em>answered.</em></h2>
     <div class="faq" id="faqList"></div>
   </div>
@@ -635,7 +653,7 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
     <div class="kicker" style="color:var(--warn)">Risk disclosures</div>
     <h2>Read before <em>participating.</em></h2>
     <ul id="risks"></ul>
-    <div class="card">SX3 is presented for informational purposes only. Nothing on this website constitutes financial, investment or legal advice. Cryptocurrency assets are highly volatile and involve substantial risk of loss. The mechanisms, reward arrangements, liquidity plans and risk parameters described on this website are subject to the project's published documentation and actual execution. Participants should conduct their own independent research.</div>
+    <div class="card amber">SX3 is presented for informational purposes only. Nothing on this website constitutes financial, investment or legal advice. Cryptocurrency assets are highly volatile and involve substantial risk of loss. The mechanisms, reward arrangements, liquidity plans and risk parameters described on this website are subject to the project's published documentation and actual execution. Participants should conduct their own independent research.</div>
   </div>
 </section>
 
@@ -646,10 +664,10 @@ header{position:sticky;top:0;z-index:50;background:#0a0810e6;backdrop-filter:blu
 </style>
 <section class="final">
   <div class="wrap">
-    <img src="img/logo.webp" alt="SX3" style="width:min(320px,70%);mix-blend-mode:screen">
+    <img src="img/logo.webp" width="700" height="469" alt="SX3" style="width:min(320px,70%);mix-blend-mode:screen">
     <h2>Stake it. Track it. <em>SX3.</em></h2>
     <p class="lead" style="margin:0 auto">Explore the SX3 ecosystem, review the mechanisms, verify the published wallets and follow official project updates.</p>
-    <div class="cta"><a class="btn p wp" href="#" target="_blank" rel="noopener">Read Whitepaper</a><a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Join Telegram</a><a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow on X</a><a class="btn" href="#transparency">Explore Public Wallets</a></div>
+    <div class="cta"><a class="btn p" href="#buy">Buy $SX3</a><a class="btn wp" href="SX3Protocol-whitepaper.pdf?v=6" target="_blank" rel="noopener">Read Whitepaper</a><a class="btn" href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Join Telegram</a><a class="btn" href="https://x.com/SX3Protocol" target="_blank" rel="noopener">Follow on X</a><a class="btn" href="#transparency">Explore Public Wallets</a></div>
   </div>
 </section>
 
@@ -663,26 +681,85 @@ footer a{display:block;text-decoration:none;padding:4px 0}footer a:hover{color:v
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><img src="img/logo-sm.webp" alt="SX3" style="height:44px;mix-blend-mode:screen"><p style="margin-top:10px">Stake it. Track it. SX3.</p></div>
-      <div><h4>Project</h4><a class="wp" href="#" target="_blank" rel="noopener">Whitepaper</a><a href="#transparency">Wallet dashboard</a><a href="#tokenomics">Tokenomics</a><a href="#disclosures">Risk disclosures</a></div>
+      <div><img src="img/logo-sm.webp" width="160" height="107" alt="SX3" style="height:44px;mix-blend-mode:screen"><p style="margin-top:10px">Stake it. Track it. SX3.</p></div>
+      <div><h4>Project</h4><a class="wp" href="SX3Protocol-whitepaper.pdf?v=6" target="_blank" rel="noopener">Whitepaper</a><a href="#transparency">Wallet dashboard</a><a href="#tokenomics">Tokenomics</a><a href="#disclosures">Risk disclosures</a></div>
       <div><h4>Community</h4><a href="https://x.com/SX3Protocol" target="_blank" rel="noopener">X</a><a href="https://t.me/SX3Protocol" target="_blank" rel="noopener">Telegram</a><a href="#updates">Weekly updates</a></div>
       <div><h4>Markets</h4><div id="ftMk"></div></div>
     </div>
-    <p style="margin-top:30px;font-size:13px">© SX3 Protocol. Ownership text pending project-owner approval. · Site data updated <span id="upd"></span> · <a href="https://digitalheroesco.com/" target="_blank" rel="noopener" style="display:inline;padding:0">Made with Digital Heroes</a></p>
+    <p style="margin-top:30px;font-size:13px">© 2027 SX3 Protocol. · Site data updated <span id="upd"></span> · <a href="https://digitalheroesco.com/" target="_blank" rel="noopener" style="display:inline;padding:0">Made with Digital Heroes</a></p>
   </div>
 </footer>
 
+<style>
+/* ===== Live layer: loaded last so it wins over the section styles ===== */
+section:not(.hero):not(.final){padding:112px 0}
+.shot,.stk img{height:auto}
+.brand img{width:auto}
+footer img{width:auto}
+.final img{height:auto}
+/* live badge */
+.livep{display:inline-flex;align-items:center;gap:8px}
+.livep::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gr);animation:lp 2s ease-out infinite}
+@keyframes lp{0%{box-shadow:0 0 0 0 #2ee88a80}70%,100%{box-shadow:0 0 0 8px #2ee88a00}}
+/* header */
+.nav .btn{min-height:42px;padding:0 20px}
+.nav .buy{font-weight:600;letter-spacing:.04em}
+.nav .wp{margin-left:4px}.nav .buy{margin-left:-8px}
+@media(max-width:1180px){.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#0f0b18;padding:12px 20px 20px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block;margin-left:0}.nav .wp{display:none}.nav .buy.btn.p{display:inline-flex;margin-left:auto}.nav{gap:12px}}
+/* contract address */
+.ca{border:1px solid #2ee88a40;background:linear-gradient(120deg,#8a4dff1a,#2ee88a12)}
+.ca .mono{font-size:15px;color:#fff}
+.ca .btn{min-height:42px;padding:0 18px}
+#buy .ca{margin-top:26px}
+/* staking */
+.stk{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;position:relative;overflow:hidden;border-radius:32px;border:1px solid #2ee88a3d;background:radial-gradient(70% 120% at 0 0,#3a1c7a80,transparent 65%),radial-gradient(60% 90% at 100% 100%,#0f3a27b3,transparent 70%),#0b0812;box-shadow:inset 0 1px 0 #ffffff1a,0 50px 140px -60px #2ee88a80}
+.stkc{padding:56px 20px 56px 56px;position:relative;z-index:1}
+.stkc h2{margin:22px 0 18px}
+.stkc .cta{margin:26px 0 18px}.stkc .note{margin:0}
+.stk img{width:100%;height:100%;min-height:380px;object-fit:cover;object-position:60% 50%;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.stks{margin-top:18px}
+.stkb{margin-top:56px;align-items:start}
+.stkb .facts{margin:0;gap:26px 12px}
+.sfh{display:flex;align-items:center;gap:12px}.sfh img{border-radius:10px}.sfh b{flex:1}
+/* buy + track cards */
+.mkh{margin:36px 0 0}
+.mk{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.mk a{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px 14px;align-items:center;padding:22px}
+.mk a img{width:48px;height:48px;object-fit:contain}
+.mk a .mkt b{display:block;font-size:19px;color:var(--ink)}
+.mk a .mkt span{font-size:14px}
+.mk a .livep{font-size:12.5px;color:var(--gr)}
+.mk a .mkg{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;border:1px solid #ffffff22;background:#ffffff0a;font-size:15px;font-weight:500;color:var(--ink);transition:background .35s,border-color .35s}
+#mkTrade a .mkg{background:linear-gradient(100deg,#8a4dff,#5d2fd6 45%,#128a52);border-color:transparent;color:#fff}
+#mkTrack a:hover .mkg{background:#ffffff18;border-color:#ffffff44}
+/* fixes */
+.card.amber{background:linear-gradient(180deg,#d9c8a014,#d9c8a006)!important;border-color:#d9c8a04d!important;color:#e9dcc2}
+#faq .kc{display:flex;justify-content:center}
+@media(max-width:860px){
+section:not(.hero):not(.final){padding:80px 0}
+.stk{grid-template-columns:minmax(0,1fr);border-radius:26px}
+.stkc{padding:32px 24px 8px}
+.stk img{min-height:0;aspect-ratio:3/2;-webkit-mask-image:linear-gradient(transparent,#000 25%);mask-image:linear-gradient(transparent,#000 25%)}
+.stkb{margin-top:40px}
+}
+@media(max-width:700px){.row3 .node{grid-column:auto!important}}
+@media(max-width:560px){
+.al{grid-template-columns:14px minmax(0,1fr)}.al strong{grid-column:2;grid-row:2;font-size:19px}
+.ca .btn,.stkc .btn{width:100%;justify-content:center}
+}
+</style>
+
 <script>
 {
-/* ---- Launch-day defaults. Production: edit config.json only; it overrides these. ---- */
-const DEFAULTS={phase:"prelaunch",contractAddress:null,whitepaper:"SX3Protocol-whitepaper.pdf?v=6",updatedAt:"2026-12-23",links:{},updates:[]};
+/* ---- Live defaults, used if config.json cannot be loaded. Day to day: edit config.json only; it overrides these. ---- */
+const DEFAULTS={phase:"live",contractAddress:"E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",whitepaper:"SX3Protocol-whitepaper.pdf?v=6",updatedAt:"2027-01-02",links:{pumpfun:{status:"live",url:"https://pump.fun/coin/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},raydium:{status:"live",url:"https://raydium.io/swap/?inputMint=sol&outputMint=E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},orca:{status:"live",url:"https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg"},dexscreener:{status:"live",url:"https://dexscreener.com/solana/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},dextools:{status:"live",url:"https://www.dextools.io/app/solana/pair-explorer/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},streamflow:{status:"live",url:"https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB"}},updates:[]};
 const WALLETS=[
  {k:"perp",n:"Perpetual Equity",a:"0xfacb5c995f22756519cc20b4c626f0b8493643e6",u:"https://0xarchive.io/tools/hyperliquid-explorer?address=0xfacb5c995f22756519cc20b4c626f0b8493643e6",x:"Hyperliquid",d:"Holds the publicly trackable 3x SOL perpetual equity pool."},
  {k:"fees",n:"Fees",a:"Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua",d:"Trading fee collection, Raydium LP funding and pump.fun creator reward deposits."},
  {k:"staking",n:"Native Staking",a:"8L4RnpBLdgdj1wjp4vCWsRCrc5rCZ5j9pVbRTKxNZMYX",d:"Associated with the native SX3 staking allocation."},
  {k:"emergency",n:"Emergency Reserve",a:"EzbhoMCTV7PySK9WC4jtPnVdthdUPksgXNEHFsGtbEfW",d:"Dedicated $100,000 emergency restart reserve."},
  {k:"team",n:"Team Allocation",a:"2sReo9KYZAmgQdEgHk7htHmznSi3YtMKt3Y3GzrGEhvU",d:"Publicly trackable team allocation purchased at market for future CEX-related purposes."}];
-const LINKMETA={pumpfun:["pump.fun","DEX · bonding curve"],raydium:["Raydium","DEX · locked LP"],grovex:["GroveX","CEX · stated Jan 1, 2027"],ourbit:["OurBit","CEX · agreed Jan 4, 2027"],dexscreener:["DexScreener","Chart & pairs"],dextools:["DEXTools","Chart & pairs"],coinmarketcap:["CoinMarketCap","Listing"],coingecko:["CoinGecko","Listing"]};
+const LINKMETA={pumpfun:["Pump.fun","Launchpad · PumpSwap","pumpfun"],raydium:["Raydium","DEX · swap SOL to SX3","raydium"],orca:["Orca","DEX · SX3 / SOL pool","orca"],grovex:["GroveX","Centralized exchange"],ourbit:["OurBit","Centralized exchange"],dexscreener:["DEX Screener","Live chart and trades","dexscreener"],dextools:["DEXTools","Live chart and pair data","dextools"],coinmarketcap:["CoinMarketCap","Token listing"],coingecko:["CoinGecko","Token listing"]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const okUrl=u=>typeof u==="string"&&/^https:\/\//.test(u);
@@ -691,13 +768,13 @@ const short=a=>a.slice(0,6)+"…"+a.slice(-6);
 
 /* static content */
 $("#ovGrid").innerHTML=[["Network","Solana"],["Token","SX3"],["Total supply","1,000,000,000"],["Perpetual equity pool","$300,000 initial margin"],["Target exposure","≈ $900,000"],["Emergency reserve","$100,000"],["Native staking allocation","500M SX3"],["Native staking lock","5 years"]].map(([a,b])=>`<div class="card"><small>${a}</small><strong>${b}</strong></div>`).join("");
-$("#steps").innerHTML=[["Token launch","SX3 launches on pump.fun on Solana with a total supply of 1 billion tokens."],["Perpetual equity pool","An initial $300,000 is deployed as margin into a 3x SOL perpetual position, targeting ≈ $900,000 notional."],["Trading fee collection","Fees from Raydium and pump.fun creator rewards are collected through the Fees wallet."],["Fee distribution","Fees split equally: 50% to the perpetual equity pool, 50% converted to USDT for the staking rewards pool."],["Native-token staking","500M SX3 bought at launch with external investor funds, locked 5 years on Streamflow to fund native rewards."],["Protections & transparency","A separate $100,000 emergency reserve, published wallets, stated risk rules and governance."]].map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join("");
+$("#steps").innerHTML=[["Token launch","SX3 launched on pump.fun on Solana with a total supply of 1 billion tokens."],["Perpetual equity pool","An initial $300,000 is deployed as margin into a 3x SOL perpetual position, targeting ≈ $900,000 notional."],["Trading fee collection","Fees from Raydium and pump.fun creator rewards are collected through the Fees wallet."],["Fee distribution","Fees split equally: 50% to the perpetual equity pool, 50% converted to USDT for the staking rewards pool."],["Native-token staking","500M SX3 bought at launch with external investor funds, locked 5 years on Streamflow to fund native rewards."],["Protections & transparency","A separate $100,000 emergency reserve, published wallets, stated risk rules and governance."]].map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join("");
 $("#flow").innerHTML=["Annual equity pool evaluation","Determine whether the position is profitable","Calculate half of the profit amount","Close only the minimum position needed to realize it","Distribute the resulting USDT to eligible stakers","Keep the remainder of the position open"].map((t,i)=>`<div><i>${i+1}</i><span>${t}</span></div>`).join("");
 $("#wk").innerHTML=["Equity pool value and % change / PnL","Trading fees collected this week","The 50/50 fee allocation","Remaining Streamflow rewards","Next reward release","Emergency reserve balance","Next USDT distribution date","Risk-rule status vs the 50% drawdown limit"].map((t,i)=>`<div><b>${i+1}</b>${t}</div>`).join("");
 const AL=[["#9b5cff","Native staking","50% · 500M SX3","Purchased at launch with external investor funds (not from the equity pool or emergency reserve). Locked 5 years on Streamflow to fund native SX3 rewards.",50],["#2ee88a","Raydium LP","10%","Purchased at market on trading day; permanently locked LP, funded and managed via the Fees wallet.",10],["#4fb3ff","Team","< 10%","Purchased at market; on-chain, publicly trackable wallet; for future CEX-related purposes; subject to published locks.",8],["#5a4d73","Remaining supply","≈30%+","Follows pump.fun launch mechanics.",32]];
 $("#alloc").innerHTML=AL.map(([c,n,v,d])=>`<div class="al"><i style="background:${c}"></i><div><b>${n}</b><p>${esc(d)}</p></div><strong>${esc(v)}</strong></div>`).join("");
 {let off=25,r=15.915;$("#donut").innerHTML=`<circle cx="21" cy="21" r="${r}" fill="none" stroke="#1a1428" stroke-width="6"/>`+AL.map(([c,,,,p])=>{const s=`<circle cx="21" cy="21" r="${r}" fill="none" stroke="${c}" stroke-width="6" stroke-dasharray="${p-0.6} ${100-p+0.6}" stroke-dashoffset="${off}"/>`;off-=p;return s}).join("")}
-const FAQ=[["What is SX3?","SX3 is a Solana-based token supported by a transparent 3x SOL perpetual equity pool, fee-funded USDT staking rewards, native SX3 staking rewards and a publicly disclosed emergency reserve."],["What is the total supply?","The total supply is 1 billion SX3."],["What is the 3x SOL perpetual equity pool?","It is a perpetual position initially funded with $300,000 in margin, targeting approximately $900,000 in notional exposure."],["Do SX3 holders directly own the perpetual position?","No. Holding SX3 does not represent direct ownership of a percentage of the underlying perpetual position."],["How are trading fees distributed?","Trading fees generated through Raydium and pump.fun creator rewards are divided equally: 50% goes to the perpetual equity pool and 50% is converted into USDT for staking rewards."],["When are USDT rewards distributed?","The stated schedule is the first week of January, March, June and September."],["How does native SX3 staking work?","500 million SX3 are purchased at launch using external investor funds and locked for five years through Streamflow to fund native-token staking rewards."],["What are the staking periods?","Users may stake for periods ranging from one week to 52 weeks. Longer lock periods receive higher APR."],["What is the yearly profit distribution?","Once per year, the equity pool is evaluated. If it is profitable, half of the profit amount is calculated and realized, and the resulting USDT is distributed to eligible stakers."],["What happens if the perpetual position is liquidated?","A separate $100,000 emergency reserve is designated to reopen a new $100,000-margin 3x SOL perpetual position in the same equity-pool wallet, subject to the published risk rules. This does not guarantee recovery or eliminate risk."],["Where can I verify the project wallets?","The project publishes its key wallet addresses with links to Solscan — see the transparency dashboard above."],["Where can I buy SX3?","The website will provide verified pump.fun, Raydium and exchange links once they are available after launch."],["Where can I stake SX3?","Native SX3 staking is planned through Streamflow. The actual staking page link will be added when available."],["Does SX3 have inflationary minting?","The whitepaper states that there is no inflationary minting beyond the defined 1 billion SX3 supply."],["How can token holders participate in governance?","Material changes to core rules are decided through seven-day polls on the official SX3 X account."]];
+const FAQ=[["What is SX3?","SX3 is a Solana-based token supported by a transparent 3x SOL perpetual equity pool, fee-funded USDT staking rewards, native SX3 staking rewards and a publicly disclosed emergency reserve."],["What is the total supply?","The total supply is 1 billion SX3."],["What is the 3x SOL perpetual equity pool?","It is a perpetual position initially funded with $300,000 in margin, targeting approximately $900,000 in notional exposure."],["Do SX3 holders directly own the perpetual position?","No. Holding SX3 does not represent direct ownership of a percentage of the underlying perpetual position."],["How are trading fees distributed?","Trading fees generated through Raydium and pump.fun creator rewards are divided equally: 50% goes to the perpetual equity pool and 50% is converted into USDT for staking rewards."],["When are USDT rewards distributed?","The stated schedule is the first week of January, March, June and September."],["How does native SX3 staking work?","500 million SX3 are purchased at launch using external investor funds and locked for five years through Streamflow to fund native-token staking rewards."],["What are the staking periods?","The current lock period and rate are shown on the SX3 staking pool page on Streamflow. Check both before you stake."],["What is the yearly profit distribution?","Once per year, the equity pool is evaluated. If it is profitable, half of the profit amount is calculated and realized, and the resulting USDT is distributed to eligible stakers."],["What happens if the perpetual position is liquidated?","A separate $100,000 emergency reserve is designated to reopen a new $100,000-margin 3x SOL perpetual position in the same equity-pool wallet, subject to the published risk rules. This does not guarantee recovery or eliminate risk."],["Where can I verify the project wallets?","The project publishes its key wallet addresses with explorer links: Hyperliquid for the Perpetual Equity wallet and Solscan for the others. See the transparency dashboard above."],["Where can I buy SX3?","SX3 is live. Use the verified links in the <a href='#buy'>Buy section</a> and check that the contract address matches."],["Where can I stake SX3?","Native SX3 staking is live on Streamflow. Open the <a href='https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB' target='_blank' rel='noopener'>SX3 staking pool</a>, connect your wallet and stake."],["Does SX3 have inflationary minting?","The whitepaper states that there is no inflationary minting beyond the defined 1 billion SX3 supply."],["How can token holders participate in governance?","Material changes to core rules are decided through seven-day polls on the official SX3 X account."]];
 $("#faqList").innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 $("#risks").innerHTML=["The 3x SOL perpetual position is exposed to SOL volatility, funding rates, volatility decay and liquidation risk.","Active management is required. The 50% maximum drawdown rule does not eliminate risk.","USDT rewards depend on trading volume and collected fees. They are not guaranteed.","Native SX3 staking rewards are released from a locked allocation over time and can re-enter circulation, potentially creating dilution or sell pressure.","Locking a large portion of supply can reduce available market liquidity and increase volatility.","Smart-contract, Streamflow, Raydium and operational risks apply.","The emergency reserve does not guarantee recovery or protect token value.","pump.fun launch dynamics, post-migration liquidity and CEX listing outcomes depend on market conditions and execution.","X-based voting can involve low participation or non-holder participation.","Market conditions and regulatory developments can affect the project.","Past or projected equity-pool performance does not guarantee future results."].map(t=>`<li>${t}</li>`).join("");
 
@@ -707,7 +784,7 @@ $("#wgrid").innerHTML=WALLETS.map((w,i)=>`<div class="wcard"><span class="pill $
 $$("[data-wallet]").forEach(el=>{const w=WALLETS.find(x=>x.k===el.dataset.wallet);el.innerHTML=`<div class="wallet"><b>${w.n} wallet</b>${wHTML(w)}</div>`});
 
 /* copy */
-document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copied ✓ — check first & last 4 characters"}catch{const r=document.createRange();const a=b.closest(".wcard,.wallet,.ca")?.querySelector(".mono");if(a){r.selectNodeContents(a);getSelection().removeAllRanges();getSelection().addRange(r)}b.textContent="Selected — press Ctrl/⌘+C"}setTimeout(()=>b.textContent=t,2200)});
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;b.dataset.label??=b.textContent;clearTimeout(b._t);try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copied ✓"}catch{const r=document.createRange();const a=b.closest(".wcard,.wallet,.ca")?.querySelector(".mono");if(a){r.selectNodeContents(a);getSelection().removeAllRanges();getSelection().addRange(r)}b.textContent="Selected — press Ctrl/⌘+C"}b._t=setTimeout(()=>b.textContent=b.dataset.label,2200)});
 
 /* menu */
 const menu=$("#menu"),links=$("#links");
@@ -719,22 +796,24 @@ function render(c){
   const L=c.links||{};
   $$(".wp").forEach(a=>a.href=c.whitepaper);
   const ca=c.contractAddress;
-  if(ca&&/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca)){$("#caText").textContent=ca;const b=$("#caCopy");b.hidden=false;b.dataset.copy=ca;$("#phasePill").textContent="Live on Solana";$("#phasePill").className="pill g"}
-  $$("[data-link]").forEach(a=>{const l=L[a.dataset.link];if(isLive(l)){a.href=l.url;a.target="_blank";a.rel="noopener";a.removeAttribute("aria-disabled")}else{a.removeAttribute("href");a.setAttribute("aria-disabled","true");if(!a.dataset.base)a.dataset.base=a.textContent;a.textContent=a.dataset.base+" — available after launch"}});
-  const card=k=>{const l=L[k],[n,s]=LINKMETA[k];return isLive(l)?`<a href="${esc(l.url)}" target="_blank" rel="noopener"><b>${n} ↗</b><span>${s}</span></a>`:`<a aria-disabled="true"><b>${n}</b><span>${s}</span><span class="pill w" style="align-self:flex-start;margin-top:4px">Not yet available</span></a>`};
-  $("#mkTrade").innerHTML=["pumpfun","raydium","grovex","ourbit"].map(card).join("");
-  $("#mkTrack").innerHTML=["dexscreener","dextools","coinmarketcap","coingecko"].map(card).join("");
-  $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("")||"<span>Added after launch</span>";
-  if(isLive(L.multisigProof))$("#msProof").innerHTML=`<a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">view configuration ↗</a>`;
-  const st=(k,d)=>isLive(L[k])?`<span class="pill g">Live</span>`:`<span class="pill w">${d}</span>`;
-  $("#tl").innerHTML=[["January 1, 2027","Fair launch","SX3 fair launch on pump.fun on Solana.","pumpfun","Launch date"],["January 1, 2027","GroveX","Trading on GroveX is stated to begin upon launch.","grovex","Planned","https://x.com/GroveXchange"],["January 4, 2027","OurBit","Listing agreement with OurBit stated in the whitepaper.","ourbit","Agreed","https://x.com/ourbit"],["By end of Year 1","Additional CEXs","Additional centralized exchange listings are targeted.","",""]].map(([d,h,p,k,s,x])=>`<div class="ev"><small>${d}</small><h3>${h}</h3><p>${p}</p>${x?`<a class="evx" href="${x}" target="_blank" rel="noopener">Official ${h} X account ↗</a>`:""}${k?st(k,s):`<span class="pill">Targeted</span>`}</div>`).join("");
+  if(ca&&/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca)){$$(".caText").forEach(e=>e.textContent=ca);$$(".caCopy").forEach(b=>b.dataset.copy=ca)}
+  /* links without a verified live URL stay hidden until config.json switches them on */
+  $$("[data-link]").forEach(a=>{const l=L[a.dataset.link],on=isLive(l);a.hidden=!on;if(on){a.href=l.url;a.target="_blank";a.rel="noopener"}});
+  const card=go=>k=>{const [n,s,i]=LINKMETA[k];return `<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${i?`<img src="img/venues/${i}.webp" alt="" width="48" height="48">`:""}<span class="mkt"><b>${n}</b><span>${s}</span></span><span class="pill g livep">Live</span><span class="mkg">${go} ${n} ↗</span></a>`};
+  const list=(ks,go)=>ks.filter(k=>isLive(L[k])).map(card(go)).join("");
+  $("#mkTrade").innerHTML=list(["pumpfun","raydium","orca","grovex","ourbit"],"Buy on");
+  $("#mkTrack").innerHTML=list(["dexscreener","dextools","coinmarketcap","coingecko"],"View on");
+  $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("");
+  if(isLive(L.multisigProof))$("#msProof").innerHTML=` · <a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">view configuration ↗</a>`;
+  const st=(k,d)=>isLive(L[k])?`<span class="pill g livep">Live</span>`:`<span class="pill w">${d}</span>`;
+  $("#tl").innerHTML=[["January 1, 2027","Fair launch","SX3 launched on pump.fun. Trading and Streamflow staking are open.","pumpfun","Launched"],["January 4, 2027","OurBit","Listing agreement with OurBit stated in the whitepaper.","ourbit","Agreed","https://x.com/ourbit"],["Upcoming","GroveX","Centralized exchange listing on GroveX.","grovex","Upcoming","https://x.com/GroveXchange"],["By end of Year 1","Additional CEXs","Additional centralized exchange listings are targeted.","",""]].map(([d,h,p,k,s,x])=>`<div class="ev"><small>${d}</small><h3>${h}</h3><p>${p}</p>${x?`<a class="evx" href="${x}" target="_blank" rel="noopener">Official ${h} X account ↗</a>`:""}${k?st(k,s):`<span class="pill">Targeted</span>`}</div>`).join("");
   const ups=Array.isArray(c.updates)?c.updates:[];
-  $("#archive").innerHTML=ups.length?ups.map(u=>`<div class="card"><b>${esc(u.date)}</b> — ${esc(u.summary)} ${okUrl(u.url)?`<a href="${esc(u.url)}" target="_blank" rel="noopener">View on X ↗</a>`:""}</div>`).join(""):`<div class="card note">The first weekly update will be posted on the official X account after launch. Each Friday's update will be linked here. <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" style="color:var(--gr)">Follow @SX3Protocol ↗</a></div>`;
+  $("#archive").innerHTML=ups.length?ups.map(u=>`<div class="card"><b>${esc(u.date)}</b> — ${esc(u.summary)} ${okUrl(u.url)?`<a href="${esc(u.url)}" target="_blank" rel="noopener">View on X ↗</a>`:""}</div>`).join(""):`<div class="card note">Updates are posted on the official X account every Friday and linked here. <a href="https://x.com/SX3Protocol" target="_blank" rel="noopener" style="color:var(--gr)">Follow @SX3Protocol ↗</a></div>`;
   $("#upd").textContent=c.updatedAt||"";
 }
 render(DEFAULTS);
-{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
-document.querySelectorAll("section:not(.hero) h2,section:not(.hero) .lead,.card,.step,.wcard,.node,.ev,.al,.rs,.shot,.flow div,.faq details,.mk a,.wk div,.facts,.bar5,.sched").forEach((el,i)=>{el.classList.add("rv");el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)})}
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(()=>{t.classList.remove("rv","in");t.style.transitionDelay=""},1400)}}),{rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll("section:not(.hero) h2,section:not(.hero) .lead,.card,.step,.wcard,.node,.ev,.al,.rs,.stk,.shot,.flow div,.faq details,.mk a,.wk div,.facts,.bar5,.sched").forEach((el,i)=>{el.classList.add("rv");el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)})}
 fetch("config.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(c=>{if(c)render({...DEFAULTS,...c})}).catch(()=>{});
 }
 </script>

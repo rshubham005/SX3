@@ -1,20 +1,57 @@
 {
-  "updatedAt": "2026-12-23",
-  "phase": "prelaunch",
-  "contractAddress": null,
+  "updatedAt": "2027-01-02",
+  "phase": "live",
+  "contractAddress": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
   "whitepaper": "SX3Protocol-whitepaper.pdf?v=6",
   "links": {
-    "pumpfun":      { "status": "pending", "url": null },
-    "raydium":      { "status": "pending", "url": null },
-    "grovex":       { "status": "pending", "url": null, "note": "Stated in whitepaper: trading from launch, Jan 1, 2027" },
-    "ourbit":       { "status": "pending", "url": null, "note": "Stated in whitepaper: listing agreed for Jan 4, 2027" },
-    "dexscreener":  { "status": "pending", "url": null },
-    "dextools":     { "status": "pending", "url": null },
-    "coinmarketcap":{ "status": "pending", "url": null },
-    "coingecko":    { "status": "pending", "url": null },
-    "streamflow":   { "status": "pending", "url": null },
-    "lpLockProof":  { "status": "pending", "url": null },
-    "multisigProof":{ "status": "pending", "url": null }
+    "pumpfun": {
+      "status": "live",
+      "url": "https://pump.fun/coin/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+    },
+    "raydium": {
+      "status": "live",
+      "url": "https://raydium.io/swap/?inputMint=sol&outputMint=E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+    },
+    "orca": {
+      "status": "live",
+      "url": "https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg"
+    },
+    "grovex": {
+      "status": "pending",
+      "url": null
+    },
+    "ourbit": {
+      "status": "pending",
+      "url": null
+    },
+    "dexscreener": {
+      "status": "live",
+      "url": "https://dexscreener.com/solana/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"
+    },
+    "dextools": {
+      "status": "live",
+      "url": "https://www.dextools.io/app/solana/pair-explorer/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"
+    },
+    "coinmarketcap": {
+      "status": "pending",
+      "url": null
+    },
+    "coingecko": {
+      "status": "pending",
+      "url": null
+    },
+    "streamflow": {
+      "status": "live",
+      "url": "https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB"
+    },
+    "lpLockProof": {
+      "status": "pending",
+      "url": null
+    },
+    "multisigProof": {
+      "status": "pending",
+      "url": null
+    }
   },
   "updates": []
 }
