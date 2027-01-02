@@ -16,6 +16,18 @@
       "status": "live",
       "url": "https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg"
     },
+    "mexc": {
+      "status": "live",
+      "url": "https://www.mexc.com/dex/onchain/sol/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+    },
+    "gate": {
+      "status": "live",
+      "url": "https://www.gate.com/alpha/sol-E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+    },
+    "bitget": {
+      "status": "live",
+      "url": "https://www.bitgetapp.com/on-chain/sol/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+    },
     "grovex": {
       "status": "pending",
       "url": null

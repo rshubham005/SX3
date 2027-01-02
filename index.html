@@ -723,7 +723,7 @@ footer img{width:auto}
 .sfh{display:flex;align-items:center;gap:12px}.sfh img{border-radius:10px}.sfh b{flex:1}
 /* buy + track cards */
 .mkh{margin:36px 0 0}
-.mk{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.mk{grid-template-columns:repeat(auto-fit,minmax(max(280px,30%),1fr));gap:16px;margin-top:16px}
 .mk a{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px 14px;align-items:center;padding:22px}
 .mk a img{width:48px;height:48px;object-fit:contain}
 .mk a .mkt b{display:block;font-size:19px;color:var(--ink)}
@@ -752,14 +752,14 @@ section:not(.hero):not(.final){padding:80px 0}
 <script>
 {
 /* ---- Live defaults, used if config.json cannot be loaded. Day to day: edit config.json only; it overrides these. ---- */
-const DEFAULTS={phase:"live",contractAddress:"E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",whitepaper:"SX3Protocol-whitepaper.pdf?v=6",updatedAt:"2027-01-02",links:{pumpfun:{status:"live",url:"https://pump.fun/coin/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},raydium:{status:"live",url:"https://raydium.io/swap/?inputMint=sol&outputMint=E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},orca:{status:"live",url:"https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg"},dexscreener:{status:"live",url:"https://dexscreener.com/solana/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},dextools:{status:"live",url:"https://www.dextools.io/app/solana/pair-explorer/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},streamflow:{status:"live",url:"https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB"}},updates:[]};
+const DEFAULTS={phase:"live",contractAddress:"E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",whitepaper:"SX3Protocol-whitepaper.pdf?v=6",updatedAt:"2027-01-02",links:{pumpfun:{status:"live",url:"https://pump.fun/coin/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},raydium:{status:"live",url:"https://raydium.io/swap/?inputMint=sol&outputMint=E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},orca:{status:"live",url:"https://www.orca.so/pools/CWeSQtpuoQ2rMLh54HummAno84YBrVmSNEN741Bshaqg"},mexc:{status:"live",url:"https://www.mexc.com/dex/onchain/sol/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},gate:{status:"live",url:"https://www.gate.com/alpha/sol-E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},bitget:{status:"live",url:"https://www.bitgetapp.com/on-chain/sol/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"},dexscreener:{status:"live",url:"https://dexscreener.com/solana/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},dextools:{status:"live",url:"https://www.dextools.io/app/solana/pair-explorer/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"},streamflow:{status:"live",url:"https://app.streamflow.finance/staking/solana/mainnet/CZFgbFo4JdTm2EupfSbjTPU6WcmCxsUwnHvKmuE2f6rB"}},updates:[]};
 const WALLETS=[
  {k:"perp",n:"Perpetual Equity",a:"0xfacb5c995f22756519cc20b4c626f0b8493643e6",u:"https://0xarchive.io/tools/hyperliquid-explorer?address=0xfacb5c995f22756519cc20b4c626f0b8493643e6",x:"Hyperliquid",d:"Holds the publicly trackable 3x SOL perpetual equity pool."},
  {k:"fees",n:"Fees",a:"Ej9NRNb2iKmMVtGPLNR3sbrreypWXPvLrj42gSi9gDua",d:"Trading fee collection, Raydium LP funding and pump.fun creator reward deposits."},
  {k:"staking",n:"Native Staking",a:"8L4RnpBLdgdj1wjp4vCWsRCrc5rCZ5j9pVbRTKxNZMYX",d:"Associated with the native SX3 staking allocation."},
  {k:"emergency",n:"Emergency Reserve",a:"EzbhoMCTV7PySK9WC4jtPnVdthdUPksgXNEHFsGtbEfW",d:"Dedicated $100,000 emergency restart reserve."},
  {k:"team",n:"Team Allocation",a:"2sReo9KYZAmgQdEgHk7htHmznSi3YtMKt3Y3GzrGEhvU",d:"Publicly trackable team allocation purchased at market for future CEX-related purposes."}];
-const LINKMETA={pumpfun:["Pump.fun","Launchpad · PumpSwap","pumpfun"],raydium:["Raydium","DEX · swap SOL to SX3","raydium"],orca:["Orca","DEX · SX3 / SOL pool","orca"],grovex:["GroveX","Centralized exchange"],ourbit:["OurBit","Centralized exchange"],dexscreener:["DEX Screener","Live chart and trades","dexscreener"],dextools:["DEXTools","Live chart and pair data","dextools"],coinmarketcap:["CoinMarketCap","Token listing"],coingecko:["CoinGecko","Token listing"]};
+const LINKMETA={pumpfun:["Pump.fun","Launchpad · PumpSwap","pumpfun"],raydium:["Raydium","DEX · swap SOL to SX3","raydium"],orca:["Orca","DEX · SX3 / SOL pool","orca"],mexc:["MEXC DEX","On-chain trading","mexc"],gate:["Gate Alpha","On-chain trading","gate"],bitget:["Bitget Onchain","On-chain trading","bitget"],grovex:["GroveX","Centralized exchange"],ourbit:["OurBit","Centralized exchange"],dexscreener:["DEX Screener","Live chart and trades","dexscreener"],dextools:["DEXTools","Live chart and pair data","dextools"],coinmarketcap:["CoinMarketCap","Token listing"],coingecko:["CoinGecko","Token listing"]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const okUrl=u=>typeof u==="string"&&/^https:\/\//.test(u);
@@ -801,7 +801,7 @@ function render(c){
   $$("[data-link]").forEach(a=>{const l=L[a.dataset.link],on=isLive(l);a.hidden=!on;if(on){a.href=l.url;a.target="_blank";a.rel="noopener"}});
   const card=go=>k=>{const [n,s,i]=LINKMETA[k];return `<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${i?`<img src="img/venues/${i}.webp" alt="" width="48" height="48">`:""}<span class="mkt"><b>${n}</b><span>${s}</span></span><span class="pill g livep">Live</span><span class="mkg">${go} ${n} ↗</span></a>`};
   const list=(ks,go)=>ks.filter(k=>isLive(L[k])).map(card(go)).join("");
-  $("#mkTrade").innerHTML=list(["pumpfun","raydium","orca","grovex","ourbit"],"Buy on");
+  $("#mkTrade").innerHTML=list(["pumpfun","raydium","orca","mexc","gate","bitget","grovex","ourbit"],"Buy on");
   $("#mkTrack").innerHTML=list(["dexscreener","dextools","coinmarketcap","coingecko"],"View on");
   $("#ftMk").innerHTML=Object.keys(LINKMETA).filter(k=>isLive(L[k])).map(k=>`<a href="${esc(L[k].url)}" target="_blank" rel="noopener">${LINKMETA[k][0]}</a>`).join("");
   if(isLive(L.multisigProof))$("#msProof").innerHTML=` · <a href="${esc(L.multisigProof.url)}" target="_blank" rel="noopener">view configuration ↗</a>`;
