@@ -45,8 +45,8 @@
       "url": "https://www.dextools.io/app/solana/pair-explorer/GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"
     },
     "coinmarketcap": {
-      "status": "pending",
-      "url": null
+      "status": "live",
+      "url": "https://coinmarketcap.com/currencies/sx3-protocol/"
     },
     "coingecko": {
       "status": "pending",
